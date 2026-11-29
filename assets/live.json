@@ -14,7 +14,7 @@
   },
   "aliases/he.json": {
    "contract": 1,
-   "sha256": "d6e3e0f669805255a8ba17dd7577f8c01db8b06627f8abf8c49114d412e03600"
+   "sha256": "f4482db1e98f305c7cb3b927f434c35860b7ff12127af7003d9042497906a994"
   },
   "cashshop/he.json": {
    "contract": 1,
@@ -582,11 +582,11 @@
   },
   "quest_tasks/he.json": {
    "contract": 1,
-   "sha256": "a1d20c7e2d8fd3e7aa7db9dafe6e24a2bec3afd68618e4c1f99d343ccaa13e57"
+   "sha256": "6f88a8a4a0e3265a4d172d5896160a77117ee1fb3493a6446641c818c5da1f25"
   },
   "skill_changes/he.json": {
    "contract": 1,
-   "sha256": "b5b68b94af56f7722bde16e2b0375aaf8dd39e1c48f4c9b746b752a0d06cc96f"
+   "sha256": "63d2a67ec8b16146d9ed4c7901bc2344bbdc145560569e682f757e53883ff9b3"
   },
   "skills/he.json": {
    "contract": 1,
