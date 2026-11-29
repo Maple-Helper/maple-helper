@@ -3,6 +3,10 @@
   "en": "COT1: Drain always absorbed 15% of the damage dealt as HP. COT2: that absorb now triggers with a 12% chance. Damage and MP cost are unchanged at max level.",
   "he": "ב-COT1, Drain תמיד החזיר 15% מהנזק כ-HP. ב-COT2 ההחזרה הזו קורית רק בסיכוי של 12%. הנזק ועלות ה-MP ברמה המקסימלית לא השתנו."
  },
+ "skill/bandit__steal": {
+  "en": "Fixed a bug where a Steal that missed still made the monster drop mesos and items, stole an item and gave the buff.",
+  "he": "תוקן באג שבו Steal שהחטיא עדיין גרם למפלצת להפיל mesos ופריטים, גנב פריט ונתן את ה-buff."
+ },
  "skill/bowman__focus": {
   "en": "Accuracy now matches Evasion at every level: +1 to +5 at Level 1, +10 to +14 at Level 10, +20 to +25 at max. Evasion, MP cost and duration are unchanged.",
   "he": "ה-Accuracy שווה עכשיו ל-Evasion בכל רמה: מ-+1 ל-+5 ברמה 1, מ-+10 ל-+14 ברמה 10 ומ-+20 ל-+25 ברמה המקסימלית. ה-Evasion, עלות ה-MP ומשך הזמן לא השתנו."
