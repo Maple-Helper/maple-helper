@@ -99,6 +99,14 @@ def test_the_sites_watch_button_is_not_a_stat_line():
     assert itemdetails.details(_KB(page), "item/37").stats == ["W.ATK +5"]
 
 
+def test_a_scrolls_link_to_the_build_calculator_is_not_a_stat_line():
+    """NiaDB added "What +5 W.ATK is worth for your build" under a scroll's stats (November 2026): pages fetched before
+    the scraper dropped it keep the line, and the item window showed it as an untranslated stat (kb-drift #224)."""
+    page = ("# Two-handed Blunt Weapon Attack Scroll: Chaos\nUse · Scroll · No. 0017\nW.ATK +5\n"
+            "What +5 W.ATK is worth for your build\nNPC Sell-back (per unit) 1 mesos\nTradeable\n")
+    assert itemdetails.details(_KB(page), "item/17").stats == ["W.ATK +5", "NPC Sell-back (per unit) 1 mesos"]
+
+
 def test_opens_right_of_the_chat_or_left_when_there_is_no_room():
     chat = QRect(400, 60, 624, 664)
     at = itemview.beside(chat, SIZE, [SCREEN])

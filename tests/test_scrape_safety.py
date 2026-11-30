@@ -80,6 +80,16 @@ def test_the_sites_watch_button_is_not_page_text():
         "Use · Scroll · No. 0037", "W.ATK +5", "Watch Out for Icy Path I"]
 
 
+def test_a_scrolls_link_to_the_build_calculator_is_not_page_text():
+    """NiaDB added "What +5 W.ATK is worth for your build" under a scroll's stats (November 2026): the item window
+    showed it as an untranslated stat (kb-drift #224). It links to the site's calculator, it is no game data."""
+    page = """<html><body><div>Explore the database</div><div>Items / Two-handed Blunt Weapon Attack Scroll: Chaos</div>
+<div>Use · Scroll · No. 0017</div><div>W.ATK +5</div><div><a>What +5 W.ATK is worth for your build</a></div>
+<div>NPC Sell-back (per unit) 1 mesos</div></body></html>"""
+    assert scrape_meowdb.main_text(page, "Two-handed Blunt Weapon Attack Scroll: Chaos").split("\n") == [
+        "Use · Scroll · No. 0017", "W.ATK +5", "NPC Sell-back (per unit) 1 mesos"]
+
+
 # ---------------------------------------------------------------- a night's scrape, simulated
 
 def _night(tmp_path, monkeypatch, site: dict[str, str | None], refresh: bool):
