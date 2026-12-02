@@ -2825,6 +2825,10 @@
 "en": "Improves Jump on pet equip.",
 "he": "משפר את ה-JUMP בציוד לחיית מחמד."
 },
+"item/153#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-JUMP שלו נספר ב-JUMP של הדמות שלכם, עד לתקרה של 120."
+},
 "item/1530": {
 "en": "Allows your pet to use your HP potions on you when your HP falls below the threshold that you set.",
 "he": "מאפשר לחיית המחמד שלכם להשתמש עליכם בשיקויי ה-HP שלכם כשה-HP שלכם יורד מתחת לסף שהגדרתם."
@@ -2868,6 +2872,10 @@
 "item/154": {
 "en": "Improves Speed on pet equip.",
 "he": "משפר את ה-SPEED בציוד לחיית מחמד."
+},
+"item/154#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-SPEED שלו נספר ב-SPEED של הדמות שלכם, עד לתקרה של 140."
 },
 "item/1540": {
 "en": "Allows you to open a regular store in which you can list up to 16 items at once. Can be used in fields or the Free Market.",
@@ -2913,6 +2921,10 @@
 "en": "Improves Jump on pet equip.",
 "he": "משפר את ה-JUMP בציוד לחיית מחמד."
 },
+"item/155#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-JUMP שלו נספר ב-JUMP של הדמות שלכם, עד לתקרה של 120."
+},
 "item/1550": {
 "en": "Sprinkles snow on the map where your character is and displays a message of your choosing for 30 seconds.",
 "he": "מפזר שלג על המפה שבה הדמות שלכם נמצאת ומציג הודעה לבחירתכם למשך 30 שניות."
@@ -2956,6 +2968,10 @@
 "item/156": {
 "en": "Improves Speed on pet equip.",
 "he": "משפר את ה-SPEED בציוד לחיית מחמד."
+},
+"item/156#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-SPEED שלו נספר ב-SPEED של הדמות שלכם, עד לתקרה של 140."
 },
 "item/1560": {
 "en": "Kuniragi Hat (Test) is an early-game cash hat, equippable in MapleStory Classic.",
@@ -3013,6 +3029,10 @@
 "en": "Improves Jump on pet equip.",
 "he": "משפר את ה-JUMP בציוד לחיית מחמד."
 },
+"item/157#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-JUMP שלו נספר ב-JUMP של הדמות שלכם, עד לתקרה של 120."
+},
 "item/1570": {
 "en": "Red Straw Hat is a early-game cash hat, equippable in MapleStory Classic.",
 "he": "Red Straw Hat הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -3056,6 +3076,10 @@
 "item/158": {
 "en": "Improves Speed on pet equip.",
 "he": "משפר את ה-SPEED בציוד לחיית מחמד."
+},
+"item/158#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-SPEED שלו נספר ב-SPEED של הדמות שלכם, עד לתקרה של 140."
 },
 "item/1580": {
 "en": "Crested Eye Patch is a early-game cash eye accessory, equippable in MapleStory Classic.",
@@ -3137,6 +3161,10 @@
 "en": "Improves Jump on pet equip.",
 "he": "משפר את ה-JUMP בציוד לחיית מחמד."
 },
+"item/159#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-JUMP שלו נספר ב-JUMP של הדמות שלכם, עד לתקרה של 120."
+},
 "item/1590": {
 "en": "Yellow Frill Camisole (Test) is an early-game cash top, equippable in MapleStory Classic.",
 "he": "Yellow Frill Camisole (Test) הוא פריט Cash מסוג חולצה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
@@ -3202,6 +3230,10 @@
 "item/160": {
 "en": "Improves Speed on pet equip.",
 "he": "משפר את ה-SPEED בציוד לחיית מחמד."
+},
+"item/160#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "מיועד לכובע של חיית מחמד. ה-SPEED שלו נספר ב-SPEED של הדמות שלכם, עד לתקרה של 140."
 },
 "item/1600": {
 "en": "Red Swimming Trunk (Test) is an early-game cash overall, equippable in MapleStory Classic.",
@@ -6796,8 +6828,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/218": {
+"en": "A box containing a random interior item you can place in your home. You can obtain one of the following items.",
+"he": "קופסה שמכילה פריט עיצוב אקראי שאפשר להציב בבית שלכם. אפשר לקבל אחד מהפריטים הבאים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2180": {
 "en": "Chief Hat is a early-game cash hat, equippable in MapleStory Classic.",
@@ -6840,8 +6878,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/219": {
+"en": "A box locked away with a powerful magical lock. Apparently there are jewels inside.",
+"he": "קופסה שננעלה במנעול קסם חזק. מסתבר שיש בפנים תכשיטים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2190": {
 "en": "Red Feather Bandana is a early-game cash hat, equippable in MapleStory Classic.",

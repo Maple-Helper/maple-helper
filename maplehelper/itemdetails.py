@@ -25,6 +25,8 @@ _STATS_END = ("Male", "Female", "Tradeable", "Untradeable", "Weapon Details", "W
 _PROSE = re.compile(r"[a-z]\. [A-Z].*\.$")
 # the site's watchlist button, kept as a line by pages fetched before the scraper dropped it (400 items, November 2026)
 _SITE_BUTTONS = {"Watch", "Add to watchlist"}
+# a scroll's link to the site's build calculator, kept by pages fetched before the scraper dropped it (November 2026)
+_SITE_WORTH = re.compile(r"^What [+-]?\d\S* .+ is worth for your build$")
 
 
 @dataclass
@@ -53,7 +55,7 @@ def details(kb, key: str) -> Details:
         for ln in lines[at + 1:at + 30]:
             if not ln or ln.startswith(_STATS_END):
                 break
-            if not _PROSE.search(ln) and ln not in _SITE_BUTTONS:
+            if not _PROSE.search(ln) and ln not in _SITE_BUTTONS and not _SITE_WORTH.match(ln):
                 out.stats.append(ln)
         out.trade = next((ln for ln in lines[at + 1:at + 40] if ln in ("Tradeable", "Untradeable")), "")
     title = next((n for n, ln in enumerate(lines) if ln.startswith("# ")), None)
