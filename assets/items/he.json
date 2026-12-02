@@ -6828,8 +6828,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/218": {
+"en": "A box containing a random interior item you can place in your home. You can obtain one of the following items.",
+"he": "קופסה שמכילה פריט עיצוב אקראי שאפשר להציב בבית שלכם. אפשר לקבל אחד מהפריטים הבאים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2180": {
 "en": "Chief Hat is a early-game cash hat, equippable in MapleStory Classic.",
@@ -6872,8 +6878,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/219": {
+"en": "A box locked away with a powerful magical lock. Apparently there are jewels inside.",
+"he": "קופסה שננעלה במנעול קסם חזק. מסתבר שיש בפנים תכשיטים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2190": {
 "en": "Red Feather Bandana is a early-game cash hat, equippable in MapleStory Classic.",
