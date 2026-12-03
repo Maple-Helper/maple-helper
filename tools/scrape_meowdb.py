@@ -177,9 +177,11 @@ def json_ld(page: str) -> list[dict]:
     return found
 
 
-# rows of the site's own tools, not game data: the monster page's "Check your build against <monster>" panel
+# rows of the site's own tools, not game data: the monster page's "Check your build against <monster>" panel,
+# a scroll's link to the build calculator ("What +5 W.ATK is worth for your build", November 2026)
 SITE_TOOLS = re.compile(r"Check your build against |Your damage on it How hard it hits you|Scroll Simulator for "
-                        r"|Ad blocked\? |Buy us a coffee|Upvote what you've seen|Items players have personally seen drop")
+                        r"|Ad blocked\? |Buy us a coffee|Upvote what you've seen|Items players have personally seen drop"
+                        r"|What [+-]?\d\S* .+ is worth for your build$")
 # the site's own controls and placeholders, whole lines ("Next →" on 3,917 pages, "Log in to sell or buy" on 2,577)
 # ("Add to watchlist" is "Watch" since November 2026, on its own line under an item's header)
 SITE_LINES = {"Loading...", "Loading…", "Calculate", "Add to watchlist", "Watch", "Next →", "🐾", "Log in to sell or buy",
