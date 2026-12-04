@@ -99,6 +99,26 @@ def test_the_sites_watch_button_is_not_a_stat_line():
     assert itemdetails.details(_KB(page), "item/37").stats == ["W.ATK +5"]
 
 
+def test_a_scrolls_link_to_the_build_calculator_is_not_a_stat_line():
+    """NiaDB added "What +5 W.ATK is worth for your build" under a scroll's stats (November 2026): pages fetched before
+    the scraper dropped it keep the line, and the item window showed it as an untranslated stat (kb-drift #224)."""
+    page = ("# Two-handed Blunt Weapon Attack Scroll: Chaos\nUse · Scroll · No. 0017\nW.ATK +5\n"
+            "What +5 W.ATK is worth for your build\nNPC Sell-back (per unit) 1 mesos\nTradeable\n")
+    assert itemdetails.details(_KB(page), "item/17").stats == ["W.ATK +5", "NPC Sell-back (per unit) 1 mesos"]
+
+
+def test_the_price_charts_heading_ends_the_notes():
+    """NiaDB renamed its "Free Market" heading to "<item> Price in the Free Market" (November 2026): on a page whose
+    notes run right into the price chart, the heading read as a third note line and asked for Hebrew (kb-drift #224)."""
+    page = ("# Premium Pet Food\nUse · Pet Food · No. 3170\nTradeable\nNia Notes\n"
+            "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.\n"
+            "Found in: 30 Premium Pet Food Exchange Coupon\nPremium Pet Food Price in the Free Market\n"
+            "Windia Zenith\nAdd to portfolio\n")
+    d = itemdetails.details(_KB(page, "Premium Pet Food"), "item/3170")
+    assert d.about == ["Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.",
+                       "Found in: 30 Premium Pet Food Exchange Coupon"]
+
+
 def test_opens_right_of_the_chat_or_left_when_there_is_no_room():
     chat = QRect(400, 60, 624, 664)
     at = itemview.beside(chat, SIZE, [SCREEN])
