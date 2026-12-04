@@ -10752,8 +10752,14 @@
 "he": "כוכבי זריקה עשויים מפלדה. כשהם נגמרים, צריך לטעון אותם מחדש."
 },
 "item/2970": {
+"en": "A light, stylish chair that seems to be sent from the heavens. Recover 30 HP every 10 seconds.",
+"he": "כיסא קליל ומסוגנן שנראה כאילו נשלח מהשמיים. משחזרים 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "A light, stylish chair that seems to be sent from the heavens. Recover 30 HP and 30 MP every 10 seconds.",
 "he": "כיסא קליל ומסוגנן שנראה כאילו נשלח מהשמיים. משחזרים 30 HP ו-30 MP כל 10 שניות."
+}
+]
 },
 "item/2971": {
 "en": "When you sit in this chair, 50 HP are recovered every 10 seconds.",
@@ -10768,8 +10774,14 @@
 "he": "משחזר 30 HP ו-30 MP כל 10 שניות."
 },
 "item/2974": {
+"en": "Relax and enjoy a bath in this spacious wooden tub. Restores an additional 30 HP every 10 seconds.",
+"he": "תירגעו ותיהנו מאמבטיה באמבט העץ המרווח הזה. משחזר עוד 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "Relax and enjoy a bath in this spacious wooden tub.",
 "he": "תירגעו ותיהנו מאמבטיה באמבט העץ המרווח הזה."
+}
+]
 },
 "item/2975": {
 "en": "Have a seat with an adorable wind-up plush!",
@@ -10868,8 +10880,14 @@
 "he": "כשיושבים ב-It's a Hoot! Chair, משתחזרים 50 HP ו-50 MP כל 10 שניות."
 },
 "item/2997": {
+"en": "A chair with an adorable yet lazy panda chewing a bamboo stick. You can recover 30 HP every 10 seconds.",
+"he": "כיסא עם פנדה מקסימה אבל עצלנית שלועסת מקל במבוק. אפשר לשחזר 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "A chair with an adorable yet lazy panda chewing a bamboo stick. You can recover 50 HP and 50 MP every 10 seconds.",
 "he": "כיסא עם פנדה מקסימה אבל עצלנית שלועסת מקל במבוק. אפשר לשחזר 50 HP ו-50 MP כל 10 שניות."
+}
+]
 },
 "item/2998": {
 "en": "A chair with a fuzzy kitty rubbing its face on its body. You can recover 50 HP and 50 MP every 10 seconds.",
@@ -10892,8 +10910,14 @@
 "he": "כוכבי זריקה עשויים מפלדה. כשהם נגמרים, צריך לטעון אותם מחדש."
 },
 "item/3000": {
+"en": "Catch your breath and relax by sitting on this chair to recover HP+30 every 10 seconds.",
+"he": "תנשמו ותירגעו בישיבה על הכיסא הזה כדי לשחזר HP+30 כל 10 שניות.",
+"alt": [
+{
 "en": "Catch your breath and relax by sitting on this chair to recover HP+50/MP+30 every 10 seconds.",
 "he": "תנשמו ותירגעו בישיבה על הכיסא הזה כדי לשחזר HP+50/MP+30 כל 10 שניות."
+}
+]
 },
 "item/3001": {
 "en": "Why is this Ribbon Pig so sad? Sit and comfort him to recover 50 HP and MP every 10 seconds.",
@@ -21834,5 +21858,13 @@
 "item/5626#about1": {
 "en": "Found in: Companion's Magic Box player reported",
 "he": "נמצא בתוך: Companion's Magic Box לפי דיווח של שחקנים"
+},
+"item/3210": {
+"en": "Dark Musician Headphones is an early-game cash hat, equippable in MapleStory Classic.",
+"he": "Dark Musician Headphones הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/3243": {
+"en": "Chained Princess Ribbon is an early-game cash hat, equippable in MapleStory Classic.",
+"he": "Chained Princess Ribbon הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 }
 }

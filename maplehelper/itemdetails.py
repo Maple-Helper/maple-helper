@@ -15,6 +15,8 @@ _BYLINE = re.compile(r"^(.+?) ((?:[A-Z][a-z]{2} \d{1,2}, \d{4})|(?:\d+[smhd] ago
 # the page's sections after the notes: where they end
 _AFTER_NOTES = ("Observed Stat Rolls", "Dropped By", "Needed By", "Stacking & conflicts", "Animations", "Cash Shop",
                 "MSEA Reference Drops", "Free Market", "Where to buy", "Recipes", "Quests", "Change history")
+# the price chart's heading since November 2026: "Premium Pet Food Price in the Free Market", "Free Market" before
+_PRICE_HEAD = " Price in the Free Market"
 # the notes' heading: "Nia Notes" since NiaMeowDB's 2026-10-11 pages, "Meow Notes" before
 NOTES_HEADS = ("Nia Notes", "Meow Notes")
 NOTE_MIN = 40               # a line this short isn't a note's text (a heading, a label, a list's name)
@@ -84,13 +86,17 @@ def needed_by(kb, key: str) -> tuple[list[dict], list[dict]]:
     return quests, recipes
 
 
+def _after_notes(line: str) -> bool:
+    return line in _AFTER_NOTES or line.endswith(_PRICE_HEAD)
+
+
 def _notes(lines: list[str]) -> tuple[list[str], list[Post]]:
     head = next((h for h in NOTES_HEADS if h in lines), None)
     if head is None:
         return [], []
     i = lines.index(head) + 1
     about: list[str] = []
-    while i < len(lines) and lines[i] != "M" and lines[i] not in _AFTER_NOTES and len(lines[i]) >= NOTE_MIN:
+    while i < len(lines) and lines[i] != "M" and not _after_notes(lines[i]) and len(lines[i]) >= NOTE_MIN:
         about.append(lines[i])
         i += 1
     posts: list[Post] = []
@@ -99,7 +105,7 @@ def _notes(lines: list[str]) -> tuple[list[str], list[Post]]:
         text = []
         # a post's text: its lines up to the next post or the next section (a post can run over several lines,
         # with a short label line in it: "Leaf Points (1,000) Exchange Coupon")
-        while i < len(lines) and lines[i] != "M" and lines[i] not in _AFTER_NOTES:
+        while i < len(lines) and lines[i] != "M" and not _after_notes(lines[i]):
             text.append(lines[i])
             i += 1
         while text and len(text[-1]) < NOTE_MIN:
