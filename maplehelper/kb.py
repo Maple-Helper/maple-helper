@@ -1095,7 +1095,7 @@ class KnowledgeBase:
     def _dropped_by(self, item: str, monster: str) -> bool:
         page = self.page(item)
         i = page.find("Dropped By")
-        return i >= 0 and re.search(rf"^{re.escape(monster)}$", page[i:], re.M) is not None
+        return i >= 0 and any(sources.dropper_row(s)[0] == monster for s in page[i:].split("\n"))
 
     @cached_property
     def droppers(self) -> dict[str, list[str]]:

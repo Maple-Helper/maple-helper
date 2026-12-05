@@ -194,16 +194,18 @@ def _site_context(kb: KnowledgeBase, question: str, character: Character | None,
 
 
 def _mark_droppers(kb: KnowledgeBase, body: str) -> str:
-    """An item page's "Dropped By" list ("Mano / Lv 20 / Trixter / Lv 25 / Jr. Sentinel / Lv 26") with the
-    monsters the KB doesn't confirm in the game marked: the AI named Jr. Sentinel (Orbis) as a source, live."""
+    """An item page's "Dropped By" list ("Mano Lv. 20 / Trixter Lv. 25 / Jr. Sentinel Lv. 26", before 2026-12-05
+    "Mano / Lv 20 / ...") with the monsters the KB doesn't confirm in the game marked: the AI named Jr. Sentinel
+    (Orbis) as a source, live."""
     i = body.find("Dropped By")
     if i < 0:
         return body
     open_ = availability.of(kb)
     lines = body[i:].split("\n")
-    for n in range(len(lines) - 1):
-        if re.fullmatch(r"Lv \d+", lines[n + 1].strip()):
-            keys = kb.monster_keys(lines[n].strip())
+    for n in range(len(lines)):
+        name, level = sources.dropper_row(lines[n])
+        if level is not None or n + 1 < len(lines) and re.fullmatch(r"Lv \d+", lines[n + 1].strip()):
+            keys = kb.monster_keys(name)
             if keys and not any(open_.monster_key_open(k) for k in keys):
                 lines[n] += " (not in the game)"
     return body[:i] + "\n".join(lines)
