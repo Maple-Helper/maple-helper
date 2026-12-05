@@ -69,6 +69,16 @@ FM_REPORTS = ("Community price check", "Player reported", "Saw it in a shop? Add
 # which reference each drop comes from: OSMLib's rate, an MSEA tag)
 MSEA_HEAD = re.compile(r"^(?:MSEA )?reference drops\s*$", re.I)
 _MSEA_DROPS = MSEA_HEAD
+# a row of an item page's "Dropped By" list since 2026-12-05: the monster and its level on one line ("Iron Hog Lv.
+# 28", before: "Iron Hog", then "Lv 28"); the reference list's first row starts with its heading and count
+# ("Reference drops 5 not seen in Classic yet Yeti Lv. 65")
+_DROPPER_ROW = re.compile(r"^(?:Reference drops \d+ not seen in Classic yet )?(.*?)(?: Lv\. (\d+))?$")
+
+
+def dropper_row(line: str) -> tuple[str, int | None]:
+    """The monster one row of an item page's "Dropped By" list names, and its level when the row says it."""
+    m = _DROPPER_ROW.match(line.strip())
+    return m.group(1), int(m.group(2)) if m.group(2) else None
 EXP_GUIDE = "guide/exp-table-level-1-to-100"
 RELEASE_GUIDE = "guide/maplestory-classic-worlds-release-date"
 
