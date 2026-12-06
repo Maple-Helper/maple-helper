@@ -15,6 +15,8 @@ _BYLINE = re.compile(r"^(.+?) ((?:[A-Z][a-z]{2} \d{1,2}, \d{4})|(?:\d+[smhd] ago
 # the page's sections after the notes: where they end
 _AFTER_NOTES = ("Observed Stat Rolls", "Dropped By", "Needed By", "Stacking & conflicts", "Animations", "Cash Shop",
                 "MSEA Reference Drops", "Free Market", "Where to buy", "Recipes", "Quests", "Change history")
+# ...and the market's heading, named after the item since December 2026 ("Premium Pet Food Price in the Free Market")
+_MARKET_HEAD = " Price in the Free Market"
 # the notes' heading: "Nia Notes" since NiaMeowDB's 2026-10-11 pages, "Meow Notes" before
 NOTES_HEADS = ("Nia Notes", "Meow Notes")
 NOTE_MIN = 40               # a line this short isn't a note's text (a heading, a label, a list's name)
@@ -25,6 +27,8 @@ _STATS_END = ("Male", "Female", "Tradeable", "Untradeable", "Weapon Details", "W
 _PROSE = re.compile(r"[a-z]\. [A-Z].*\.$")
 # the site's watchlist button, kept as a line by pages fetched before the scraper dropped it (400 items, November 2026)
 _SITE_BUTTONS = {"Watch", "Add to watchlist"}
+# ...and its stat value button under a scroll's stats ("What +4 W.ATK is worth for your build", December 2026)
+_WORTH_BUTTON = re.compile(r"^What .+ is worth for your build$")
 
 
 @dataclass
@@ -53,7 +57,7 @@ def details(kb, key: str) -> Details:
         for ln in lines[at + 1:at + 30]:
             if not ln or ln.startswith(_STATS_END):
                 break
-            if not _PROSE.search(ln) and ln not in _SITE_BUTTONS:
+            if not _PROSE.search(ln) and ln not in _SITE_BUTTONS and not _WORTH_BUTTON.match(ln):
                 out.stats.append(ln)
         out.trade = next((ln for ln in lines[at + 1:at + 40] if ln in ("Tradeable", "Untradeable")), "")
     title = next((n for n, ln in enumerate(lines) if ln.startswith("# ")), None)
@@ -82,13 +86,17 @@ def needed_by(kb, key: str) -> tuple[list[dict], list[dict]]:
     return quests, recipes
 
 
+def _section_end(line: str) -> bool:
+    return line in _AFTER_NOTES or line.endswith(_MARKET_HEAD)
+
+
 def _notes(lines: list[str]) -> tuple[list[str], list[Post]]:
     head = next((h for h in NOTES_HEADS if h in lines), None)
     if head is None:
         return [], []
     i = lines.index(head) + 1
     about: list[str] = []
-    while i < len(lines) and lines[i] != "M" and lines[i] not in _AFTER_NOTES and len(lines[i]) >= NOTE_MIN:
+    while i < len(lines) and lines[i] != "M" and not _section_end(lines[i]) and len(lines[i]) >= NOTE_MIN:
         about.append(lines[i])
         i += 1
     posts: list[Post] = []
@@ -97,7 +105,7 @@ def _notes(lines: list[str]) -> tuple[list[str], list[Post]]:
         text = []
         # a post's text: its lines up to the next post or the next section (a post can run over several lines,
         # with a short label line in it: "Leaf Points (1,000) Exchange Coupon")
-        while i < len(lines) and lines[i] != "M" and lines[i] not in _AFTER_NOTES:
+        while i < len(lines) and lines[i] != "M" and not _section_end(lines[i]):
             text.append(lines[i])
             i += 1
         while text and len(text[-1]) < NOTE_MIN:
