@@ -146,6 +146,18 @@ _DROP_ROW_HEAD = re.compile(r"^\d+ not seen in Classic yet ")
 def drop_row_name(line: str) -> str:
     """The item name of one line of a monster's drop list, in the old layout (the name alone) or the new one."""
     return _DROP_ROW_TAIL.sub("", _DROP_ROW_HEAD.sub("", line.strip()))
+
+
+# a row of an item page's "Dropped By": the monster alone before December 2026, "Iron Hog Lv. 28" since, and the
+# list's first row after its heading ("Reference drops 5 not seen in Classic yet Yeti Lv. 65", "Old MapleSEA
+# Reference · 3 more monsters Unconfirmed in MapleStory Classic Dark Leatty Lv. 33")
+_DROPPER_HEAD = re.compile(r"^.*?(?:not seen in Classic yet|Unconfirmed in MapleStory Classic) ")
+_DROPPER_LEVEL = re.compile(r" Lv\. \d+$")
+
+
+def dropper_name(line: str) -> str:
+    """The monster name of one row of an item page's "Dropped By" list, in the old layout or the new one."""
+    return _DROPPER_LEVEL.sub("", _DROPPER_HEAD.sub("", line.strip()))
 NAMES_TABLE = "names.tsv"     # key, category, name, type: one line per entity, for the AI to grep (tables.py)
 REWARDS_TABLE = "rewards.tsv"  # quest -> item rewards, one line per reward (tables.py)
 COMMUNITY_FILE = "community.json"     # players' drop and mesos reports per monster (tools/scrape_community.py)
@@ -1095,7 +1107,7 @@ class KnowledgeBase:
     def _dropped_by(self, item: str, monster: str) -> bool:
         page = self.page(item)
         i = page.find("Dropped By")
-        return i >= 0 and re.search(rf"^{re.escape(monster)}$", page[i:], re.M) is not None
+        return i >= 0 and any(dropper_name(ln) == monster for ln in page[i:].split("\n"))
 
     @cached_property
     def droppers(self) -> dict[str, list[str]]:
