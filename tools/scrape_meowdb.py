@@ -55,7 +55,7 @@ DELAY_SECONDS = 10.0
 SOURCE = "NiaDB (meowdb.com)"
 # how a page is turned into text: bump it with every change to main_text/scrape_one's output, so the patch notes
 # don't call every re-parsed page "updated" (the SITE_TOOLS change did: 186 monsters "updated", nothing new)
-PARSER_VERSION = 6        # 6: the site's "Watch" button is not page text
+PARSER_VERSION = 7        # 7: the item page's "What +4 W.ATK is worth for your build" link is not page text
 
 # sitemap path prefix -> (category name, path depth that marks an entity page)
 CATEGORIES = {
@@ -177,9 +177,11 @@ def json_ld(page: str) -> list[dict]:
     return found
 
 
-# rows of the site's own tools, not game data: the monster page's "Check your build against <monster>" panel
+# rows of the site's own tools, not game data: the monster page's "Check your build against <monster>" panel, the
+# item page's "What +4 W.ATK is worth for your build" link under its stats (December 2026, 288 items)
 SITE_TOOLS = re.compile(r"Check your build against |Your damage on it How hard it hits you|Scroll Simulator for "
-                        r"|Ad blocked\? |Buy us a coffee|Upvote what you've seen|Items players have personally seen drop")
+                        r"|Ad blocked\? |Buy us a coffee|Upvote what you've seen|Items players have personally seen drop"
+                        r"|What .+ is worth for your build$")
 # the site's own controls and placeholders, whole lines ("Next →" on 3,917 pages, "Log in to sell or buy" on 2,577)
 # ("Add to watchlist" is "Watch" since November 2026, on its own line under an item's header)
 SITE_LINES = {"Loading...", "Loading…", "Calculate", "Add to watchlist", "Watch", "Next →", "🐾", "Log in to sell or buy",

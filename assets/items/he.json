@@ -6796,8 +6796,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/218": {
+"en": "A box containing a random interior item you can place in your home. You can obtain one of the following items.",
+"he": "קופסה עם פריט ריהוט אקראי שאפשר להציב בבית שלכם. אפשר לקבל אחד מהפריטים הבאים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2180": {
 "en": "Chief Hat is a early-game cash hat, equippable in MapleStory Classic.",
@@ -6840,8 +6846,14 @@
 "he": "Mesoranger Black Helmet הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/219": {
+"en": "A box locked away with a powerful magical lock. Apparently there are jewels inside.",
+"he": "קופסה שננעלה במנעול קסם חזק. מסתבר שיש בפנים תכשיטים.",
+"alt": [
+{
 "en": "A box with a variety of outfits recommended by Natalia.",
 "he": "קופסה עם מגוון תלבושות ש-Natalia ממליצה עליהן."
+}
+]
 },
 "item/2190": {
 "en": "Red Feather Bandana is a early-game cash hat, equippable in MapleStory Classic.",
@@ -9360,9 +9372,13 @@
 "he": "קריסטל מסתורי שספוג במקור הכוח."
 },
 "item/268": {
-"en": "Can be used on suspected botters. Usable only when a suspect is hunting. Cannot be used again on the same player within 10 minutes.",
-"he": "אפשר להשתמש בו על שחקנים שחשודים בשימוש בבוט. אפשר להשתמש בו רק כשהחשוד באמצע ציד. אי אפשר להשתמש בו שוב על אותו שחקן בתוך 10 דקות.",
+"en": "Can be used on suspected botters. Usable only when a suspect is hunting. Cannot be used again on the same player within 2 minutes.",
+"he": "אפשר להשתמש בו על שחקנים שחשודים בשימוש בבוט. אפשר להשתמש בו רק כשהחשוד באמצע ציד. אי אפשר להשתמש בו שוב על אותו שחקן בתוך 2 דקות.",
 "alt": [
+{
+"en": "Can be used on suspected botters. Usable only when a suspect is hunting. Cannot be used again on the same player within 10 minutes.",
+"he": "אפשר להשתמש בו על שחקנים שחשודים בשימוש בבוט. אפשר להשתמש בו רק כשהחשוד באמצע ציד. אי אפשר להשתמש בו שוב על אותו שחקן בתוך 10 דקות."
+},
 {
 "en": "Can be used on suspected botters. Usable only when a suspect is hunting.",
 "he": "אפשר להשתמש בו על שחקנים שחשודים בשימוש בבוט. אפשר להשתמש בו רק כשהחשוד באמצע ציד."
@@ -10700,8 +10716,14 @@
 "he": "כוכבי זריקה עשויים מפלדה. כשהם נגמרים, צריך לטעון אותם מחדש."
 },
 "item/2970": {
+"en": "A light, stylish chair that seems to be sent from the heavens. Recover 30 HP every 10 seconds.",
+"he": "כיסא קליל ומסוגנן שנראה כאילו נשלח מהשמיים. משחזרים 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "A light, stylish chair that seems to be sent from the heavens. Recover 30 HP and 30 MP every 10 seconds.",
 "he": "כיסא קליל ומסוגנן שנראה כאילו נשלח מהשמיים. משחזרים 30 HP ו-30 MP כל 10 שניות."
+}
+]
 },
 "item/2971": {
 "en": "When you sit in this chair, 50 HP are recovered every 10 seconds.",
@@ -10716,8 +10738,14 @@
 "he": "משחזר 30 HP ו-30 MP כל 10 שניות."
 },
 "item/2974": {
+"en": "Relax and enjoy a bath in this spacious wooden tub. Restores an additional 30 HP every 10 seconds.",
+"he": "תירגעו ותיהנו מאמבטיה באמבט העץ המרווח הזה. משחזר עוד 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "Relax and enjoy a bath in this spacious wooden tub.",
 "he": "תירגעו ותיהנו מאמבטיה באמבט העץ המרווח הזה."
+}
+]
 },
 "item/2975": {
 "en": "Have a seat with an adorable wind-up plush!",
@@ -10816,8 +10844,14 @@
 "he": "כשיושבים ב-It's a Hoot! Chair, משתחזרים 50 HP ו-50 MP כל 10 שניות."
 },
 "item/2997": {
+"en": "A chair with an adorable yet lazy panda chewing a bamboo stick. You can recover 30 HP every 10 seconds.",
+"he": "כיסא עם פנדה מקסימה אבל עצלנית שלועסת מקל במבוק. אפשר לשחזר 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "A chair with an adorable yet lazy panda chewing a bamboo stick. You can recover 50 HP and 50 MP every 10 seconds.",
 "he": "כיסא עם פנדה מקסימה אבל עצלנית שלועסת מקל במבוק. אפשר לשחזר 50 HP ו-50 MP כל 10 שניות."
+}
+]
 },
 "item/2998": {
 "en": "A chair with a fuzzy kitty rubbing its face on its body. You can recover 50 HP and 50 MP every 10 seconds.",
@@ -10840,8 +10874,14 @@
 "he": "כוכבי זריקה עשויים מפלדה. כשהם נגמרים, צריך לטעון אותם מחדש."
 },
 "item/3000": {
+"en": "Catch your breath and relax by sitting on this chair to recover HP+30 every 10 seconds.",
+"he": "תנשמו ותירגעו בישיבה על הכיסא הזה כדי לשחזר HP+30 כל 10 שניות.",
+"alt": [
+{
 "en": "Catch your breath and relax by sitting on this chair to recover HP+50/MP+30 every 10 seconds.",
 "he": "תנשמו ותירגעו בישיבה על הכיסא הזה כדי לשחזר HP+50/MP+30 כל 10 שניות."
+}
+]
 },
 "item/3001": {
 "en": "Why is this Ribbon Pig so sad? Sit and comfort him to recover 50 HP and MP every 10 seconds.",
@@ -20206,8 +20246,14 @@
 "he": "I Like Money הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/3930": {
+"en": "Chained Princess Face Accessory is an early-game cash eye accessory, equippable in MapleStory Classic.",
+"he": "Chained Princess Face Accessory הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"alt": [
+{
 "en": "Scouter (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
 "he": "Scouter (Alt) הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/3932": {
 "en": "State-of-the-art sunglasses, with an LED backlight.",
@@ -21300,8 +21346,14 @@
 "he": "אנטנות בהשראת פיות המערה, רכות וירוקות כמו הטחב של Forgotten Hollow."
 },
 "item/5582": {
+"en": "Moon Bunny Hat (Alt) (Moon Bunny PQ) is a low-level hat, equippable at level 15 or higher in MapleStory Classic. It grants +22 M.DEF and +15 MP. Comes with 7 upgrade slots.",
+"he": "Moon Bunny Hat (Alt) (Moon Bunny PQ) הוא כובע לרמות נמוכות, שאפשר לצייד מרמה 15 ומעלה ב-MapleStory Classic. הוא מעניק +22 M.DEF ו-+15 MP. מגיע עם 7 סלוטים לשדרוג.",
+"alt": [
+{
 "en": "Moon Bunny Hat (Alt) is a low-level hat, equippable at level 15 or higher in MapleStory Classic. It grants +22 M.DEF and +15 MP. Comes with 7 upgrade slots.",
 "he": "Moon Bunny Hat (Alt) הוא כובע לרמות נמוכות, שאפשר לצייד מרמה 15 ומעלה ב-MapleStory Classic. הוא מעניק +22 M.DEF ו-+15 MP. מגיע עם 7 סלוטים לשדרוג."
+}
+]
 },
 "item/5583": {
 "en": "Firefly Earrings is a mid-level earring, equippable at level 45 or higher in MapleStory Classic. It grants +35 M.DEF, +1 AVOID, +5 MP, and +2 CDMG. Comes with 5 upgrade slots.",
@@ -21782,5 +21834,61 @@
 "item/5626#about1": {
 "en": "Found in: Companion's Magic Box player reported",
 "he": "נמצא בתוך: Companion's Magic Box לפי דיווח של שחקנים"
+},
+"item/153#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "נועד לכובע של פט. ה-Jump נספר ב-Jump של הדמות שלכם, עד התקרה של 120."
+},
+"item/155#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "נועד לכובע של פט. ה-Jump נספר ב-Jump של הדמות שלכם, עד התקרה של 120."
+},
+"item/157#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "נועד לכובע של פט. ה-Jump נספר ב-Jump של הדמות שלכם, עד התקרה של 120."
+},
+"item/159#about0": {
+"en": "Goes on a pet hat . The Jump counts toward your character's Jump, up to the 120 cap.",
+"he": "נועד לכובע של פט. ה-Jump נספר ב-Jump של הדמות שלכם, עד התקרה של 120."
+},
+"item/154#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "נועד לכובע של פט. ה-Speed נספר ב-Speed של הדמות שלכם, עד התקרה של 140."
+},
+"item/156#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "נועד לכובע של פט. ה-Speed נספר ב-Speed של הדמות שלכם, עד התקרה של 140."
+},
+"item/158#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "נועד לכובע של פט. ה-Speed נספר ב-Speed של הדמות שלכם, עד התקרה של 140."
+},
+"item/160#about0": {
+"en": "Goes on a pet hat . The Speed counts toward your character's Speed, up to the 140 cap.",
+"he": "נועד לכובע של פט. ה-Speed נספר ב-Speed של הדמות שלכם, עד התקרה של 140."
+},
+"item/287#about0": {
+"en": "The Companion's Magic Box from KPQ can give a Black Sack: Mano or a Black Sack: Stumpy . Nexon brought them back in the November 24 update at a lower chance than before.",
+"he": "ה-Companion's Magic Box מ-KPQ יכול לתת Black Sack: Mano או Black Sack: Stumpy. Nexon החזירה אותם בעדכון של 24 בנובמבר, בסיכוי נמוך יותר מבעבר."
+},
+"item/3210": {
+"en": "Dark Musician Headphones is an early-game cash hat, equippable in MapleStory Classic.",
+"he": "Dark Musician Headphones הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/3243": {
+"en": "Chained Princess Ribbon is an early-game cash hat, equippable in MapleStory Classic.",
+"he": "Chained Princess Ribbon הוא פריט Cash מסוג כובע לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/4209": {
+"en": "Dark Musician Coat is an early-game cash overall, equippable in MapleStory Classic.",
+"he": "Dark Musician Coat הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/4228": {
+"en": "Chained Princess Coat is an early-game cash overall, equippable in MapleStory Classic.",
+"he": "Chained Princess Coat הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5624#about0": {
+"en": "Since the November 24 update, Turkeys appear in towns every hour and monsters no longer drop Turkey Eggs. An egg you already have still works, and its Turkey disappears after 3 minutes.",
+"he": "מאז העדכון של 24 בנובמבר, Turkeys מופיעים בערים כל שעה, ומפלצות כבר לא מפילות Turkey Eggs. ביצה שכבר יש לכם עדיין עובדת, וה-Turkey שלה נעלם אחרי 3 דקות."
 }
 }

@@ -80,6 +80,16 @@ def test_the_sites_watch_button_is_not_page_text():
         "Use · Scroll · No. 0037", "W.ATK +5", "Watch Out for Icy Path I"]
 
 
+def test_the_sites_build_link_is_not_page_text():
+    """An item page's "What +4 W.ATK is worth for your build" link (December 2026) is the site's tool, not the
+    item's: the item window showed it as a stat (kb-drift #224)."""
+    page = """<html><body><div>Explore the database</div><div>Items / One-Handed Axe Attack Scroll: Greater</div>
+<div>Use · Scroll · No. 0002</div><div>W.ATK +4</div><div><a>What +4 W.ATK is worth for your build</a></div>
+<div>Tradeable</div></body></html>"""
+    assert scrape_meowdb.main_text(page, "One-Handed Axe Attack Scroll: Greater").split("\n") == [
+        "Use · Scroll · No. 0002", "W.ATK +4", "Tradeable"]
+
+
 # ---------------------------------------------------------------- a night's scrape, simulated
 
 def _night(tmp_path, monkeypatch, site: dict[str, str | None], refresh: bool):

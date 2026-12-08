@@ -62,10 +62,28 @@ def exp_table(kb) -> dict[int, int]:
     return _exp_table(kb.page(EXP_GUIDE))
 
 
+# the guide's EXP/hr cell: "2,270,000" (until December 2026), a logged range since: "9.0K-9.1K est.", "19K-32K (Lv 27)",
+# "18K (Lv 20)" (pages/guide/best-grind-maps-every-level.md). The top of the range, as the old "Max EXP/hr" column
+_EXP_HR = re.compile(r"(?:[\d.,]+[KM]?-)?([\d.,]+)([KM]?)\b")
+
+
+def _exp_hr(cell: str) -> int | None:
+    m = _EXP_HR.match(cell)
+    if not m:
+        return None
+    if not m.group(2):
+        return _int(m.group(1))
+    try:
+        return round(float(m.group(1).replace(",", "")) * (1000 if m.group(2) == "K" else 1_000_000))
+    except ValueError:
+        return None
+
+
 @lru_cache(maxsize=4)
 def _brackets(page: str) -> tuple[Bracket, ...]:
     out: list[Bracket] = []
     current = None
+    head: dict[str, int] | None = None
     for line in page.splitlines():
         m = re.fullmatch(r"Level (\d+)-(\d+)", line.strip())
         if m:
@@ -74,14 +92,24 @@ def _brackets(page: str) -> tuple[Bracket, ...]:
             if current is None:
                 current = Bracket(lo, hi)
                 out.append(current)
+            head = None
             continue
         cols = [c.strip() for c in line.split(" | ")]
-        if current is None or len(cols) < 6 or cols[0] == "Map":
+        if cols[0] == "Map" and len(cols) >= 4:
+            # the columns by their header: the site added "Mesos rank" before "Dominant mob" (December 2026), and
+            # its party picks table has no "Dominant mob" at all
+            names = {"Max EXP/hr": "EXP/hr"}
+            head = {names.get(c, c): n for n, c in enumerate(cols)}
+            if not {"Street", "EXP/hr", "Dominant mob", "Why"} <= head.keys():
+                head = None
             continue
-        mob = re.fullmatch(r"(.+?) \(lv(\d+)\)", cols[3])
-        exp_hr = _int(cols[2])
+        if current is None or head is None or len(cols) < len(head):
+            continue
+        mob = re.fullmatch(r"(.+?) \(lv(\d+)\)", cols[head["Dominant mob"]])
+        exp_hr = _exp_hr(cols[head["EXP/hr"]])
         if mob and exp_hr and not any(s.map == cols[0] for s in current.spots):
-            current.spots.append(Spot(cols[0], cols[1], exp_hr, mob.group(1), int(mob.group(2)), cols[5]))
+            current.spots.append(Spot(cols[0], cols[head["Street"]], exp_hr, mob.group(1), int(mob.group(2)),
+                                      cols[head["Why"]]))
     for b in out:
         b.spots.sort(key=lambda s: -s.exp_hr)
     return tuple(out)

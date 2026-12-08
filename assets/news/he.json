@@ -362,6 +362,27 @@
   "commentary": "",
   "body_hash": "ed5ad0dfae6f651a"
  },
+ "nexon-48936": {
+  "summary": "עדכון ל-Mystery Fashion Crate!",
+  "source_hash": "0e2e3bc2db8b5931",
+  "title": "עדכון ה-Cash Shop של Classic World: 2 בדצמבר",
+  "highlights": [
+   "עדכון Mystery Fashion Crate: לפי UTC: יום רביעי, 2 בדצמבר, 8:00 - יום רביעי, 16 בדצמבר, 7:59",
+   "מבצעים מתמשכים",
+   "Aurora Stamp Deals: לפי UTC: יום שני, 23 בנובמבר, 8:00 - יום שלישי, 8 בדצמבר, 23:59",
+   "עדכון Mystery Styles: לפי UTC: יום רביעי, 25 בנובמבר, 8:00 - יום רביעי, 9 בדצמבר (תחילת התחזוקה)",
+   "Regular Store Permit בהנחה: לפי UTC: יום רביעי, 18 בנובמבר (סוף התחזוקה) - יום רביעי, 9 בדצמבר (תחילת התחזוקה)",
+   "עדכון Signature Skin Color Coupon: מבצע מתמשך",
+   "Beauty Essentials Pack: מבצע מתמשך",
+   "Convenience Essentials Pack: מבצע מתמשך",
+   "Pet Booster Essentials Pack: מבצע מתמשך",
+   "Equip Covers ל-10 ימים: ה-Equip Covers ל-10 ימים, שהיו אמורים לרדת מהמכירה בעדכון קודם של ה-Cash Shop, יישארו זמינים עד להודעה חדשה.",
+   "Aurora Stamp Shop Season 1: לפי UTC: יום שלישי, 6 באוקטובר 2026 (סיום התחזוקה) - יום רביעי, 13 בינואר 2027, 7:59",
+   "Aurora Mystery Fashion Crate: לפי UTC: יום שלישי, 6 באוקטובר 2026 (סיום התחזוקה) - יום רביעי, 13 בינואר 2027, 7:59"
+  ],
+  "commentary": "",
+  "body_hash": "d823ec86ba76f1a7"
+ },
  "nexon-48938": {
   "summary": "תחזוקת ה-Cash Shop הסתיימה.",
   "source_hash": "07bab5cd3bd0da2f",
@@ -385,5 +406,22 @@
   ],
   "commentary": "",
   "body_hash": "d91a540ab7f01176"
+ },
+ "nexon-49181": {
+  "summary": "הצצה לעדכון דצמבר של MapleStory Classic World: Hearth and Hollow!",
+  "source_hash": "7b4316e63671ded6",
+  "title": "הצצה לעדכון Hearth and Hollow",
+  "highlights": [
+   "Guild Headquarters: EXP על כל שלב שעוברים",
+   "קישוט עץ חג המולד",
+   "In Preparation for the Party: EXP",
+   "Find the Lost Rudolph",
+   "Torr’s Horn",
+   "Tasty Snowball from Happyville: Checkered Rocker",
+   "A Gift From Cliff: פריט צריכה אקראי אחד של חג המולד",
+   "Maple Claws’ Gift Box: פריט צריכה אקראי אחד של חג המולד"
+  ],
+  "commentary": "",
+  "body_hash": "dc8393643682af77"
  }
 }

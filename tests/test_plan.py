@@ -77,6 +77,29 @@ def test_one_tip_at_a_time_job_first_then_map():
     assert tip.kind == "map" and "Line 2 <Area 1>" in t(tip.key, **tip.args)
 
 
+def test_the_grind_guides_december_table_reads_its_columns_by_name():
+    """The guide's table gained a "Mesos rank" column before "Dominant mob" and logs EXP/hr as a range (December
+    2026): no bracket read a spot, and the plan named no monster past level 8 (kb-drift #224)."""
+    page = """Level 1-10
+Map | Street | EXP/hr | Mesos rank | Dominant mob | Portals to pots | Why
+L Forest I | Victoria Road | 9.0K-9.1K est. | #178 | Ribbon Pig (lv10) | 3 (Kerning City Pharmacy) | Broad mix.
+The Tree That Grew II | Victoria Road | 5.1K-5.4K est. | #146 | Slime (lv6) | 4 (Ellinia Department Store) | Clean.
+Level 11-15
+Map | Street | EXP/hr | Mesos rank | Dominant mob | Portals to pots | Why
+West Rocky Mountain III | Victoria Road | 18K (Lv 20) | #131 | Green Mushroom (lv14) | 5 (Perion) | Mushrooms.
+Line 1 <Area 1> | Kerning City Subway | 19K-32K (Lv 27) | #127 | Bubbling (lv15) | 3 (Kerning City Pharmacy) | Clean.
+Party and loot picks
+Map | Mob levels | EXP/hr | Mesos rank | Portals to pots | Pick it for
+Ant Tunnel I | 20-24 | 70K | #40 | 6 (Pharmacy) | Loot.
+"""
+    kb = SimpleNamespace(page=lambda k: page if k == plan.GRIND_GUIDE else "")
+    low, mid = plan.brackets(kb)
+    assert [(s.map, s.street, s.exp_hr, s.mob, s.mob_level, s.why) for s in low.spots] == [
+        ("L Forest I", "Victoria Road", 9100, "Ribbon Pig", 10, "Broad mix."),
+        ("The Tree That Grew II", "Victoria Road", 5400, "Slime", 6, "Clean.")]
+    assert [(s.map, s.exp_hr) for s in mid.spots] == [("Line 1 <Area 1>", 32000), ("West Rocky Mountain III", 18000)]
+
+
 @pytest.mark.skipif(not (REAL_KB / "index.json").exists(), reason="no real knowledge base")
 def test_real_guides_parse():
     from maplehelper.kb import KnowledgeBase

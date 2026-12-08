@@ -670,6 +670,25 @@ def test_a_drop_line_picks_the_item_its_level_and_page_name(tmp_path):
     assert kb.monster_drops("monster/1") == ["item/2", "item/4"]
 
 
+def test_an_item_page_that_writes_the_dropping_monsters_level_still_names_it(tmp_path):
+    """Since December 2026 an item's "Dropped By" list writes "Iron Hog Lv. 28" on one line, its first row after the
+    list's count ("Reference drops 5 not seen in Classic yet Yeti Lv. 65"): the tie between two same-named items
+    fell to the first one, and Iron Hog dropped the Lv 40 earring "Blue Moon" (kb-drift #224)."""
+    drops = "Drops (MS Classic)\nReference drops\nBlue Moon MSEA\nDark Shadow MSEA\nSource: OSMLib\n"
+    kb = small_kb(tmp_path, [
+        {**ent("item/1", "Blue Moon", **{"Level Requirement": 40}), "type": "Equip / Earrings"},
+        {**ent("item/2", "Blue Moon", **{"Level Requirement": 50}), "type": "Equip / Top"},
+        {**ent("item/3", "Dark Shadow", **{"Level Requirement": 40}), "type": "Equip / Top"},
+        {**ent("item/4", "Dark Shadow", **{"Level Requirement": 40}), "type": "Equip / Top"},
+        ent("monster/1", "Iron Hog", Level=28),
+    ], {}, {"monster/1": drops,
+            "item/1": "Dropped By\nReference drops 1 not seen in Classic yet Jr. Iron Hog Lv. 33\n",
+            "item/2": "Dropped By\nReference drops 2 not seen in Classic yet Yeti Lv. 65\nIron Hog Lv. 28\n",
+            "item/3": "Dropped By\nYeti Lv. 65\n",
+            "item/4": "Dropped By\nReference drops 1 not seen in Classic yet Iron Hog Lv. 28\n"})
+    assert kb.monster_drops("monster/1") == ["item/2", "item/4"]
+
+
 @needs_kb
 def test_instant_acc_answer_uses_the_level_the_question_names(real):
     """"acc needed for lupin at level 25" answered for the character's level 50 (86 ACC, far too low)."""
