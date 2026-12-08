@@ -99,6 +99,24 @@ def test_the_sites_watch_button_is_not_a_stat_line():
     assert itemdetails.details(_KB(page), "item/37").stats == ["W.ATK +5"]
 
 
+def test_the_markets_heading_is_not_a_note():
+    """The Free Market section's heading names the item ("Premium Pet Food Price in the Free Market", December
+    2026): right under the Nia Notes it was read as one more note, and listed as text to translate."""
+    page = "# Premium Pet Food\nUse · Pet Food · No. 3170\nTradeable\nNia Notes\n" \
+           "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.\n" \
+           "Premium Pet Food Price in the Free Market\nWindia Zenith\n"
+    assert itemdetails.details(_KB(page, "Premium Pet Food"), "item/3170").about == [
+        "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness."]
+
+
+def test_the_sites_build_link_is_not_a_stat_line():
+    """NiaDB put a "What +4 W.ATK is worth for your build" link under a scroll's stats (December 2026, 288 items):
+    the item window showed it as an untranslated stat (kb-drift #224)."""
+    page = "# One-Handed Axe Attack Scroll: Greater\nUse · Scroll · No. 0002\nW.ATK +4\n" \
+           "What +4 W.ATK is worth for your build\nNPC Sell-back (per unit) 1 mesos\nTradeable\n"
+    assert itemdetails.details(_KB(page), "item/2").stats == ["W.ATK +4", "NPC Sell-back (per unit) 1 mesos"]
+
+
 def test_opens_right_of_the_chat_or_left_when_there_is_no_room():
     chat = QRect(400, 60, 624, 664)
     at = itemview.beside(chat, SIZE, [SCREEN])

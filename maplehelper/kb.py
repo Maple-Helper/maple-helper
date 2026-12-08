@@ -1093,9 +1093,13 @@ class KnowledgeBase:
         return fit[0]
 
     def _dropped_by(self, item: str, monster: str) -> bool:
+        """The item page's "Dropped By" list names the monster: its name alone on a line, or since December 2026 with
+        its level ("Iron Hog Lv. 28"), the list's first row after its heading ("Reference drops 5 not seen in Classic
+        yet Yeti Lv. 65", pages/item/1088.md)."""
         page = self.page(item)
         i = page.find("Dropped By")
-        return i >= 0 and re.search(rf"^{re.escape(monster)}$", page[i:], re.M) is not None
+        return i >= 0 and re.search(rf"(?:^|(?<= yet )|(?<= Classic )){re.escape(monster)}(?: Lv\. \d+)?$",
+                                    page[i:], re.M) is not None
 
     @cached_property
     def droppers(self) -> dict[str, list[str]]:
