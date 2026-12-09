@@ -98,6 +98,38 @@ def test_parse_fallback_keeps_the_opening_and_finds_unlabeled_contents():
     assert g.sections[2][1] == ["Grendel the Really Old"]
 
 
+NUMBERED_PAGE = """---
+{"name": "Mesos Guide", "category": "guide"}
+---
+
+# Mesos Guide: How to Make and Save Mesos
+
+Save on potions.
+
+Contents
+Spend less to kill each mob Magicians
+Warriors
+Hunt for mesos and EXP
+Tip #1: Spend less to kill each mob
+1 . 1 Magicians
+Turn OFF Magic Guard
+1 . 2 Warriors
+Use a longer weapon.
+Tip #2: Hunt for mesos and EXP
+Pick maps with good drops.
+"""
+
+
+def test_numbered_headings_still_end_the_contents_and_open_their_sections():
+    """NiaDB's mesos guide numbers its headings ("Tip #1: ...", "1 . 1 Magicians") but not its contents list:
+    the whole article read as contents and the reader showed nothing."""
+    g = guides.parse("guide/mesos-guide", NUMBERED_PAGE)
+    assert [h for h, _ in g.sections] == ["Spend less to kill each mob", "Magicians", "Warriors",
+                                          "Hunt for mesos and EXP"]
+    assert g.sections[1][1] == ["Turn OFF Magic Guard"]
+    assert g.sections[3][1] == ["Pick maps with good drops."]
+
+
 @pytest.mark.parametrize("key,cat", [("guide/fighter-class-guide", "classes"),
                                      ("guide/best-grind-maps-every-level", "leveling"),
                                      ("guide/weapon-reach", "mechanics"),

@@ -498,8 +498,14 @@
   "he": "אספו Pumpkin Piece, Pie Flour ו-Milk Jug שנופלים ממפלצות מרמה 10 ומעלה, והביאו אותם ל-Grandma Benson ב-Henesys וב-Kerning City כדי להחליף אותם במתנות."
  },
  "quest/500014": {
-  "en": "The turkeys Grandma Benson meant to cook have escaped and are hiding as Turkey Egg. Use a Turkey Egg dropped by monsters Lv. 10 and above to hatch a Turkey and keep whatever it drops!",
-  "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומתחבאים בתור Turkey Egg. השתמשו ב-Turkey Egg שנופל ממפלצות מרמה 10 ומעלה כדי לבקוע Turkey, ותשאירו לעצמכם את כל מה שהוא מפיל!"
+  "en": "The turkeys Grandma Benson meant to cook have escaped and are running loose in the towns. Defeat the Turkey you find in town and keep whatever it drops!",
+  "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומסתובבים חופשי בערים. הביסו את ה-Turkey שתמצאו בעיר, ותשאירו לעצמכם את כל מה שהוא מפיל!",
+  "alt": [
+   {
+    "en": "The turkeys Grandma Benson meant to cook have escaped and are hiding as Turkey Egg. Use a Turkey Egg dropped by monsters Lv. 10 and above to hatch a Turkey and keep whatever it drops!",
+    "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומתחבאים בתור Turkey Egg. השתמשו ב-Turkey Egg שנופל ממפלצות מרמה 10 ומעלה כדי לבקוע Turkey, ותשאירו לעצמכם את כל מה שהוא מפיל!"
+   }
+  ]
  },
  "quest/500015": {
   "en": "Go and hear what Tory has to say.",
