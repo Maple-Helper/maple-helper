@@ -570,7 +570,7 @@
   },
   "news/he.json": {
    "contract": 1,
-   "sha256": "a1567bfeb93ec5f5e41571cfad500ed6a1cf618d240ee2ab61c3136b31ea28fa"
+   "sha256": "b265a230263d2db91fe50ba691f1f270a19175122a34cb39aa7359c5a59a3038"
   },
   "official/facts.json": {
    "contract": 1,
@@ -582,7 +582,7 @@
   },
   "quest_tasks/he.json": {
    "contract": 1,
-   "sha256": "abc9b553c2570ac7302ef0ce034a957a6868ca24bd14e44e76b432f8346e826d"
+   "sha256": "7c0a4e9bdc62fb9e32e6ad6049272c881e8a9409f187e5701d738eaeaec99f0a"
   },
   "skill_changes/he.json": {
    "contract": 1,
