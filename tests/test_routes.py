@@ -229,6 +229,36 @@ def test_scrape_keeps_the_route_data_it_needs(monkeypatch, tmp_path):
     assert scrape_meowdb.scrape_routes() == 0 and (tmp_path / "routes.json").exists()
 
 
+def test_a_map_the_site_lists_before_its_page_waits_for_the_page(monkeypatch, tmp_path):
+    """NiaDB's map data listed 32 new maps a night before its sitemap had their pages (2026-12-10): routes.json named
+    maps the KB had no page for and the gate rejected the whole night. Such a map, and the portals to it, wait."""
+    import scrape_meowdb
+    maps = [{"id": "000000001", "name": "A", "portals": [{"name": "new", "toMapId": "000000009", "x": 0, "y": 0},
+                                                         {"name": "b", "toMapId": "000000002", "x": 1, "y": 1}],
+             "npcs": []},
+            {"id": "000000002", "name": "B", "portals": [], "npcs": []},
+            {"id": "000000009", "name": "New", "hasMinimapImage": False, "portals": [],
+             "npcs": [{"id": "8", "name": "Someone", "x": 0, "y": 0}]}]
+    asked = []
+
+    def fetch(url, binary=False):
+        asked.append(url)
+        return json.dumps(maps) if url == scrape_meowdb.MAPS_DATA else None
+    monkeypatch.setattr(scrape_meowdb, "fetch", fetch)
+    monkeypatch.setattr(scrape_meowdb, "KB", tmp_path)
+    (tmp_path / "index.json").write_text(json.dumps([{"key": "map/000000001"}, {"key": "map/000000002"},
+                                                     {"key": "npc/8"}]), encoding="utf-8")
+    assert scrape_meowdb.scrape_routes() == 1
+    data = json.loads((tmp_path / "routes.json").read_text(encoding="utf-8"))
+    assert [m["id"] for m in data["maps"]] == ["000000001", "000000002"]
+    assert data["maps"][0]["portals"] == [{"to": "000000002", "name": "b", "x": 1, "y": 1}]
+    assert scrape_meowdb.MAP_TERRAIN.format(id="000000009") not in asked      # nothing asked about it either
+    # the night its page comes, it is routed
+    assert scrape_meowdb.scrape_routes({"000000001", "000000002", "000000009"}) == 1
+    data = json.loads((tmp_path / "routes.json").read_text(encoding="utf-8"))
+    assert [m["id"] for m in data["maps"]] == ["000000001", "000000002", "000000009"]
+
+
 def test_validation_and_patch_notes(world, kb_copy, tmp_path):
     import shutil
 

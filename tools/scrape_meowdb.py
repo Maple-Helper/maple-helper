@@ -370,7 +370,7 @@ def scrape(limit: int | None, refresh: bool, changed_only: bool = False, rolling
         # so a night that only moves a pet's lifespan still publishes
         import meowdb_sections
         changes[0] += meowdb_sections.scrape(KB, fetch, 0)
-        changes[0] += scrape_routes()      # one file a night: the map connections the app routes with
+        changes[0] += scrape_routes(map_pages(index))   # one file a night: the map connections the app routes with
     except Blocked as err:
         print(f"::warning::meowdb.com answered {err}: its tool rules say stop, so no more requests to it this run. "
               "What was fetched before it is kept.", flush=True)
@@ -619,8 +619,21 @@ def write_routes(path: Path, data: dict) -> None:
                     + "\n]}\n", encoding="utf-8")
 
 
-def scrape_routes() -> int:
-    """Refresh routes.json; 1 when it changed. A failed download keeps the copy we have."""
+def map_pages(index: dict[str, dict] | None = None) -> set[str]:
+    """The ids of the maps the KB has a page for, from `index` or the index.json we have."""
+    if index is None:
+        try:
+            index = {e["key"]: e for e in json.loads((KB / "index.json").read_text(encoding="utf-8"))}
+        except (OSError, ValueError, KeyError, TypeError):
+            index = {}
+    return {k.partition("/")[2] for k in index if k.startswith("map/")}
+
+
+def scrape_routes(pages: set[str] | None = None) -> int:
+    """Refresh routes.json; 1 when it changed. A failed download keeps the copy we have. Only the maps the KB has a
+    page for (`pages`, default the index.json we have): the site's map data can list new maps a night or more before
+    its sitemap does (32 on 2026-12-10), and a route through a map the KB can't name is no route the app can show.
+    They come in the night their pages do."""
     raw = fetch(MAPS_DATA)
     try:
         maps = json.loads(raw) if raw else None
@@ -629,6 +642,14 @@ def scrape_routes() -> int:
     if not isinstance(maps, list) or not maps:
         print("routes: map data not available, keeping the previous routes.json")
         return 0
+    if pages is None:
+        pages = map_pages()
+    if pages:
+        waiting = [str(m.get("id")) for m in maps if isinstance(m, dict) and str(m.get("id")) not in pages]
+        if waiting:
+            print(f"routes: {len(waiting)} maps without a map page yet, left out until it comes, e.g. "
+                  + ", ".join(sorted(waiting)[:5]))
+        maps = [m for m in maps if isinstance(m, dict) and str(m.get("id")) in pages]
     path = KB / ROUTES
     try:
         old = json.loads(path.read_text(encoding="utf-8"))
