@@ -108,7 +108,7 @@ def _night(tmp_path, monkeypatch, site: dict[str, str | None], refresh: bool):
     monkeypatch.setattr(scrape_meowdb, "scrape_one", one)
     monkeypatch.setattr(meowdb_sections, "scrape", lambda kb, fetch, delay: 0)
     monkeypatch.setattr(scrape_news, "update", lambda kb, fetch, fetch_bytes=None: 0)
-    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda: 0)
+    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda pages=None: 0)
     scrape_meowdb.scrape(None, refresh=refresh, changed_only=not refresh)
     index = {e["key"]: e for e in json.loads((tmp_path / "index.json").read_text(encoding="utf-8"))}
     return index, json.loads((tmp_path / "last_run.json").read_text(encoding="utf-8"))
@@ -277,7 +277,7 @@ def test_a_blocked_night_keeps_the_kb_and_still_brings_the_news(tmp_path, monkey
         raise scrape_meowdb.Blocked(scrape_meowdb._blocked[0])
     monkeypatch.setattr(scrape_meowdb, "entity_urls", refused)
     monkeypatch.setattr(meowdb_sections, "scrape", lambda kb, fetch, delay: pytest.fail("asked meowdb again"))
-    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda: pytest.fail("asked meowdb again"))
+    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda pages=None: pytest.fail("asked meowdb again"))
     monkeypatch.setattr(scrape_news, "update", lambda kb, fetch, fetch_bytes=None: 1)
     scrape_meowdb.scrape(None, refresh=False, changed_only=True, rolling=400)
     run = json.loads((tmp_path / "last_run.json").read_text(encoding="utf-8"))
