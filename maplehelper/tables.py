@@ -882,8 +882,9 @@ def _shop_item(kb, cell: str) -> tuple[str, str, str]:
 
 
 def _loose(name: str) -> str:
-    """An item name without case, hyphens or plural s: "Subi Throwing-Stars" -> "subi throwing star"."""
-    return " ".join(w.removesuffix("s") for w in re.split(r"[\s-]+", name.lower()) if w)
+    """An item name without case, hyphens, slashes or plural s: "Subi Throwing-Stars" -> "subi throwing star",
+    "Silver / Black Stealer Pants" -> "silver black stealer pant" (the item page dropped the slash, 2026-12-11)."""
+    return " ".join(w.removesuffix("s") for w in re.split(r"[\s/-]+", name.lower()) if w)
 
 
 def _loose_items(kb) -> dict[str, str]:

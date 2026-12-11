@@ -295,6 +295,17 @@ def test_monsters_spawns_and_maps(tiny):
     assert (hhg["monsters"], hhg["npcs"], hhg["connects"]) == ("Ligator; Snail", "Arturo", "Snail Hunting Ground I")
 
 
+def test_a_shop_tables_slash_finds_the_item_page_that_dropped_it():
+    """NiaDB renamed item 1245 "Silver Black Stealer Pants" (2026-12-11) while Torin's shop still lists "Silver /
+    Black Stealer Pants": the shop row keeps finding its item, and a slash never makes two items one."""
+    class Fake:
+        _item_by_name = {"silver black stealer pants": "item/1245", "red / gold stealer pants": "item/1244",
+                         "arrows for bow": "item/1", "arrows for bows": "item/2"}
+    assert tables._shop_item(Fake(), "Silver / Black Stealer Pants") == ("Silver / Black Stealer Pants", "item/1245", "")
+    assert tables._shop_item(Fake(), "Red / Gold Stealer Pants")[1] == "item/1244"
+    assert tables._shop_item(Fake(), "Arrow for Bow")[1] == ""
+
+
 def test_npcs_and_shops(tiny):
     arturo = one(tables.rows(tiny, "npcs"), key="npc/5")
     assert (arturo["role"], arturo["map_key"], arturo["street"]) == ("Grocer · Shopkeeper", "map/010001010",

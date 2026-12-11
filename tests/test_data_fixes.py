@@ -890,13 +890,16 @@ def test_maps_whose_page_names_no_continent_are_in_the_game(real):
     City, new in the 2026-10-12 KB). On no continent the KB closes, they're in the game, with their NPCs. The set is
     pinned: a KB update that adds one gets a human look first. The 2026-10-22 KB adds Free Market rooms <12> to <20>,
     "Location Hidden Street" with no "/ Event". Its Shortcut (Tory) writes the same, but has no portal out and its
-    "Back to Town" is Forgotten Hollow Instance 080003300: the Hollow's, closed with it (the owner, 2026-10-22)."""
+    "Back to Town" is Forgotten Hollow Instance 080003300: the Hollow's, closed with it (the owner, 2026-10-22). The
+    2026-12-11 KB adds the Forgotten Hollow party quest's 9 maps (Down and Down to Road's End), "Location Hidden Street"
+    like the KPQ stages."""
     from maplehelper import availability
     o = availability.of(real)
     unplaced = sorted(k for k, c in o.map_cell.items() if o.map_place[c][0] == availability.NO_CONTINENT)
     newer = [k for k in ("map/088001000",) if real.get(k)]       # not in KBs published before 2026-10-12
     newer += [k for k in [f"map/0800020{n}" for n in range(12, 21)] if real.get(k)]      # 2026-10-22
     newer += [k for k in ("map/099999999",) if real.get(k)]      # White Room ("Location White Room / Hidden Street"), 2026-11-19
+    newer += [k for k in [f"map/080004{n}00" for n in range(9)] if real.get(k)]     # the FHPQ's 9 maps, 2026-12-11
     if "Forgotten Hollow" not in o.closed_areas:      # the Hollow's instances, Shortcut and Back to Town: open with it
         newer += [f"map/080003{n}00" for n in range(5) if real.get(f"map/080003{n}00")]
     assert unplaced == sorted([f"map/080000{n}00" for n in range(7)] + [f"map/080001{n}00" for n in range(4)]
