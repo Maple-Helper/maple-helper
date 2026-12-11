@@ -1,15 +1,33 @@
 {
+ "skill/assassin__critical-recovery": {
+  "en": "A critical hit no longer recovers MP (was 1% at Level 1, 10% at max). HP recovery is unchanged.",
+  "he": "פגיעה קריטית כבר לא מחזירה MP (היה 1% ברמה 1 ו-10% ברמה המקסימלית). החזרת ה-HP לא השתנתה."
+ },
  "skill/assassin__drain": {
   "en": "COT1: Drain always absorbed 15% of the damage dealt as HP. COT2: that absorb now triggers with a 12% chance. Damage and MP cost are unchanged at max level.",
   "he": "ב-COT1, Drain תמיד החזיר 15% מהנזק כ-HP. ב-COT2 ההחזרה הזו קורית רק בסיכוי של 12%. הנזק ועלות ה-MP ברמה המקסימלית לא השתנו."
  },
+ "skill/bandit__nimble-recovery": {
+  "en": "Dodging an attack no longer recovers MP (was 1% at Level 1, 10% at max). HP recovery is unchanged.",
+  "he": "התחמקות מהתקפה כבר לא מחזירה MP (היה 1% ברמה 1 ו-10% ברמה המקסימלית). החזרת ה-HP לא השתנתה."
+ },
  "skill/bandit__steal": {
-  "en": "Fixed a bug where a Steal that missed still made the monster drop mesos and items, stole an item and gave the buff.",
-  "he": "תוקן באג שבו Steal שהחטיא עדיין גרם למפלצת להפיל mesos ופריטים, גנב פריט ונתן את הבאף."
+  "en": "Attack Power on a successful steal +35 to +20 at max. Level 1 stays at +5.",
+  "he": "ה-Attack Power ב-Steal מוצלח ירד מ-+35 ל-+20 ברמה המקסימלית. ברמה 1 הוא נשאר +5.",
+  "alt": [
+   {
+    "en": "Fixed a bug where a Steal that missed still made the monster drop mesos and items, stole an item and gave the buff.",
+    "he": "תוקן באג שבו Steal שהחטיא עדיין גרם למפלצת להפיל mesos ופריטים, גנב פריט ונתן את הבאף."
+   }
+  ]
  },
  "skill/bowman__focus": {
   "en": "Accuracy now matches Evasion at every level: +1 to +5 at Level 1, +10 to +14 at Level 10, +20 to +25 at max. Evasion, MP cost and duration are unchanged.",
   "he": "ה-Accuracy שווה עכשיו ל-Evasion בכל רמה: מ-+1 ל-+5 ברמה 1, מ-+10 ל-+14 ברמה 10 ומ-+20 ל-+25 ברמה המקסימלית. ה-Evasion, עלות ה-MP ומשך הזמן לא השתנו."
+ },
+ "skill/bowman__power-knockback": {
+  "en": "Knocks back up to 3 monsters at Levels 1 to 5 (was 2), 4 at Levels 6 to 10 (was 2 or 3), 5 at Levels 11 to 14 (was 3) and 6 at max (was 4). Knockback distance 140 to 160 at Levels 1 to 7 and 170 to 180 at Levels 8 to 14; max stays 200. The tooltip range now reads 130 up to Level 7 and 150 from Level 8, where it read +30, +60 and +90.",
+  "he": "הודף עד 3 מפלצות ברמות 1 עד 5 (היה 2), 4 ברמות 6 עד 10 (היה 2 או 3), 5 ברמות 11 עד 14 (היה 3) ו-6 ברמה המקסימלית (היה 4). מרחק ההדיפה עלה מ-140 ל-160 ברמות 1 עד 7 ומ-170 ל-180 ברמות 8 עד 14; ברמה המקסימלית הוא נשאר 200. הטווח ב-Tooltip מציג עכשיו 130 עד רמה 7 ו-150 מרמה 8, במקום +30, +60 ו-+90."
  },
  "skill/bowman__the-eye-of-amazon": {
   "en": "Renamed from Amazon's Judgement to The Eye of Amazon .",
@@ -18,6 +36,10 @@
  "skill/cleric__heal": {
   "en": "Effect area 500 x 300 px to 500 x 180 px at Levels 1 to 15, 600 x 400 px to 600 x 180 px at Levels 16 to 30. Only the height changed.",
   "he": "אזור האפקט ירד מ-500 x 300 px ל-500 x 180 px ברמות 1 עד 15, ומ-600 x 400 px ל-600 x 180 px ברמות 16 עד 30. רק הגובה השתנה."
+ },
+ "skill/cleric__holy-arrow": {
+  "en": "Basic Attack 100 to 110 at Level 1, 160 to 170 at max.",
+  "he": "ה-Basic Attack עלה מ-100 ל-110 ברמה 1, ומ-160 ל-170 ברמה המקסימלית."
  },
  "skill/crusader__power-guard": {
   "en": "New to the Crusader book in COT2. In COT1 Power Guard was a Fighter (2nd job) skill.",
@@ -46,17 +68,31 @@
   "he": "חדש ב-COT2: מפלצת שנפגעת מ-Slow מאבדת גם 5 Evasion כל עוד הוא פועל. הורדת ה-Speed נשארה 30-."
  },
  "skill/fighter__axe-mastery": {
-  "en": "Bleed loses less damage on monsters 1 to 9 levels above you: about 11% more at 4 or 5 levels above, and 3% to 5% more at 1 or 9 levels above. From 10 levels above, nothing changed.",
-  "he": "ה-Bleed מאבד פחות נזק על מפלצות שנמצאות 1 עד 9 רמות מעליכם: בערך 11% יותר נזק כשהן 4 או 5 רמות מעליכם, ו-3% עד 5% יותר כשהן 1 או 9 רמות מעליכם. מ-10 רמות מעליכם ומעלה לא השתנה כלום."
+  "en": "Bleed chance 5% to 20% at Level 1, 25% to 40% at max. Bleed damage is unchanged.",
+  "he": "הסיכוי ל-Bleed עלה מ-5% ל-20% ברמה 1, ומ-25% ל-40% ברמה המקסימלית. הנזק של ה-Bleed לא השתנה.",
+  "alt": [
+   {
+    "en": "Bleed loses less damage on monsters 1 to 9 levels above you: about 11% more at 4 or 5 levels above, and 3% to 5% more at 1 or 9 levels above. From 10 levels above, nothing changed.",
+    "he": "ה-Bleed מאבד פחות נזק על מפלצות שנמצאות 1 עד 9 רמות מעליכם: בערך 11% יותר נזק כשהן 4 או 5 רמות מעליכם, ו-3% עד 5% יותר כשהן 1 או 9 רמות מעליכם. מ-10 רמות מעליכם ומעלה לא השתנה כלום."
+   }
+  ]
+ },
+ "skill/fighter__final-attack-axe": {
+  "en": "Final Attack now always swings, where it used to pick a swing or a stab 50/50. A swing hits harder with an axe: a one-handed axe uses 2.6 (was 1.8 on average) and a two-handed axe 3 (was 2.5).",
+  "he": "Final Attack תמיד מניף עכשיו, במקום לבחור בין הנפה לדקירה 50/50. הנפה פוגעת חזק יותר עם גרזן: גרזן ביד אחת משתמש ב-2.6 (היה 1.8 בממוצע) וגרזן דו-ידני ב-3 (היה 2.5)."
  },
  "skill/fighter__final-attack-sword": {
   "en": "Once enabled, Final Attack stays usable for 60 sec instead of 30 sec, at every level. The tooltip already said 60 sec.",
   "he": "אחרי שהוא מופעל, Final Attack נשאר זמין ל-60 שניות במקום 30 שניות, בכל הרמות. בתיאור הסקיל כבר היה כתוב 60 שניות."
  },
  "skill/fighter__rush": {
-  "en": "Rush now pulls monsters at once instead of waiting for the server, so they are less likely to snap back into you, and lag or high ping no longer stops the pull. Distance, damage and the boss rule are unchanged.",
-  "he": "Rush מושך עכשיו מפלצות מיד במקום לחכות לשרת, כך שפחות סביר שהן יקפצו חזרה אליכם, ולאג או פינג גבוה כבר לא עוצרים את המשיכה. המרחק, הנזק והכלל לגבי בוסים לא השתנו.",
+  "en": "Distance 130 to 140 at Level 1, 150 to 160 at max. Nexon's notes add that Fighters and Pages can now use it with a dagger equipped.",
+  "he": "המרחק עלה מ-130 ל-140 ברמה 1, ומ-150 ל-160 ברמה המקסימלית. ב-Patch Notes של Nexon נוסף ש-Fighters ו-Pages יכולים עכשיו להשתמש בו גם כשפגיון מצויד.",
   "alt": [
+   {
+    "en": "Rush now pulls monsters at once instead of waiting for the server, so they are less likely to snap back into you, and lag or high ping no longer stops the pull. Distance, damage and the boss rule are unchanged.",
+    "he": "Rush מושך עכשיו מפלצות מיד במקום לחכות לשרת, כך שפחות סביר שהן יקפצו חזרה אליכם, ולאג או פינג גבוה כבר לא עוצרים את המשיכה. המרחק, הנזק והכלל לגבי בוסים לא השתנו."
+   },
    {
     "en": "COT1: this slot was Power Guard (Fighter, 2nd job). COT2: Power Guard moved to Crusader (3rd job) and the slot is now Rush.",
     "he": "ב-COT1 המקום הזה היה Power Guard (של Fighter, ג'וב 2). ב-COT2, Power Guard עבר ל-Crusader (ג'וב 3), ובמקומו יש עכשיו Rush."
@@ -66,6 +102,14 @@
     "he": "המרחק ברמה 10 עלה מ-130 ל-150, כמו שכתוב בתיאור הסקיל. קודם הוא עלה רק ברמה 11."
    }
   ]
+ },
+ "skill/hunter__amazon-s-judgement": {
+  "en": "Slow chance on a critical hit 60% to 80% at Level 1. Max level is unchanged.",
+  "he": "הסיכוי ל-Slow בפגיעה קריטית עלה מ-60% ל-80% ברמה 1. הרמה המקסימלית לא השתנתה."
+ },
+ "skill/i-l-wizard__cold-beam": {
+  "en": "Basic Attack 110 to 120 at Level 1, 170 to 180 at max.",
+  "he": "ה-Basic Attack עלה מ-110 ל-120 ברמה 1, ומ-170 ל-180 ברמה המקסימלית."
  },
  "skill/i-l-wizard__slow": {
   "en": "New in COT2: enemies hit by Slow also lose 5 Evasion for the duration. The Speed reduction stays at -30.",
@@ -84,24 +128,58 @@
   "he": "ב-COT1, Blunt Weapon Mastery נתן Attack Power +20 ועוד סיכוי של 25% להמם ל-3 שניות. ב-COT2 הבונוס הזה הוחלף בסיכוי של 20% להתעלם מה-Weapon Defense של המפלצת, ותוספת ה-Attack Power וההימום הוסרו. ה-25% הישנים וה-20% החדשים הם אפקטים שונים, ולכן הם לא מוצגים כ\"לפני ואחרי\". ה-Mastery ברמה 10 לא השתנה."
  },
  "skill/page__final-attack-blunt-weapon": {
-  "en": "Renamed from Final Attack: Blunt Weapon to Final Attack: Blunt Weapon .",
-  "he": "השם של הסקיל עודכן (Final Attack: Blunt Weapon)."
+  "en": "Damage 270% to 280% at Level 1, 360% to 370% at max. It now always swings, where it used to pick a swing or a stab 50/50: a one-handed blunt weapon uses 2.6 (was 1.8 on average) and a two-handed one 3 (was 2.5).",
+  "he": "הנזק עלה מ-270% ל-280% ברמה 1, ומ-360% ל-370% ברמה המקסימלית. הוא תמיד מניף עכשיו, במקום לבחור בין הנפה לדקירה 50/50: נשק קהה ביד אחת משתמש ב-2.6 (היה 1.8 בממוצע) ונשק קהה דו-ידני ב-3 (היה 2.5).",
+  "alt": [
+   {
+    "en": "Renamed from Final Attack: Blunt Weapon to Final Attack: Blunt Weapon .",
+    "he": "השם של הסקיל עודכן (Final Attack: Blunt Weapon)."
+   }
+  ]
+ },
+ "skill/page__final-attack-sword": {
+  "en": "Damage 270% to 280% at Level 1, 360% to 370% at max.",
+  "he": "הנזק עלה מ-270% ל-280% ברמה 1, ומ-360% ל-370% ברמה המקסימלית."
  },
  "skill/page__rush": {
   "en": "COT1: this slot was Power Guard (Page, 2nd job). COT2: Power Guard moved to White Knight (3rd job) and the slot is now Rush.",
   "he": "ב-COT1 המקום הזה היה Power Guard (של Page, ג'וב 2). ב-COT2, Power Guard עבר ל-White Knight (ג'וב 3), ובמקומו יש עכשיו Rush."
  },
+ "skill/page__threaten": {
+  "en": "Now affects up to 6 monsters at every level (was 4).",
+  "he": "משפיע עכשיו על עד 6 מפלצות בכל רמה (היה 4)."
+ },
+ "skill/spearman__final-attack-polearm": {
+  "en": "Final Attack now always swings, where it used to pick a swing or a stab 50/50, so every use gets the polearm's 3.5 swing (was 2.5 on average). The HP it absorbs is capped at 10% of your Max HP (was 15%) and happens only once every 30 sec.",
+  "he": "Final Attack תמיד מניף עכשיו, במקום לבחור בין הנפה לדקירה 50/50, כך שכל שימוש מקבל את ההנפה של ה-Polearm, 3.5 (היה 2.5 בממוצע). ה-HP שהוא סופג מוגבל ל-10% מה-Max HP שלכם (היה 15%), וקורה רק פעם אחת בכל 30 שניות."
+ },
  "skill/spearman__final-attack-spear": {
-  "en": "One use can now absorb at most 15% of your Max HP, and the tooltip says 15% instead of 25%.",
-  "he": "כל הפעלה יכולה לספוג עכשיו עד 15% מה-Max HP שלכם, ובתיאור הסקיל כתוב 15% במקום 25%."
+  "en": "Final Attack now always stabs, where it used to pick a swing or a stab 50/50, so every use gets the spear's 3.5 stab (was 2.5 on average). The HP it absorbs is capped at 10% of your Max HP (was 15%) and happens only once every 30 sec.",
+  "he": "Final Attack תמיד דוקר עכשיו, במקום לבחור בין הנפה לדקירה 50/50, כך שכל שימוש מקבל את הדקירה של החנית, 3.5 (היה 2.5 בממוצע). ה-HP שהוא סופג מוגבל ל-10% מה-Max HP שלכם (היה 15%), וקורה רק פעם אחת בכל 30 שניות.",
+  "alt": [
+   {
+    "en": "One use can now absorb at most 15% of your Max HP, and the tooltip says 15% instead of 25%.",
+    "he": "כל הפעלה יכולה לספוג עכשיו עד 15% מה-Max HP שלכם, ובתיאור הסקיל כתוב 15% במקום 25%."
+   }
+  ]
  },
  "skill/spearman__rush": {
-  "en": "COT1: this slot was Hyper Body (Spearman, 2nd job). COT2: Hyper Body moved to Dragon Knight (3rd job) and the slot is now Rush.",
-  "he": "ב-COT1 המקום הזה היה Hyper Body (של Spearman, ג'וב 2). ב-COT2, Hyper Body עבר ל-Dragon Knight (ג'וב 3), ובמקומו יש עכשיו Rush."
+  "en": "Distance 130 to 140 at Level 1, 150 to 160 at max.",
+  "he": "המרחק עלה מ-130 ל-140 ברמה 1, ומ-150 ל-160 ברמה המקסימלית.",
+  "alt": [
+   {
+    "en": "COT1: this slot was Hyper Body (Spearman, 2nd job). COT2: Hyper Body moved to Dragon Knight (3rd job) and the slot is now Rush.",
+    "he": "ב-COT1 המקום הזה היה Hyper Body (של Spearman, ג'וב 2). ב-COT2, Hyper Body עבר ל-Dragon Knight (ג'וב 3), ובמקומו יש עכשיו Rush."
+   }
+  ]
  },
  "skill/thief__dark-sight": {
   "en": "The description now says Disorder Level 3 instead of Level 1. The actual prerequisite remains Level 3.",
   "he": "בתיאור כתוב עכשיו Disorder ברמה 3 במקום רמה 1. הדרישה בפועל נשארה רמה 3."
+ },
+ "skill/thief__lucky-seven": {
+  "en": "Damage 60% to 50% at Level 1, 140% to 130% at max.",
+  "he": "הנזק ירד מ-60% ל-50% ברמה 1, ומ-140% ל-130% ברמה המקסימלית."
  },
  "skill/warrior__improved-hp-recovery": {
   "en": "HP recovery from items +5% to +20% at Level 1, +20% to +50% at max.",

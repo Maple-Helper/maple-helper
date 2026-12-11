@@ -1096,8 +1096,14 @@
 "he": "Red / Gold Stealer Pants הוא חלק תחתון ל-Thieves לרמות נמוכות, שאפשר ללבוש מרמה 30 ומעלה ב-MapleStory Classic. הוא נותן +29 W.DEF ו-+30 HP. מגיע עם 7 סלוטים לשדרוג."
 },
 "item/1245": {
+"en": "Silver Black Stealer Pants is a low-level bottom for Thieves, equippable at level 30 or higher in MapleStory Classic. It grants +3 LUK and +29 W.DEF. Comes with 7 upgrade slots.",
+"he": "Silver Black Stealer Pants הוא חלק תחתון ל-Thieves לרמות נמוכות, שאפשר ללבוש מרמה 30 ומעלה ב-MapleStory Classic. הוא נותן +3 LUK ו-+29 W.DEF. מגיע עם 7 סלוטים לשדרוג.",
+"alt": [
+{
 "en": "Silver / Black Stealer Pants is a low-level bottom for Thieves, equippable at level 30 or higher in MapleStory Classic. It grants +3 LUK and +29 W.DEF. Comes with 7 upgrade slots.",
 "he": "Silver / Black Stealer Pants הוא חלק תחתון ל-Thieves לרמות נמוכות, שאפשר ללבוש מרמה 30 ומעלה ב-MapleStory Classic. הוא נותן +3 LUK ו-+29 W.DEF. מגיע עם 7 סלוטים לשדרוג."
+}
+]
 },
 "item/1246": {
 "en": "Blue Fairy Skirt is a low-level bottom for Mage, equippable at level 30 or higher in MapleStory Classic. It grants +3 INT, +17 W.DEF, and +20 M.DEF. Comes with 7 upgrade slots.",
@@ -6468,8 +6474,14 @@
 "he": "מקל סוכרייה ירוק שאפשר ללבוש מעל כל חרב חד-ידית, גרזן חד-ידי, נשק קהה חד-ידי, שרביט או מטה."
 },
 "item/2105": {
+"en": "A sack full of gifts that can be equipped over any weapon.",
+"he": "שק מלא מתנות שאפשר ללבוש מעל כל נשק.",
+"alt": [
+{
 "en": "A sack full of gifts that can be equipped over any two-handed axe or two-handed blunt weapon.",
 "he": "שק מלא מתנות שאפשר ללבוש מעל כל גרזן דו-ידי או נשק קהה דו-ידי."
+}
+]
 },
 "item/2106": {
 "en": "These sharp tiger claw gloves can be equipped over any claw.",
@@ -10908,12 +10920,24 @@
 "he": "Christmas Box, משחזר 50 HP ו-50 MP כל 10 שניות."
 },
 "item/3007": {
+"en": "Recovers 30 HP every 10 seconds.",
+"he": "משחזר 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "Recovers 50 HP and 50 MP every 10 seconds.",
 "he": "משחזר 50 HP ו-50 MP כל 10 שניות."
+}
+]
 },
 "item/3008": {
+"en": "Recovers 30 HP every 10 seconds.",
+"he": "משחזר 30 HP כל 10 שניות.",
+"alt": [
+{
 "en": "Recovers 50 HP and 50 MP every 10 seconds.",
 "he": "משחזר 50 HP ו-50 MP כל 10 שניות."
+}
+]
 },
 "item/3009": {
 "en": "Recovers 50 HP and 50 MP every 10 seconds.",
@@ -10932,12 +10956,24 @@
 "he": "תתכרבלו בכיסא דוב הקוטב הנעים הזה כדי לשחזר 40 HP ו-20 MP כל 10 שניות."
 },
 "item/3012": {
+"en": "An old wooden crate for storing items. Can be placed in your home and used for storage by interacting nearby. A fee of 80 mesos is charged each time you store an item, with discounts applied based on your hometown's Citizenship Grade.",
+"he": "ארגז עץ ישן לאחסון פריטים. אפשר להציב אותו בבית שלכם ולהשתמש בו לאחסון באינטראקציה מקרוב. על כל פריט שמאחסנים משלמים 80 mesos, עם הנחה לפי ה-Citizenship Grade של עיר הבית שלכם.",
+"alt": [
+{
 "en": "An old wooden crate for storing items. Can be placed in your home and used for storage by interacting nearby.",
 "he": "ארגז עץ ישן לאחסון פריטים. אפשר להציב אותו בבית שלכם ולהשתמש בו לאחסון באינטראקציה מקרוב."
+}
+]
 },
 "item/3013": {
+"en": "A sturdy wooden crate for storing items. Can be placed in your home and used for storage by interacting nearby. A fee of 60 mesos is charged each time you store an item, with discounts applied based on your hometown's Citizenship Grade.",
+"he": "ארגז עץ חזק לאחסון פריטים. אפשר להציב אותו בבית שלכם ולהשתמש בו לאחסון באינטראקציה מקרוב. על כל פריט שמאחסנים משלמים 60 mesos, עם הנחה לפי ה-Citizenship Grade של עיר הבית שלכם.",
+"alt": [
+{
 "en": "A sturdy wooden crate for storing items. Can be placed in your home and used for storage by interacting nearby.",
 "he": "ארגז עץ יציב לאחסון פריטים. אפשר להציב אותו בבית שלכם ולהשתמש בו לאחסון באינטראקציה מקרוב."
+}
+]
 },
 "item/3014": {
 "en": "A sturdy anvil made of steel. Can be placed in your home and used for Smithing by interacting nearby.",
@@ -11296,8 +11332,14 @@
 "he": "כוכב ענק לעץ."
 },
 "item/3095": {
+"en": "A Maplemas wreath for the tree.",
+"he": "זר Maplemas לעץ.",
+"alt": [
+{
 "en": "A christmas wreath for the tree.",
 "he": "זר חג מולד לעץ."
+}
+]
 },
 "item/3096": {
 "en": "A red candle for the tree.",
@@ -20608,8 +20650,14 @@
 "he": "Shiny Gold Pants הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/4595": {
+"en": "Two-Tone White Jeans is an early-game cash bottom, equippable in MapleStory Classic.",
+"he": "Two-Tone White Jeans הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"alt": [
+{
 "en": "White Jeans (Alt 2) is an early-game cash bottom, equippable in MapleStory Classic.",
 "he": "White Jeans (Alt 2) הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4596": {
 "en": "Star Trainer Pants is an early-game cash bottom, equippable in MapleStory Classic.",
@@ -20792,12 +20840,24 @@
 "he": "קישוט קיר שעשוי מהקסדה של Crimson Balrog. אפשר להציב אותו בבית שלכם."
 },
 "item/5448": {
+"en": "An old safe for storing items. Can be placed in your home and used for storage by interacting nearby. A fee of 80 mesos is charged each time you store an item, with discounts applied based on your hometown's Citizenship Grade.",
+"he": "כספת ישנה לאחסון פריטים. אפשר להציב אותה בבית שלכם ולהשתמש בה לאחסון כשנמצאים לידה. על כל פריט שמאחסנים משלמים 80 mesos, עם הנחה לפי ה-Citizenship Grade של עיר הבית שלכם.",
+"alt": [
+{
 "en": "An old safe for storing items. Can be placed in your home and used for storage by interacting nearby.",
 "he": "כספת ישנה לאחסון פריטים. אפשר להציב אותה בבית שלכם ולהשתמש בה לאחסון כשנמצאים לידה."
+}
+]
 },
 "item/5449": {
+"en": "A sturdy safe for storing items. Can be placed in your home and used for storage by interacting nearby. A fee of 60 mesos is charged each time you store an item, with discounts applied based on your hometown's Citizenship Grade.",
+"he": "כספת חזקה לאחסון פריטים. אפשר להציב אותה בבית שלכם ולהשתמש בה לאחסון כשנמצאים לידה. על כל פריט שמאחסנים משלמים 60 mesos, עם הנחה לפי ה-Citizenship Grade של עיר הבית שלכם.",
+"alt": [
+{
 "en": "A sturdy safe for storing items. Can be placed in your home and used for storage by interacting nearby.",
 "he": "כספת חזקה לאחסון פריטים. אפשר להציב אותה בבית שלכם ולהשתמש בה לאחסון כשנמצאים לידה."
+}
+]
 },
 "item/5451": {
 "en": "A wooden board that Wooden Mask wears.",
@@ -21820,16 +21880,28 @@
 "he": "התוקף פג ב-6 בינואר 2027 ב-00:00 UTC."
 },
 "item/5625#about0": {
+"en": "The Companion's Magic Box from KPQ gives this sack again since the November 24 update, at a lower chance than before. Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "ה-Companion's Magic Box מ-KPQ נותן שוב את השק הזה מאז העדכון של 24 בנובמבר, בסיכוי נמוך יותר מבעבר. מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5.",
+"alt": [
+{
 "en": "The Companion's Magic Box from KPQ gives this sack again since the November 24 update, at a lower chance than before.",
 "he": "ה-Companion's Magic Box מ-KPQ נותן שוב את השק הזה מאז העדכון של 24 בנובמבר, בסיכוי נמוך יותר מבעבר."
+}
+]
 },
 "item/5625#about1": {
 "en": "Found in: Companion's Magic Box player reported",
 "he": "נמצא בתוך: Companion's Magic Box לפי דיווח של שחקנים"
 },
 "item/5626#about0": {
+"en": "The Companion's Magic Box from KPQ gives this sack again since the November 24 update, at a lower chance than before. Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "ה-Companion's Magic Box מ-KPQ נותן שוב את השק הזה מאז העדכון של 24 בנובמבר, בסיכוי נמוך יותר מבעבר. מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5.",
+"alt": [
+{
 "en": "The Companion's Magic Box from KPQ gives this sack again since the November 24 update, at a lower chance than before.",
 "he": "ה-Companion's Magic Box מ-KPQ נותן שוב את השק הזה מאז העדכון של 24 בנובמבר, בסיכוי נמוך יותר מבעבר."
+}
+]
 },
 "item/5626#about1": {
 "en": "Found in: Companion's Magic Box player reported",
@@ -21890,5 +21962,497 @@
 "item/5624#about0": {
 "en": "Since the November 24 update, Turkeys appear in towns every hour and monsters no longer drop Turkey Eggs. An egg you already have still works, and its Turkey disappears after 3 minutes.",
 "he": "מאז העדכון של 24 בנובמבר, Turkeys מופיעים בערים כל שעה, ומפלצות כבר לא מפילות Turkey Eggs. ביצה שכבר יש לכם עדיין עובדת, וה-Turkey שלה נעלם אחרי 3 דקות."
+},
+"item/4219": {
+"en": "School Hoodie Uniform is an early-game cash overall, equippable in MapleStory Classic.",
+"he": "School Hoodie Uniform הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/4300": {
+"en": "School Hoodie Uniform Skirt is an early-game cash overall, equippable in MapleStory Classic.",
+"he": "School Hoodie Uniform Skirt הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/4315": {
+"en": "Seraphim Dress is an early-game cash overall, equippable in MapleStory Classic.",
+"he": "Seraphim Dress הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5578#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5579#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5580#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5581#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5627#about0": {
+"en": "Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5."
+},
+"item/5628#about0": {
+"en": "Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5."
+},
+"item/5629#about0": {
+"en": "Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5."
+},
+"item/5630#about0": {
+"en": "Since the December 9 update, the monster it summons stays for 15 minutes, up from 5.",
+"he": "מאז העדכון של 9 בדצמבר, המפלצת שהוא מזמן נשארת 15 דקות, במקום 5."
+},
+"item/5701": {
+"en": "Gives a chance to block enemy attacks entirely.",
+"he": "נותן סיכוי לחסום לגמרי התקפות של אויבים."
+},
+"item/5701#about0": {
+"en": "This shield's WDEF reduces physical damage and sets its Shield Guard chance against eligible regular physical hits. The chance starts at 5% and rises with the shield's WDEF. Magic attacks cannot trigger Shield Guard. Some special monster attacks may bypass it.",
+"he": "ה-WDEF של המגן מפחית נזק פיזי וקובע את הסיכוי ל-Shield Guard מול פגיעות פיזיות רגילות שעומדות בתנאים. הסיכוי מתחיל ב-5% ועולה ככל שה-WDEF של המגן גבוה יותר. התקפות קסם לא יכולות להפעיל Shield Guard. חלק מההתקפות המיוחדות של מפלצות עלולות לעקוף אותו."
+},
+"item/5702": {
+"en": "Kaiser is a mid-level one-handed axe for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +65 W.ATK. Comes with 7 upgrade slots. Attack speed: Fast.",
+"he": "Kaiser הוא גרזן חד-ידני לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. הוא נותן +65 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: מהירה."
+},
+"item/5703": {
+"en": "Iron Truncheon is a mid-level one-handed blunt weapon for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +64 W.ATK. Comes with 7 upgrade slots. Attack speed: Fast.",
+"he": "Iron Truncheon הוא נשק קהה חד-ידני לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. הוא נותן +64 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: מהירה."
+},
+"item/5704": {
+"en": "Bardiche is a mid-level two-handed axe for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +65 W.ATK. Comes with 7 upgrade slots. Attack speed: Fast.",
+"he": "Bardiche הוא גרזן דו-ידני לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. הוא נותן +65 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: מהירה."
+},
+"item/5705": {
+"en": "Spiked Mace is a mid-level two-handed blunt weapon for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +67 W.ATK. Comes with 7 upgrade slots. Attack speed: Average.",
+"he": "Spiked Mace הוא נשק קהה דו-ידני לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. הוא נותן +67 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: ממוצעת."
+},
+"item/5706": {
+"en": "Heavenpiercer is a mid-level spear for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +67 W.ATK. Comes with 7 upgrade slots. Attack speed: Slow.",
+"he": "Heavenpiercer היא חנית לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. היא נותנת +67 W.ATK. מגיעה עם 7 סלוטים לשדרוג. מהירות התקפה: איטית."
+},
+"item/5707": {
+"en": "Ascetic Path is a mid-level polearm for Warriors, equippable at level 45 or higher in MapleStory Classic. It grants +70 W.ATK. Comes with 7 upgrade slots. Attack speed: Slow.",
+"he": "Ascetic Path הוא רומח לרמות בינוניות ל-Warriors, שאפשר לצייד מרמה 45 ומעלה ב-MapleStory Classic. הוא נותן +70 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: איטית."
+},
+"item/5708": {
+"en": "Transforms you into a little Snowman.",
+"he": "הופך אתכם לאיש שלג קטן."
+},
+"item/5709": {
+"en": "Cliff's magic cane. Can be used to tame a Lost Rudolph.",
+"he": "מקל הקסמים של Cliff. אפשר להשתמש בו כדי לאלף Lost Rudolph."
+},
+"item/5710": {
+"en": "A lost Rudolph that has been tamed through spells.",
+"he": "Rudolph אבוד שאולף בעזרת לחשים."
+},
+"item/5711": {
+"en": "Rudolph's Horn is an early-game hat, equippable at level 10 or higher in MapleStory Classic. It grants +15 W.DEF and +2 ACC. Comes with 7 upgrade slots.",
+"he": "Rudolph's Horn הוא כובע לתחילת המשחק, שאפשר לצייד מרמה 10 ומעלה ב-MapleStory Classic. הוא נותן +15 W.DEF ו-+2 ACC. מגיע עם 7 סלוטים לשדרוג."
+},
+"item/5712": {
+"en": "A little set of antlers that Torr lost.",
+"he": "זוג קרניים קטן ש-Torr איבד."
+},
+"item/5713": {
+"en": "A snowball made of Happyville's famously sweet snow. Bring it to Cliff in Happyville.",
+"he": "כדור שלג עשוי מהשלג המתוק המפורסם של Happyville. הביאו אותו ל-Cliff ב-Happyville."
+},
+"item/5714": {
+"en": "Magic socks from Cliff. Bring them to Cliff in Happyville to trade them for Maplemas gifts.",
+"he": "גרביים קסומים מ-Cliff. הביאו אותם ל-Cliff ב-Happyville כדי להחליף אותם במתנות Maplemas."
+},
+"item/5715": {
+"en": "A warm cup of sweet hot chocolate.",
+"he": "כוס חמה של שוקו חם ומתוק."
+},
+"item/5716": {
+"en": "A sweet candy that Rudolph left behind.",
+"he": "סוכרייה מתוקה ש-Rudolph השאיר אחריו."
+},
+"item/5717": {
+"en": "A tasty Gingerbread Man Cookie.",
+"he": "עוגיית Gingerbread Man טעימה."
+},
+"item/5718": {
+"en": "A tasty Gingerbread Woman Cookie.",
+"he": "עוגיית Gingerbread Woman טעימה."
+},
+"item/5719": {
+"en": "A piece of cake topped with snow-white whipped cream and a cherry.",
+"he": "פרוסת עוגה עם קצפת לבנה כשלג ודובדבן למעלה."
+},
+"item/5720": {
+"en": "A delicious-looking Maplemas ham with a sprig of mistletoe on top.",
+"he": "בשר חזיר של Maplemas שנראה טעים, עם ענף דבקון למעלה."
+},
+"item/5721": {
+"en": "This comfortable rocker will make you feel sleepy the moment you sit down. Its red checkered cushion is perfect for a cozy Maplemas. Can be placed in your home and sat on by interacting nearby.",
+"he": "כיסא הנדנדה הנוח הזה ירדים אתכם ברגע שתשבו עליו. הכרית המשובצת באדום מושלמת ל-Maplemas נעים. אפשר להציב אותו בבית שלכם ולשבת עליו באינטראקציה לידו."
+},
+"item/5722": {
+"en": "The warm light shines on all, like a Maplemas blessing. Can be placed in your home and turned on or off by interacting nearby.",
+"he": "האור החם מאיר על כולם, כמו ברכת Maplemas. אפשר להציב אותו בבית שלכם ולהדליק או לכבות אותו באינטראקציה לידו."
+},
+"item/5723": {
+"en": "There's no rule that the Maplemas tree has to be on the ground. It's easy to create a festive mood using light bulbs! Can be placed in your home and turned on or off by interacting nearby.",
+"he": "אין חוק שאומר שעץ ה-Maplemas חייב לעמוד על הרצפה. קל ליצור אווירה חגיגית עם נורות! אפשר להציב אותו בבית שלכם ולהדליק או לכבות אותו באינטראקציה לידו."
+},
+"item/5724": {
+"en": "A heavy gift box sent by Cliff. No one knows what's inside the box.",
+"he": "קופסת מתנה כבדה ש-Cliff שלח. אף אחד לא יודע מה יש בתוכה."
+},
+"item/5725": {
+"en": "Double-click to choose one of the items below:",
+"he": "לחצו לחיצה כפולה כדי לבחור אחד מהפריטים הבאים:"
+},
+"item/5726": {
+"en": "A hand-carved wooden Santa doll, a classic Maplemas decoration. Can be placed in your home.",
+"he": "בובת Santa מעץ מגולפת ביד, קישוט Maplemas קלאסי. אפשר להציב בבית שלכם."
+},
+"item/5727": {
+"en": "A hand-carved wooden reindeer doll, a classic Maplemas decoration. Can be placed in your home.",
+"he": "בובת אייל מעץ מגולפת ביד, קישוט Maplemas קלאסי. אפשר להציב בבית שלכם."
+},
+"item/5728": {
+"en": "A hand-carved wooden snowman doll, a classic Maplemas decoration. Can be placed in your home.",
+"he": "בובת איש שלג מעץ מגולפת ביד, קישוט Maplemas קלאסי. אפשר להציב בבית שלכם."
+},
+"item/5729": {
+"en": "A potted poinsettia whose bright red leaves go well with the Maplemas mood. Can be placed in your home.",
+"he": "עציץ של פוינסטיה, שהעלים האדומים והבוהקים שלו מתאימים לאווירת Maplemas. אפשר להציב בבית שלכם."
+},
+"item/5730": {
+"en": "A beautiful snow globe where it's Maplemas all year long. Can be placed in your home and turned on or off by interacting nearby.",
+"he": "כדור שלג יפהפה שבתוכו Maplemas כל השנה. אפשר להציב אותו בבית שלכם ולהדליק או לכבות אותו באינטראקציה לידו."
+},
+"item/5731": {
+"en": "Simply hanging it on the wall will brighten your Maplemas. Can be placed in your home and turned on or off by interacting nearby.",
+"he": "מספיק לתלות אותו על הקיר כדי להאיר את ה-Maplemas שלכם. אפשר להציב אותו בבית שלכם ולהדליק או לכבות אותו באינטראקציה לידו."
+},
+"item/5732": {
+"en": "A gift box stolen by Rudolph, the red-nosed delinquent. Bring it back to Maple Claws in Happyville.",
+"he": "קופסת מתנה ש-Rudolph, העבריין עם האף האדום, גנב. החזירו אותה ל-Maple Claws ב-Happyville."
+},
+"item/5733": {
+"en": "A gift box packed by Maple Claws.",
+"he": "קופסת מתנה ש-Maple Claws ארז."
+},
+"item/5734": {
+"en": "Celebrate the New Year with a bang!",
+"he": "חגגו את השנה החדשה עם פיצוץ!"
+},
+"item/5735": {
+"en": "A big firework for a big celebration!",
+"he": "זיקוק גדול לחגיגה גדולה!"
+},
+"item/5736": {
+"en": "A love letter from a secret admirer. Who could it be from?",
+"he": "מכתב אהבה ממעריץ סודי. ממי הוא יכול להיות?"
+},
+"item/5737": {
+"en": "A festive blessing to ring in the New Year.",
+"he": "ברכה חגיגית לכבוד השנה החדשה."
+},
+"item/5738": {
+"en": "A box that randomly gives 1 Snowboard or winter treat.",
+"he": "קופסה שנותנת באופן אקראי Snowboard אחד או פינוק חורף אחד."
+},
+"item/5739": {
+"en": "Sky Snowboard is an early-game polearm, equippable in MapleStory Classic. It grants +18 W.ATK. Comes with 7 upgrade slots. Attack speed: Average.",
+"he": "Sky Snowboard הוא רומח לתחילת המשחק, שאפשר לצייד ב-MapleStory Classic. הוא נותן +18 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: ממוצעת."
+},
+"item/5740": {
+"en": "Aqua Snowboard is a low-level polearm, equippable at level 12 or higher in MapleStory Classic. It grants +30 W.ATK. Comes with 7 upgrade slots. Attack speed: Average.",
+"he": "Aqua Snowboard הוא רומח לרמות נמוכות, שאפשר לצייד מרמה 12 ומעלה ב-MapleStory Classic. הוא נותן +30 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: ממוצעת."
+},
+"item/5741": {
+"en": "Silver Snowboard is a low-level polearm, equippable at level 24 or higher in MapleStory Classic. It grants +42 W.ATK. Comes with 7 upgrade slots. Attack speed: Average.",
+"he": "Silver Snowboard הוא רומח לרמות נמוכות, שאפשר לצייד מרמה 24 ומעלה ב-MapleStory Classic. הוא נותן +42 W.ATK. מגיע עם 7 סלוטים לשדרוג. מהירות התקפה: ממוצעת."
+},
+"item/5742": {
+"en": "A steaming cup of freshly brewed coffee.",
+"he": "כוס מהבילה של קפה טרי."
+},
+"item/5743": {
+"en": "An extra-rich hot chocolate topped with fluffy whipped cream.",
+"he": "שוקו חם עשיר במיוחד עם קצפת אוורירית למעלה."
+},
+"item/5744": {
+"en": "A sweet nut roasted perfectly to its core. Some call this a honey nut because of its sweetness.",
+"he": "אגוז מתוק שנקלה בדיוק עד הלב. יש שקוראים לו אגוז דבש בגלל המתיקות שלו."
+},
+"item/5745": {
+"en": "A sweet potato roasted to its core. High in fiber and tasty to boot.",
+"he": "בטטה שנצלתה עד הלב. עשירה בסיבים וגם טעימה."
+},
+"item/5746": {
+"en": "An ice candy made from the freezing ice of Alaska.",
+"he": "סוכריית קרח שעשויה מהקרח הקפוא של Alaska."
+},
+"item/5747": {
+"en": "A special-edition permit that opens a holiday-themed store in which you can list up to 18 items at once. Can be used in fields or the Free Market. Available for a limited time only.",
+"he": "רישיון במהדורה מיוחדת שפותח חנות בעיצוב חגיגי, שאפשר להציג בה עד 18 פריטים בבת אחת. אפשר להשתמש בו בשטח או ב-Free Market. זמין לזמן מוגבל בלבד."
+},
+"item/5748": {
+"en": "Double-click to receive Green Christmas Recharger Chair x1.",
+"he": "לחצו לחיצה כפולה כדי לקבל Green Christmas Recharger Chair x1."
+},
+"item/5749": {
+"en": "Double-click to receive Red Christmas Recharger Chair x1.",
+"he": "לחצו לחיצה כפולה כדי לקבל Red Christmas Recharger Chair x1."
+},
+"item/5750": {
+"en": "Double-click to receive Christmas Tree x1.",
+"he": "לחצו לחיצה כפולה כדי לקבל Christmas Tree x1."
+},
+"item/5751": {
+"en": "Double-click to receive Snowman x1.",
+"he": "לחצו לחיצה כפולה כדי לקבל Snowman x1."
+},
+"item/5752": {
+"en": "Rudolph's Red Nose (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
+"he": "Rudolph's Red Nose (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5753": {
+"en": "Snowflake Shield is an early-game cash shield, equippable in MapleStory Classic.",
+"he": "Snowflake Shield הוא פריט Cash מסוג מגן לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5754": {
+"en": "Penguin Sled is an early-game cash cape, equippable in MapleStory Classic.",
+"he": "Penguin Sled הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5755": {
+"en": "Icy Sweet Penguin is an early-game cash cape, equippable in MapleStory Classic.",
+"he": "Icy Sweet Penguin הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5756": {
+"en": "Seraphim Cape is an early-game cash cape, equippable in MapleStory Classic.",
+"he": "Seraphim Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5757": {
+"en": "Mini-Mini Slime is an early-game cash cape, equippable in MapleStory Classic.",
+"he": "Mini-Mini Slime הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5758": {
+"en": "Snowman Cape is an early-game cash cape, equippable in MapleStory Classic.",
+"he": "Snowman Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/5759": {
+"en": "A weapon skin that can be equipped over any weapon.",
+"he": "סקין נשק שניתן להלביש מעל כל נשק."
+},
+"item/5760": {
+"en": "A weapon skin that can be equipped over any weapon.",
+"he": "סקין נשק שניתן להלביש מעל כל נשק."
+},
+"item/5761": {
+"en": "Blessing of the Shining Flower.",
+"he": "הברכה של ה-Shining Flower."
+},
+"item/5762": {
+"en": "A ceiling lamp made from King Clang's conch shell. Can be placed in your home and turned on or off by interacting nearby.",
+"he": "מנורת תקרה עשויה מצדף הקונכייה של King Clang. אפשר להציב אותה בבית שלכם ולהדליק או לכבות אותה באינטראקציה לידה."
+},
+"item/5763": {
+"en": "A red \"B\" to decorate the tree.",
+"he": "\"B\" אדום לקישוט העץ."
+},
+"item/5764": {
+"en": "A red \"D\" to decorate the tree.",
+"he": "\"D\" אדום לקישוט העץ."
+},
+"item/5765": {
+"en": "A red \"F\" to decorate the tree.",
+"he": "\"F\" אדום לקישוט העץ."
+},
+"item/5766": {
+"en": "A red \"G\" to decorate the tree.",
+"he": "\"G\" אדום לקישוט העץ."
+},
+"item/5767": {
+"en": "A red \"J\" to decorate the tree.",
+"he": "\"J\" אדום לקישוט העץ."
+},
+"item/5768": {
+"en": "A red \"K\" to decorate the tree.",
+"he": "\"K\" אדום לקישוט העץ."
+},
+"item/5769": {
+"en": "A red \"L\" to decorate the tree.",
+"he": "\"L\" אדום לקישוט העץ."
+},
+"item/5770": {
+"en": "A red \"N\" to decorate the tree.",
+"he": "\"N\" אדום לקישוט העץ."
+},
+"item/5771": {
+"en": "A red \"O\" to decorate the tree.",
+"he": "\"O\" אדום לקישוט העץ."
+},
+"item/5772": {
+"en": "A red \"Q\" to decorate the tree.",
+"he": "\"Q\" אדום לקישוט העץ."
+},
+"item/5773": {
+"en": "A red \"U\" to decorate the tree.",
+"he": "\"U\" אדום לקישוט העץ."
+},
+"item/5774": {
+"en": "A red \"V\" to decorate the tree.",
+"he": "\"V\" אדום לקישוט העץ."
+},
+"item/5775": {
+"en": "A red \"W\" to decorate the tree.",
+"he": "\"W\" אדום לקישוט העץ."
+},
+"item/5776": {
+"en": "A red \"Z\" to decorate the tree.",
+"he": "\"Z\" אדום לקישוט העץ."
+},
+"item/5777": {
+"en": "A green \"B\" to decorate the tree.",
+"he": "\"B\" ירוק לקישוט העץ."
+},
+"item/5778": {
+"en": "A green \"D\" to decorate the tree.",
+"he": "\"D\" ירוק לקישוט העץ."
+},
+"item/5779": {
+"en": "A green \"F\" to decorate the tree.",
+"he": "\"F\" ירוק לקישוט העץ."
+},
+"item/5780": {
+"en": "A green \"G\" to decorate the tree.",
+"he": "\"G\" ירוק לקישוט העץ."
+},
+"item/5781": {
+"en": "A green \"J\" to decorate the tree.",
+"he": "\"J\" ירוק לקישוט העץ."
+},
+"item/5782": {
+"en": "A green \"K\" to decorate the tree.",
+"he": "\"K\" ירוק לקישוט העץ."
+},
+"item/5783": {
+"en": "A green \"L\" to decorate the tree.",
+"he": "\"L\" ירוק לקישוט העץ."
+},
+"item/5784": {
+"en": "A green \"N\" to decorate the tree.",
+"he": "\"N\" ירוק לקישוט העץ."
+},
+"item/5785": {
+"en": "A green \"O\" to decorate the tree.",
+"he": "\"O\" ירוק לקישוט העץ."
+},
+"item/5786": {
+"en": "A green \"Q\" to decorate the tree.",
+"he": "\"Q\" ירוק לקישוט העץ."
+},
+"item/5787": {
+"en": "A green \"U\" to decorate the tree.",
+"he": "\"U\" ירוק לקישוט העץ."
+},
+"item/5788": {
+"en": "A green \"V\" to decorate the tree.",
+"he": "\"V\" ירוק לקישוט העץ."
+},
+"item/5789": {
+"en": "A green \"W\" to decorate the tree.",
+"he": "\"W\" ירוק לקישוט העץ."
+},
+"item/5790": {
+"en": "A green \"Z\" to decorate the tree.",
+"he": "\"Z\" ירוק לקישוט העץ."
+},
+"item/5791": {
+"en": "A storybook from the Ellinia library. It is long overdue, and something has chewed the corners.",
+"he": "ספר סיפורים מהספרייה של Ellinia. הוא באיחור רציני, ומשהו כרסם את הפינות שלו."
+},
+"item/5792": {
+"en": "An old spell scroll from the Ellinia library. The ink is fading fast. It needs to be copied soon.",
+"he": "מגילת לחשים ישנה מהספרייה של Ellinia. הדיו דוהה מהר, וצריך להעתיק אותה בקרוב."
+},
+"item/5793": {
+"en": "A loose page from the library's codex of Victoria Island's laws. It is muddy, but you can still read it.",
+"he": "דף תלוש מהקודקס של הספרייה עם החוקים של Victoria Island. הוא מלא בוץ, אבל עדיין אפשר לקרוא אותו."
+},
+"item/5794": {
+"en": "A worn recipe card from the galley of the Sea Lark. Kirdan kept it safe for his old shipmates, KC and Beth.",
+"he": "כרטיס מתכון בלוי מהמטבח של ה-Sea Lark. Kirdan שמר עליו בשביל חבריו הוותיקים לספינה, KC ו-Beth."
+},
+"item/5795": {
+"en": "A small cup of Sea Lark chowder from KC and Beth's food cart. It smells of the sea, pepper and lemon.",
+"he": "כוס קטנה של מרק Sea Lark מעגלת האוכל של KC ו-Beth. יש לו ריח של ים, פלפל ולימון."
+},
+"item/5796": {
+"en": "A note from Rael, asking Chef in Lith Harbor who taught the food cart his secret recipe.",
+"he": "פתק מ-Rael, ששואל את Chef ב-Lith Harbor מי לימד את עגלת האוכל את המתכון הסודי שלו."
+},
+"item/5797": {
+"en": "A letter from Chef in Lith Harbor to KC and Beth, suggesting a friendly cook-off on Florina Beach.",
+"he": "מכתב מ-Chef ב-Lith Harbor ל-KC ו-Beth, שמציע תחרות בישול ידידותית ב-Florina Beach."
+},
+"item/5798": {
+"en": "Wood from the Axe Stumps, warmed by Mar's life magic. It burns slow and warm, with no smoke. Shane in Ellinia wants it for his stewpot.",
+"he": "עץ מה-Axe Stumps, שחומם בקסם החיים של Mar. הוא בוער לאט וחם, בלי עשן. Shane ב-Ellinia רוצה אותו בשביל סיר התבשיל שלו."
+},
+"item/5799": {
+"en": "Shane's stew recipe, with a note at the bottom: \"Needs a kick.\" Estelle south of Ellinia might know what to add.",
+"he": "מתכון התבשיל של Shane, עם הערה בתחתית: \"צריך עוד בעיטה.\" אולי Estelle, דרומית ל-Ellinia, יודעת מה להוסיף."
+},
+"item/5800": {
+"en": "A new sauce Estelle made from Horny Mushroom Caps. Sweet first, then sharp. Only a spoonful at a time.",
+"he": "רוטב חדש ש-Estelle הכינה מ-Horny Mushroom Caps. קודם מתוק, אחר כך חריף. רק כפית אחת בכל פעם."
+},
+"item/5801": {
+"en": "Kirdan's old archery bracer. Olaf has kept it oiled and in good shape for years.",
+"he": "מגן הזרוע הישן של Kirdan לקשתות. Olaf שמר אותו משומן ובמצב טוב במשך שנים."
+},
+"item/5802": {
+"en": "A folded letter from Kirdan to Athena Pierce, found in the lining of his old bracer. It was written years ago and never sent.",
+"he": "מכתב מקופל מ-Kirdan ל-Athena Pierce, שנמצא בבטנה של מגן הזרוע הישן שלו. הוא נכתב לפני שנים ומעולם לא נשלח."
+},
+"item/5803": {
+"en": "Kirdan's old bracer. Athena Pierce set her own arrowhead into the bracer itself as a crest, with a sealed note tied beside it.",
+"he": "מגן הזרוע הישן של Kirdan. Athena Pierce שיבצה בו את ראש החץ שלה כסמל, עם פתק חתום קשור לידו."
+},
+"item/5804": {
+"en": "A bright pink invitation to Jenny's Big Show, the biggest pet parade Henesys has ever seen. Probably.",
+"he": "הזמנה ורודה בוהקת ל-Jenny's Big Show, מצעד חיות המחמד הגדול ביותר ש-Henesys ראתה אי פעם. כנראה."
+},
+"item/5805": {
+"en": "Natalie's spare pair of glasses, for Dr. Feeble. The lenses are very strong.",
+"he": "זוג המשקפיים הרזרבי של Natalie, בשביל Dr. Feeble. העדשות חזקות מאוד."
+},
+"item/5806": {
+"en": "A storage ticket from Mr. Lee. The name on it says \"NOT JENNY.\"",
+"he": "כרטיס אחסון מ-Mr. Lee. השם שכתוב עליו הוא \"NOT JENNY.\""
+},
+"item/5807": {
+"en": "A bluebell from the garden by Zelya's door. Black rot creeps along its petals.",
+"he": "פעמונית מהגינה שליד הדלת של Zelya. ריקבון שחור זוחל לאורך עלי הכותרת שלה."
+},
+"item/5808": {
+"en": "Soft, glowing pollen from the flowers around Forgotten Hollow. The Moss Firefly wants it.",
+"he": "אבקה רכה וזוהרת מהפרחים שמסביב ל-Forgotten Hollow. ה-Moss Firefly רוצה אותה."
+},
+"item/5809": {
+"en": "If you ever felt like becoming a Christmas Tree, here's your chance! On the Key Config, configure this on a button of your choice to turn the effect on/off.",
+"he": "אם אי פעם רציתם להיות עץ חג מולד, זו ההזדמנות שלכם! ב-Key Config, הגדירו את זה על מקש לבחירתכם כדי להפעיל או לכבות את האפקט."
+},
+"item/5810": {
+"en": "On a cold, snowy day, this effect will enable you to become a snowman. On the Key Config, configure this on a button of your choice to turn the effect on/off.",
+"he": "ביום קר ומושלג, האפקט הזה יאפשר לכם להפוך לאיש שלג. ב-Key Config, הגדירו את זה על מקש לבחירתכם כדי להפעיל או לכבות את האפקט."
+},
+"item/5811": {
+"en": "This box grants one random Equip item. The box contains only permanent items and can be traded to other players.",
+"he": "הקופסה הזו נותנת פריט Equip אקראי אחד. הקופסה מכילה רק פריטים קבועים ואפשר לסחור בה עם שחקנים אחרים."
 }
 }

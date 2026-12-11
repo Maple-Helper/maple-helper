@@ -14,7 +14,7 @@
   },
   "aliases/he.json": {
    "contract": 1,
-   "sha256": "c4d0915eeb72844817ce7bad11c4f9e79163b5123f247786494bd7066690c4ef"
+   "sha256": "33f27c7c7c137836721cc3a463c90fe9407c5fd86d96327da97a23da329d54c9"
   },
   "cashshop/he.json": {
    "contract": 1,
@@ -562,7 +562,7 @@
   },
   "items/he.json": {
    "contract": 1,
-   "sha256": "d909d07844031577b21f2e3c6b164f788a45fa62cbaa35e3415d988a9d0355a6"
+   "sha256": "bfc4a7f69cb21e4e8bcdf2ddff320e22675bc605f1460f25a99a80f0c70abb17"
   },
   "live/config.json": {
    "contract": 1,
@@ -570,7 +570,7 @@
   },
   "news/he.json": {
    "contract": 1,
-   "sha256": "b265a230263d2db91fe50ba691f1f270a19175122a34cb39aa7359c5a59a3038"
+   "sha256": "0ada6eb945b38468698f7b07de040acea50f48a34ae2ceb64076373f48a9e4d5"
   },
   "official/facts.json": {
    "contract": 1,
@@ -582,11 +582,11 @@
   },
   "quest_tasks/he.json": {
    "contract": 1,
-   "sha256": "7c0a4e9bdc62fb9e32e6ad6049272c881e8a9409f187e5701d738eaeaec99f0a"
+   "sha256": "fc33c5dc7092d972e19a824fe5d815a38827d87e94df58dead4f1511f9ce2e95"
   },
   "skill_changes/he.json": {
    "contract": 1,
-   "sha256": "3043468b97ac84aa1210dd1cc2b1fd797f2267324ba64c249e39207356daa3ae"
+   "sha256": "4995dec5234cc840ef9e3548528804f39b9ad033daaf20e739136975233cad1f"
   },
   "skills/he.json": {
    "contract": 1,
