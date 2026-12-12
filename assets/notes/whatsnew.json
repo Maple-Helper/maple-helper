@@ -1,5 +1,18 @@
 [
  {
+  "version": "0.20.10",
+  "he": [
+   "שמות ותיאורים חדשים בעברית: פריטים, קווסטים וחדשות מסוף נובמבר ועד 12 בדצמבר.",
+   "רשימות הדרופים ו\"מי מפיל את זה\" נקראות נכון גם במבנה החדש של מקור הנתונים, שבו המפלצת והרמה שלה באותה שורה.",
+   "מפות ה-Forgotten Hollow PQ ופריטים שמקור הנתונים שינה להם שם או מספר מזוהים נכון."
+  ],
+  "en": [
+   "New Hebrew names and texts: items, quests and news from late November to December 12.",
+   "Drop lists and \"who drops this\" read correctly in the data source's new layout, with the monster and its level on one line.",
+   "The Forgotten Hollow PQ maps and items the data source renamed or renumbered are recognised."
+  ]
+ },
+ {
   "version": "0.20.9",
   "he": [
    "רשימות הדרופים של המפלצות מוצגות שוב במלואן. מאז 26.11 מקור הנתונים מציג אותן במבנה חדש, והאפליקציה קוראת אותו עכשיו.",
