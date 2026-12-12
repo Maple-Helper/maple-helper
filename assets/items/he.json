@@ -20350,12 +20350,24 @@
 "he": "פריט ציוד. עוצב על ידי Shirley, שחקנית China MapleStory."
 },
 "item/3945": {
+"en": "Blazing Eyes is an early-game cash eye accessory, equippable in MapleStory Classic.",
+"he": "Blazing Eyes הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"alt": [
+{
 "en": "Black Shades (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
 "he": "Black Shades (Alt) הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/3946": {
+"en": "Frozen Eye is an early-game cash eye accessory, equippable in MapleStory Classic.",
+"he": "Frozen Eye הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"alt": [
+{
 "en": "Redbeard's Pirate Eye Patch (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
 "he": "Redbeard's Pirate Eye Patch (Alt) הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/3947": {
 "en": "Black Skull Eye Patch (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
@@ -22454,5 +22466,13 @@
 "item/5811": {
 "en": "This box grants one random Equip item. The box contains only permanent items and can be traded to other players.",
 "he": "הקופסה הזו נותנת פריט Equip אקראי אחד. הקופסה מכילה רק פריטים קבועים ואפשר לסחור בה עם שחקנים אחרים."
+},
+"item/3919": {
+"en": "Blazing Eyes (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
+"he": "Blazing Eyes (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/3920": {
+"en": "Frozen Eye (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
+"he": "Frozen Eye (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 }
 }
