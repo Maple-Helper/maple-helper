@@ -19,7 +19,7 @@ import json
 import re
 from pathlib import Path
 
-from . import live, official
+from . import live, official, sources
 
 RELEASE_GUIDE = "guide/maplestory-classic-worlds-release-date"
 
@@ -484,7 +484,8 @@ class Availability:
         monsters = self._names_by_category["monster"]
         for head, body in _item_sections(lines):
             if head in ("Dropped By", "MSEA Reference Drops"):
-                if any(self.monster_key_open(m) for s in body for m in monsters.get(s.lower(), ())):
+                if any(self.monster_key_open(m) for s in body
+                       for m in monsters.get(sources.dropper_row(s)[0].lower(), ())):
                     return True
             elif head == "Where to buy":
                 for s in body:
