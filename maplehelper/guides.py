@@ -57,6 +57,14 @@ def _norm(line: str) -> str:
     return re.sub(r"\s+", " ", line.lower().replace("&", "and")).strip()
 
 
+_NUMBERED = re.compile(r"^(?:Tip #\d+:\s*|\d+ \. \d+ )")    # "Tip #1: Spend less", "1 . 1 Magicians" (mesos-guide)
+
+
+def _unnumbered(line: str) -> str:
+    """The article numbers its headings where its contents list doesn't: the heading without the number."""
+    return _NUMBERED.sub("", line)
+
+
 _CARD_META = re.compile(r"^\S.{0,40} \d+ min read\b")   # "Mechanics 5 min read · By Nia Meow", other guides' cards
 _SITE_LINKS = ("Spot a ", "Use this build in Training Advisor", "Open Grummash's", "See also")
 
@@ -113,7 +121,7 @@ def parse(key: str, page: str) -> Guide:
     toc: list[str] = []
     if "Contents" in lines:
         i = lines.index("Contents") + 1
-        while i < len(lines) and lines[i] and not (toc and _norm(toc[0]).startswith(_norm(lines[i]))):
+        while i < len(lines) and lines[i] and not (toc and _norm(toc[0]).startswith(_norm(_unnumbered(lines[i])))):
             toc.append(_norm(lines[i]))
             i += 1
         pre, body = lines[body_start:lines.index("Contents")], lines[i:]
@@ -135,7 +143,7 @@ def parse(key: str, page: str) -> Guide:
             bucket.append(ln)
 
     def is_heading(ln: str) -> bool:
-        n = _norm(ln)
+        n = _norm(_unnumbered(ln))
         return any(t == n or t.startswith(n + " ") or t.endswith(" " + n) for t in toc)
 
     current: tuple[str, list[str]] | None = None
@@ -143,7 +151,7 @@ def parse(key: str, page: str) -> Guide:
         if not ln or _junk(ln):
             continue
         if is_heading(ln):
-            current = (ln, [])
+            current = (_unnumbered(ln), [])
             g.sections.append(current)
         elif current is not None:
             current[1].append(ln)

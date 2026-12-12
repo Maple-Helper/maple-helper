@@ -670,6 +670,25 @@ def test_a_drop_line_picks_the_item_its_level_and_page_name(tmp_path):
     assert kb.monster_drops("monster/1") == ["item/2", "item/4"]
 
 
+def test_an_item_page_that_writes_the_dropping_monsters_level_still_names_it(tmp_path):
+    """Since December 2026 an item's "Dropped By" list writes "Iron Hog Lv. 28" on one line, its first row after the
+    list's count ("Reference drops 5 not seen in Classic yet Yeti Lv. 65"): the tie between two same-named items
+    fell to the first one, and Iron Hog dropped the Lv 40 earring "Blue Moon" (kb-drift #224)."""
+    drops = "Drops (MS Classic)\nReference drops\nBlue Moon MSEA\nDark Shadow MSEA\nSource: OSMLib\n"
+    kb = small_kb(tmp_path, [
+        {**ent("item/1", "Blue Moon", **{"Level Requirement": 40}), "type": "Equip / Earrings"},
+        {**ent("item/2", "Blue Moon", **{"Level Requirement": 50}), "type": "Equip / Top"},
+        {**ent("item/3", "Dark Shadow", **{"Level Requirement": 40}), "type": "Equip / Top"},
+        {**ent("item/4", "Dark Shadow", **{"Level Requirement": 40}), "type": "Equip / Top"},
+        ent("monster/1", "Iron Hog", Level=28),
+    ], {}, {"monster/1": drops,
+            "item/1": "Dropped By\nReference drops 1 not seen in Classic yet Jr. Iron Hog Lv. 33\n",
+            "item/2": "Dropped By\nReference drops 2 not seen in Classic yet Yeti Lv. 65\nIron Hog Lv. 28\n",
+            "item/3": "Dropped By\nYeti Lv. 65\n",
+            "item/4": "Dropped By\nReference drops 1 not seen in Classic yet Iron Hog Lv. 28\n"})
+    assert kb.monster_drops("monster/1") == ["item/2", "item/4"]
+
+
 @needs_kb
 def test_instant_acc_answer_uses_the_level_the_question_names(real):
     """"acc needed for lupin at level 25" answered for the character's level 50 (86 ACC, far too low)."""
@@ -808,6 +827,22 @@ def test_item_page_droppers_not_in_the_game_are_marked(tmp_path):
     assert "\nMano\nLv 20\nJr. Sentinel (not in the game)\nLv 26" in p
 
 
+def test_item_page_droppers_not_in_the_game_are_marked_in_the_one_line_layout(tmp_path):
+    """The same mark since 2026-12-05, when an item page writes each monster and its level on one line."""
+    from maplehelper import brain
+    kb = small_kb(tmp_path, [ent("guide/maplestory-classic-worlds-release-date", "Release"),
+                             ent("item/1", "Subi Throwing Stars"), ent("monster/1", "Mano", Level=20),
+                             ent("monster/2", "Jr. Sentinel", Level=26), ent("map/1", "Thicket"), ent("map/2", "Tower")], {},
+                  {"guide/maplestory-classic-worlds-release-date": RELEASE,
+                   "item/1": "Dropped By\nCommunity sourced\nReference drops 2 not seen in Classic yet Mano Lv. 20\n"
+                             "MSEA\nJr. Sentinel Lv. 26\nMSEA\n",
+                   "monster/1": "Map Locations\nMap | Count\n--- | ---\nThicket Victoria Road | 1 | x\n",
+                   "monster/2": "Map Locations\nMap | Count\n--- | ---\nTower Orbis | 1 | x\n",
+                   "map/1": "Location Victoria Road / Victoria Island\n", "map/2": "Location Orbis / Ossyria\n"})
+    p = brain.build_prompt("which monsters drop Subi Throwing Stars?", None, None, kb, has_screenshot=False)
+    assert "yet Mano Lv. 20\nMSEA\nJr. Sentinel Lv. 26 (not in the game)\n" in p
+
+
 def test_no_card_for_what_is_not_in_the_game(tmp_path):
     from maplehelper import brain
     from maplehelper.providers.base import RawResult
@@ -871,13 +906,16 @@ def test_maps_whose_page_names_no_continent_are_in_the_game(real):
     City, new in the 2026-10-12 KB). On no continent the KB closes, they're in the game, with their NPCs. The set is
     pinned: a KB update that adds one gets a human look first. The 2026-10-22 KB adds Free Market rooms <12> to <20>,
     "Location Hidden Street" with no "/ Event". Its Shortcut (Tory) writes the same, but has no portal out and its
-    "Back to Town" is Forgotten Hollow Instance 080003300: the Hollow's, closed with it (the owner, 2026-10-22)."""
+    "Back to Town" is Forgotten Hollow Instance 080003300: the Hollow's, closed with it (the owner, 2026-10-22). The
+    2026-12-11 KB adds the Forgotten Hollow party quest's 9 maps (Down and Down to Road's End), "Location Hidden Street"
+    like the KPQ stages."""
     from maplehelper import availability
     o = availability.of(real)
     unplaced = sorted(k for k, c in o.map_cell.items() if o.map_place[c][0] == availability.NO_CONTINENT)
     newer = [k for k in ("map/088001000",) if real.get(k)]       # not in KBs published before 2026-10-12
     newer += [k for k in [f"map/0800020{n}" for n in range(12, 21)] if real.get(k)]      # 2026-10-22
     newer += [k for k in ("map/099999999",) if real.get(k)]      # White Room ("Location White Room / Hidden Street"), 2026-11-19
+    newer += [k for k in [f"map/080004{n}00" for n in range(9)] if real.get(k)]     # the FHPQ's 9 maps, 2026-12-11
     if "Forgotten Hollow" not in o.closed_areas:      # the Hollow's instances, Shortcut and Back to Town: open with it
         newer += [f"map/080003{n}00" for n in range(5) if real.get(f"map/080003{n}00")]
     assert unplaced == sorted([f"map/080000{n}00" for n in range(7)] + [f"map/080001{n}00" for n in range(4)]

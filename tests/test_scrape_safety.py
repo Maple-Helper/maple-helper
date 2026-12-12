@@ -80,6 +80,36 @@ def test_the_sites_watch_button_is_not_page_text():
         "Use · Scroll · No. 0037", "W.ATK +5", "Watch Out for Icy Path I"]
 
 
+def test_the_sites_build_link_is_not_page_text():
+    """An item page's "What +4 W.ATK is worth for your build" link (December 2026) is the site's tool, not the
+    item's: the item window showed it as a stat (kb-drift #224)."""
+    page = """<html><body><div>Explore the database</div><div>Items / One-Handed Axe Attack Scroll: Greater</div>
+<div>Use · Scroll · No. 0002</div><div>W.ATK +4</div><div><a>What +4 W.ATK is worth for your build</a></div>
+<div>Tradeable</div></body></html>"""
+    assert scrape_meowdb.main_text(page, "One-Handed Axe Attack Scroll: Greater").split("\n") == [
+        "Use · Scroll · No. 0002", "W.ATK +4", "Tradeable"]
+
+
+def test_a_scrolls_link_to_the_build_calculator_is_not_page_text():
+    """NiaDB added "What +5 W.ATK is worth for your build" under a scroll's stats (November 2026): the item window
+    showed it as an untranslated stat (kb-drift #224). It links to the site's calculator, it is no game data."""
+    page = """<html><body><div>Explore the database</div><div>Items / Two-handed Blunt Weapon Attack Scroll: Chaos</div>
+<div>Use · Scroll · No. 0017</div><div>W.ATK +5</div><div><a>What +5 W.ATK is worth for your build</a></div>
+<div>NPC Sell-back (per unit) 1 mesos</div></body></html>"""
+    assert scrape_meowdb.main_text(page, "Two-handed Blunt Weapon Attack Scroll: Chaos").split("\n") == [
+        "Use · Scroll · No. 0017", "W.ATK +5", "NPC Sell-back (per unit) 1 mesos"]
+
+
+def test_the_sites_stat_value_button_is_not_page_text():
+    """NiaDB added a "What +4 W.ATK is worth for your build" button under a scroll's stats (December 2026): the item
+    window showed it as an untranslated stat on 255 item pages (kb-drift #224). A line that only mentions it stays."""
+    page = """<html><body><div>Explore the database</div><div>Items / One-Handed Axe Attack Scroll: Greater</div>
+<div>Use · Scroll · No. 0002</div><div>W.ATK +4</div><div><a>What +4 W.ATK is worth for your build</a></div>
+<div>Ask what this is worth for your build in the chat</div></body></html>"""
+    assert scrape_meowdb.main_text(page, "One-Handed Axe Attack Scroll: Greater").split("\n") == [
+        "Use · Scroll · No. 0002", "W.ATK +4", "Ask what this is worth for your build in the chat"]
+
+
 # ---------------------------------------------------------------- a night's scrape, simulated
 
 def _night(tmp_path, monkeypatch, site: dict[str, str | None], refresh: bool):
@@ -108,7 +138,7 @@ def _night(tmp_path, monkeypatch, site: dict[str, str | None], refresh: bool):
     monkeypatch.setattr(scrape_meowdb, "scrape_one", one)
     monkeypatch.setattr(meowdb_sections, "scrape", lambda kb, fetch, delay: 0)
     monkeypatch.setattr(scrape_news, "update", lambda kb, fetch, fetch_bytes=None: 0)
-    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda: 0)
+    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda pages=None: 0)
     scrape_meowdb.scrape(None, refresh=refresh, changed_only=not refresh)
     index = {e["key"]: e for e in json.loads((tmp_path / "index.json").read_text(encoding="utf-8"))}
     return index, json.loads((tmp_path / "last_run.json").read_text(encoding="utf-8"))
@@ -277,7 +307,7 @@ def test_a_blocked_night_keeps_the_kb_and_still_brings_the_news(tmp_path, monkey
         raise scrape_meowdb.Blocked(scrape_meowdb._blocked[0])
     monkeypatch.setattr(scrape_meowdb, "entity_urls", refused)
     monkeypatch.setattr(meowdb_sections, "scrape", lambda kb, fetch, delay: pytest.fail("asked meowdb again"))
-    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda: pytest.fail("asked meowdb again"))
+    monkeypatch.setattr(scrape_meowdb, "scrape_routes", lambda pages=None: pytest.fail("asked meowdb again"))
     monkeypatch.setattr(scrape_news, "update", lambda kb, fetch, fetch_bytes=None: 1)
     scrape_meowdb.scrape(None, refresh=False, changed_only=True, rolling=400)
     run = json.loads((tmp_path / "last_run.json").read_text(encoding="utf-8"))

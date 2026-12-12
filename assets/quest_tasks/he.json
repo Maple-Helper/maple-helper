@@ -83,7 +83,7 @@
  },
  "quest/10611": {
   "en": "I must find the newly opened abyss at the bottom of The Tree Tunnel At the Forest Up North, or take the other path down at the bottom right of Sleepy Dungeon V, and descend into the Forgotten Hollow to see what remains of the fairy homeland.",
-  "he": "צריך למצוא את התהום שנפתחה בתחתית The Tree Tunnel At the Forest Up North, או לרדת בדרך השנייה בפינה הימנית התחתונה של Sleepy Dungeon V, ולרדת אל Forgotten Hollow כדי לראות מה נשאר ממולדת הפיות.",
+  "he": "צריך למצוא את התהום שנפתחה בתחתית של The Tree Tunnel At the Forest Up North, או לקחת את הדרך השנייה למטה בפינה הימנית התחתונה של Sleepy Dungeon V, ולרדת אל Forgotten Hollow כדי לראות מה נשאר ממולדת הפיות.",
   "alt": [
    {
     "en": "I must travel to The Tree Tunnel At the Forest Up North, find the newly opened abyss, and descend into the Forgotten Hollow to see what remains of the fairy homeland.",
@@ -498,11 +498,45 @@
   "he": "אספו Pumpkin Piece, Pie Flour ו-Milk Jug שנופלים ממפלצות מרמה 10 ומעלה, והביאו אותם ל-Grandma Benson ב-Henesys וב-Kerning City כדי להחליף אותם במתנות."
  },
  "quest/500014": {
-  "en": "The turkeys Grandma Benson meant to cook have escaped and are hiding as Turkey Egg. Use a Turkey Egg dropped by monsters Lv. 10 and above to hatch a Turkey and keep whatever it drops!",
-  "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומתחבאים בתור Turkey Egg. השתמשו ב-Turkey Egg שנופל ממפלצות מרמה 10 ומעלה כדי לבקוע Turkey, ותשאירו לעצמכם את כל מה שהוא מפיל!"
+  "en": "The turkeys Grandma Benson meant to cook have escaped and are running loose in the towns. Defeat the Turkey you find in town and keep whatever it drops!",
+  "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומסתובבים חופשי בערים. הביסו את ה-Turkey שתמצאו בעיר, ותשאירו לעצמכם את כל מה שהוא מפיל!",
+  "alt": [
+   {
+    "en": "The turkeys Grandma Benson meant to cook have escaped and are hiding as Turkey Egg. Use a Turkey Egg dropped by monsters Lv. 10 and above to hatch a Turkey and keep whatever it drops!",
+    "he": "התרנגולי ההודו ש-Grandma Benson התכוונה לבשל ברחו ומתחבאים בתור Turkey Egg. השתמשו ב-Turkey Egg שנופל ממפלצות מרמה 10 ומעלה כדי לבקוע Turkey, ותשאירו לעצמכם את כל מה שהוא מפיל!"
+   }
+  ]
  },
  "quest/500015": {
   "en": "Go and hear what Tory has to say.",
   "he": "לכו לשמוע מה Tory רוצה להגיד."
+ },
+ "quest/80031": {
+  "en": "Phil in Lith Harbor suggested stopping by the Guild Headquarters that recently opened in this small port town. Apparently it's something every adventurer should look into at least once...? The Guild Headquarters seems to be on the east side of Lith Harbor. Maybe I should pay it a visit.",
+  "he": "Phil ב-Lith Harbor הציע לקפוץ ל-Guild Headquarters שנפתח לא מזמן בעיירת הנמל הקטנה הזו. כנראה שזה משהו שכל הרפתקן צריך לבדוק לפחות פעם אחת...? נראה שה-Guild Headquarters נמצא בצד המזרחי של Lith Harbor. אולי כדאי לבקר שם."
+ },
+ "quest/500018": {
+  "en": "Go and hear what Rooney has to say.",
+  "he": "לכו לשמוע מה יש ל-Rooney להגיד."
+ },
+ "quest/500019": {
+  "en": "I should go and hear what Branch Snowman has to say.",
+  "he": "כדאי ללכת לשמוע מה יש ל-Branch Snowman להגיד."
+ },
+ "quest/500024": {
+  "en": "Collect Delicious Snowball dropped by monsters Lv. 10 or higher and bring them to Cliff in Happyville.",
+  "he": "אספו Delicious Snowball שמפילות מפלצות מרמה 10 ומעלה, והביאו אותם ל-Cliff ב-Happyville."
+ },
+ "quest/500028": {
+  "en": "Polar Bear Poch told me that the monsters of Maple World are carrying Winter Boxes packed with snowboards and warm winter treats. Let's hunt monsters Lv. 10 or higher and collect them!",
+  "he": "Polar Bear Poch סיפר שהמפלצות של Maple World סוחבות Winter Boxes מלאות בסנובורדים ובפינוקי חורף חמימים. בואו נצוד מפלצות מרמה 10 ומעלה ונאסוף אותן!"
+ },
+ "quest/500029": {
+  "en": "Defeat monsters Lv. 10 or higher to collect Winter Boxes, then double-click them to receive 1 random item, such as a snowboard or a warm winter treat.",
+  "he": "הביסו מפלצות מרמה 10 ומעלה כדי לאסוף Winter Boxes, ואז לחצו עליהן לחיצה כפולה כדי לקבל פריט אקראי אחד, כמו סנובורד או פינוק חורף חמים."
+ },
+ "quest/500030": {
+  "en": "Talk to the Maple Administrator in Henesys to join the New Year's celebration.",
+  "he": "דברו עם Maple Administrator ב-Henesys כדי להצטרף לחגיגות השנה החדשה."
  }
 }

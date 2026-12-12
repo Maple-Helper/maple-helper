@@ -99,6 +99,59 @@ def test_the_sites_watch_button_is_not_a_stat_line():
     assert itemdetails.details(_KB(page), "item/37").stats == ["W.ATK +5"]
 
 
+def test_the_markets_heading_is_not_a_note():
+    """The Free Market section's heading names the item ("Premium Pet Food Price in the Free Market", December
+    2026): right under the Nia Notes it was read as one more note, and listed as text to translate."""
+    page = "# Premium Pet Food\nUse · Pet Food · No. 3170\nTradeable\nNia Notes\n" \
+           "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.\n" \
+           "Premium Pet Food Price in the Free Market\nWindia Zenith\n"
+    assert itemdetails.details(_KB(page, "Premium Pet Food"), "item/3170").about == [
+        "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness."]
+
+
+def test_the_sites_build_link_is_not_a_stat_line():
+    """NiaDB put a "What +4 W.ATK is worth for your build" link under a scroll's stats (December 2026, 288 items):
+    the item window showed it as an untranslated stat (kb-drift #224)."""
+
+
+def test_the_sites_stat_value_button_is_not_a_stat_line():
+    """NiaDB added a "What +4 W.ATK is worth for your build" button under a scroll's stats (December 2026): the 255
+    item pages fetched with it keep the line until the rolling refresh fetches them again (kb-drift #224)."""
+    page = "# One-Handed Axe Attack Scroll: Greater\nUse · Scroll · No. 0002\nW.ATK +4\n" \
+           "What +4 W.ATK is worth for your build\nNPC Sell-back (per unit) 1 mesos\nTradeable\n"
+    assert itemdetails.details(_KB(page), "item/2").stats == ["W.ATK +4", "NPC Sell-back (per unit) 1 mesos"]
+
+
+def test_a_scrolls_link_to_the_build_calculator_is_not_a_stat_line():
+    """NiaDB added "What +5 W.ATK is worth for your build" under a scroll's stats (November 2026): pages fetched before
+    the scraper dropped it keep the line, and the item window showed it as an untranslated stat (kb-drift #224)."""
+    page = ("# Two-handed Blunt Weapon Attack Scroll: Chaos\nUse · Scroll · No. 0017\nW.ATK +5\n"
+            "What +5 W.ATK is worth for your build\nNPC Sell-back (per unit) 1 mesos\nTradeable\n")
+    assert itemdetails.details(_KB(page), "item/17").stats == ["W.ATK +5", "NPC Sell-back (per unit) 1 mesos"]
+
+
+def test_the_price_charts_heading_ends_the_notes():
+    """NiaDB renamed its "Free Market" heading to "<item> Price in the Free Market" (November 2026): on a page whose
+    notes run right into the price chart, the heading read as a third note line and asked for Hebrew (kb-drift #224)."""
+    page = ("# Premium Pet Food\nUse · Pet Food · No. 3170\nTradeable\nNia Notes\n"
+            "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.\n"
+            "Found in: 30 Premium Pet Food Exchange Coupon\nPremium Pet Food Price in the Free Market\n"
+            "Windia Zenith\nAdd to portfolio\n")
+    d = itemdetails.details(_KB(page, "Premium Pet Food"), "item/3170")
+    assert d.about == ["Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.",
+                       "Found in: 30 Premium Pet Food Exchange Coupon"]
+
+
+def test_the_notes_end_at_the_markets_heading_named_after_the_item():
+    """The Free Market's heading carries the item's name since December 2026: Premium Pet Food's notes took
+    "Premium Pet Food Price in the Free Market" as a third paragraph to translate."""
+    page = ("# Premium Pet Food\nUse · Pet Food · No. 3170\nTradeable\nNia Notes\n"
+            "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness.\n"
+            "Premium Pet Food Price in the Free Market\nWindia Zenith\n")
+    assert itemdetails.details(_KB(page), "item/3170").about == [
+        "Pet Food restores 30 Fullness. Our pet formulas page covers feeding, hunger and Closeness."]
+
+
 def test_opens_right_of_the_chat_or_left_when_there_is_no_room():
     chat = QRect(400, 60, 624, 664)
     at = itemview.beside(chat, SIZE, [SCREEN])

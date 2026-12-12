@@ -14,11 +14,11 @@
   },
   "aliases/he.json": {
    "contract": 1,
-   "sha256": "f4482db1e98f305c7cb3b927f434c35860b7ff12127af7003d9042497906a994"
+   "sha256": "c1fd12dcd111e983fb987684012181c8309c40af8999d0839b5b17af8aa67f93"
   },
   "cashshop/he.json": {
    "contract": 1,
-   "sha256": "8d15cb092bc63033909dbeafb0d8ce4ed4132f47b47fbf64e06970fff702dab7"
+   "sha256": "9c6a3991e73bb8919454d2453ed82fd5523eda9f07734e9aa638fe12429e10f2"
   },
   "featured/nexon-46506/anim/beautyalbum.webp": {
    "contract": 1,
@@ -562,7 +562,7 @@
   },
   "items/he.json": {
    "contract": 1,
-   "sha256": "10a3bebbec29b5dcb6b3110d24c0903f5f67fe7f8e87859d1ed5b3b75651960b"
+   "sha256": "fbc1d876b01cb071b1b801078c940012bbe7e484c11190b19a800cfb1a3701c8"
   },
   "live/config.json": {
    "contract": 1,
@@ -570,7 +570,7 @@
   },
   "news/he.json": {
    "contract": 1,
-   "sha256": "30f8e64734050a407693c6cddbe515a70defe5d45154d088549d9b018e13261d"
+   "sha256": "0ada6eb945b38468698f7b07de040acea50f48a34ae2ceb64076373f48a9e4d5"
   },
   "official/facts.json": {
    "contract": 1,
@@ -582,11 +582,11 @@
   },
   "quest_tasks/he.json": {
    "contract": 1,
-   "sha256": "2ebcf98b5ab7c647e057e7bd2a276e7f0820361d398e8b5d39761a19e68f875a"
+   "sha256": "fc33c5dc7092d972e19a824fe5d815a38827d87e94df58dead4f1511f9ce2e95"
   },
   "skill_changes/he.json": {
    "contract": 1,
-   "sha256": "b5b68b94af56f7722bde16e2b0375aaf8dd39e1c48f4c9b746b752a0d06cc96f"
+   "sha256": "2d150a3896e9c274d6730b47b1a4e968f2376481ac207f54409ea547dcf1486f"
   },
   "skills/he.json": {
    "contract": 1,

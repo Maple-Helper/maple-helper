@@ -236,6 +236,32 @@ def test_drops_read_the_reference_list_one_row_per_drop(tmp_path):
     assert drop_row_name("Snail Shell") == "Snail Shell"        # the old layout's name alone
 
 
+def test_a_shared_name_drop_is_the_item_whose_dropped_by_names_the_monster_with_its_level(tmp_path):
+    """Item pages write "Iron Hog Lv. 28" under "Dropped By" since December 2026, not the name alone: Iron Hog's
+    "Blue Moon MSEA" went back to the Lv 40 earring instead of the Lv 50 top that names Iron Hog (kb-drift #224)."""
+    rows = "Drops (MS Classic)\nCommunity sourced\nReference drops\nBlue Moon MSEA\nSource: OSMLib\n"
+    top = ("Dropped By\nCommunity sourced\nReference drops 5 not seen in Classic yet Yeti Lv. 65\n"
+           "El Nath · Not in initial launch\nIron Hog Lv. 28\nMSEA Best farmed at Pig Park II\nSource: OSMLib and MSEA\n")
+    earring = ("Dropped By\nCommunity sourced\nOSMLib Reference · 2 more monsters Unconfirmed in MapleStory Classic "
+               "Grupin Lv. 53\nOrbis · Not in initial launch\nJr. Grupin Lv. 33\nSource: OSMLib\n")
+    kb = make_kb(tmp_path, [("monster/24", "Iron Hog", {"Level": 28}, rows),
+                            ("item/911", "Blue Moon", {"_type": "Equip / Earrings"}, earring),
+                            ("item/1088", "Blue Moon", {"_type": "Equip / Top"}, top)])
+    assert kb.drop_lists("monster/24")[sources.MSEA] == ["item/1088"]
+
+
+def test_the_ai_sees_a_dropper_out_of_the_game_marked_in_both_dropped_by_layouts(tmp_path, monkeypatch):
+    """The AI named Jr. Sentinel (Orbis) as a source: the old layout's "Jr. Sentinel / Lv 26" and the December 2026
+    one's "Jr. Sentinel Lv. 26" are marked alike, and a monster in the game is not."""
+    kb = make_kb(tmp_path, [("monster/1", "Mano", {"Level": 20}, ""), ("monster/2", "Jr. Sentinel", {"Level": 26}, "")])
+    monkeypatch.setattr(brain.availability, "of", lambda kb: SimpleNamespace(monster_key_open=lambda k: k == "monster/1"))
+    old = brain._mark_droppers(kb, "Dropped By\nMano\nLv 20\nJr. Sentinel\nLv 26\n")
+    assert old == "Dropped By\nMano\nLv 20\nJr. Sentinel (not in the game)\nLv 26\n"
+    new = brain._mark_droppers(kb, "Dropped By\nReference drops 2 not seen in Classic yet Mano Lv. 20\nJr. Sentinel Lv. 26\n")
+    assert new == ("Dropped By\nReference drops 2 not seen in Classic yet Mano Lv. 20\n"
+                   "Jr. Sentinel Lv. 26 (not in the game)\n")
+
+
 def test_drop_table_has_a_source_column(tiny):
     tiny.ensure_drop_table()
     rows = (tiny.root / "drops.tsv").read_text(encoding="utf-8").splitlines()

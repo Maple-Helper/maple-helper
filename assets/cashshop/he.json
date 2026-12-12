@@ -118,5 +118,13 @@
  "cash/5140006": {
   "en": "Allows you to open a regular store in which you can list up to 12 items at once. Can be used in fields or the Free Market.\nIf you are attacked or killed by a monster, the store will close.",
   "he": "מאפשר לכם לפתוח חנות רגילה שבה אפשר להציע עד 12 פריטים בבת אחת. אפשר להשתמש בו בשדות או ב-Free Market. אם מפלצת תתקוף או תהרוג אתכם, החנות תיסגר."
+ },
+ "cash/5222004": {
+  "en": "This box grants one random Equip item. The box contains only permanent items and can be traded to other players. \n\nIf you get something you don't want, you can sell it to other players or right-click to exchange it for Aurora Stamps.",
+  "he": "הקופסה הזו נותנת פריט Equip אקראי אחד. היא מכילה רק פריטים קבועים, ואפשר לסחור בה עם שחקנים אחרים.\nאם קיבלתם משהו שאתם לא רוצים, אפשר למכור אותו לשחקנים אחרים או ללחוץ עליו בקליק ימני כדי להחליף אותו ב-Aurora Stamps."
+ },
+ "cash/5140007": {
+  "en": "A special-edition permit that opens a holiday-themed store in which you can list up to 18 items at once. Can be used in fields or the Free Market. Available for a limited time only.\nIf you are attacked or killed by a monster, the store will close.",
+  "he": "היתר במהדורה מיוחדת שפותח חנות בעיצוב חגיגי שבה אפשר להציע עד 18 פריטים בבת אחת. אפשר להשתמש בו בשדות או ב-Free Market. זמין לזמן מוגבל בלבד. אם מפלצת תתקוף או תהרוג אתכם, החנות תיסגר."
  }
 }
