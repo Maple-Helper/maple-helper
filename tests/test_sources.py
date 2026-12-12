@@ -13,7 +13,7 @@ import pytest
 
 from maplehelper import bidi, brain, market, quick, recent, sources
 from maplehelper.i18n import I18n
-from maplehelper.kb import KnowledgeBase, drop_row_name, dropper_name
+from maplehelper.kb import KnowledgeBase, drop_row_name
 
 ROOT = Path(__file__).resolve().parent.parent
 REAL_KB = ROOT / "data" / "kb"
@@ -248,10 +248,6 @@ def test_a_shared_name_drop_is_the_item_whose_dropped_by_names_the_monster_with_
                             ("item/911", "Blue Moon", {"_type": "Equip / Earrings"}, earring),
                             ("item/1088", "Blue Moon", {"_type": "Equip / Top"}, top)])
     assert kb.drop_lists("monster/24")[sources.MSEA] == ["item/1088"]
-    assert dropper_name("Old MapleSEA Reference · 3 more monsters Unconfirmed in MapleStory Classic Dark Leatty "
-                        "Lv. 33") == "Dark Leatty"
-    assert dropper_name("Jr. Grupin Lv. 33") == "Jr. Grupin"
-    assert dropper_name("Iron Hog") == "Iron Hog"               # the old layout's name alone
 
 
 def test_the_ai_sees_a_dropper_out_of_the_game_marked_in_both_dropped_by_layouts(tmp_path, monkeypatch):

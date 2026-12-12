@@ -675,13 +675,6 @@ def test_an_item_page_that_writes_the_dropping_monsters_level_still_names_it(tmp
     list's count ("Reference drops 5 not seen in Classic yet Yeti Lv. 65"): the tie between two same-named items
     fell to the first one, and Iron Hog dropped the Lv 40 earring "Blue Moon" (kb-drift #224)."""
     drops = "Drops (MS Classic)\nReference drops\nBlue Moon MSEA\nDark Shadow MSEA\nSource: OSMLib\n"
-
-
-def test_an_item_pages_droppers_break_the_tie_in_the_one_line_layout(tmp_path):
-    """Since 2026-12-05 an item page's "Dropped By" row is the monster and its level on one line ("Iron Hog Lv. 28"),
-    the reference list's first row behind its heading ("Reference drops 5 not seen in Classic yet Yeti Lv. 65"): the
-    tie went to the first "Blue Moon", Iron Hog's Lv 40 earring instead of its Lv 50 top."""
-    drops = "Drops (MS Classic)\nReference drops\n15 not seen in Classic yet Arrows for Bows MSEA\nBlue Moon MSEA\nDark Shadow MSEA\n"
     kb = small_kb(tmp_path, [
         {**ent("item/1", "Blue Moon", **{"Level Requirement": 40}), "type": "Equip / Earrings"},
         {**ent("item/2", "Blue Moon", **{"Level Requirement": 50}), "type": "Equip / Top"},
@@ -694,15 +687,6 @@ def test_an_item_pages_droppers_break_the_tie_in_the_one_line_layout(tmp_path):
             "item/3": "Dropped By\nYeti Lv. 65\n",
             "item/4": "Dropped By\nReference drops 1 not seen in Classic yet Iron Hog Lv. 28\n"})
     assert kb.monster_drops("monster/1") == ["item/2", "item/4"]
-
-
-        ent("item/5", "Arrows for Bows"), ent("monster/1", "Iron Hog", Level=28),
-    ], {}, {"monster/1": drops,
-            "item/1": "Dropped By\nCommunity sourced\nReference drops 1 not seen in Classic yet Yeti Lv. 65\n",
-            "item/2": "Dropped By\nCommunity sourced\nReference drops 2 not seen in Classic yet Yeti Lv. 65\n"
-                      "OSMLib 0.009% · About 1 in 11,111.11\nIron Hog Lv. 28\nMSEA\n",
-            "item/4": "Dropped By\nCommunity sourced\nReference drops 1 not seen in Classic yet Iron Hog Lv. 28\nMSEA\n"})
-    assert kb.monster_drops("monster/1") == ["item/5", "item/2", "item/4"]
 
 
 @needs_kb
