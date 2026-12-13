@@ -250,3 +250,25 @@ def test_a_renamed_entry_loses_the_aliases_of_its_old_name(tmp_path):
     assert json.loads((new / "aliases.json").read_text(encoding="utf-8")) == {"map/010006000": ["פורגוטן הולו"],
                                                                              "map/9": ["אחר"]}
     assert kb_release.prune_renamed_aliases(new, old) == []        # nothing more to drop
+
+
+def test_aliases_come_back_when_the_entry_gets_its_name_back(tmp_path):
+    """2026-12-13: a broken page renamed Henesys "Henesys: How to Get There" for one night; the prune took "הנסיס"
+    away, and the next night's "Henesys" found no Hebrew name. They are kept aside and given back."""
+    kbs = {n: tmp_path / n for n in ("good", "bad", "fixed")}
+    for n, name in (("good", "Henesys"), ("bad", "Henesys: How to Get There"), ("fixed", "Henesys")):
+        kbs[n].mkdir()
+        (kbs[n] / "index.json").write_text(json.dumps([{"key": "map/010001000", "name": name},
+                                                       {"key": "map/1", "name": "Ellinia"}]), encoding="utf-8")
+    (kbs["bad"] / "aliases.json").write_text(json.dumps({"map/010001000": ["הנסיס"], "map/1": ["אלינייה"]},
+                                                        ensure_ascii=False), encoding="utf-8")
+    assert kb_release.prune_renamed_aliases(kbs["bad"], kbs["good"]) == ["map/010001000"]
+    assert kb_release.restore_renamed_aliases(kbs["bad"]) == []                 # still the wrong name
+    # the next night starts from the published KB: aliases.json and what was kept aside go with it
+    for f in ("aliases.json", kb_release.ALIASES_RENAMED):
+        (kbs["fixed"] / f).write_bytes((kbs["bad"] / f).read_bytes())
+    assert kb_release.prune_renamed_aliases(kbs["fixed"], kbs["bad"]) == []
+    assert kb_release.restore_renamed_aliases(kbs["fixed"]) == ["map/010001000"]
+    assert json.loads((kbs["fixed"] / "aliases.json").read_text(encoding="utf-8")) == {
+        "map/1": ["אלינייה"], "map/010001000": ["הנסיס"]}
+    assert json.loads((kbs["fixed"] / kb_release.ALIASES_RENAMED).read_text(encoding="utf-8")) == {}
