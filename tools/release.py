@@ -65,6 +65,9 @@ def record_patch_notes(version: str) -> None:
         dropped = kb_release.prune_renamed_aliases(KB, prev)
         if dropped:
             print(f"Hebrew aliases dropped for {len(dropped)} renamed entries (add new ones by hand):", ", ".join(dropped))
+        back = kb_release.restore_renamed_aliases(KB)
+        if back:
+            print(f"Hebrew aliases back for {len(back)} entries named as before:", ", ".join(back))
         entry = kb_release.record_changes(KB, prev, version)
         print("patch notes:", json.dumps(entry["counts"]) if entry else "no visible changes")
 

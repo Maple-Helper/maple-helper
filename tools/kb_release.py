@@ -531,12 +531,49 @@ def prune_renamed_aliases(kb: Path, previous_kb: Path) -> list[str]:
         return []
     old, new = _index(previous_kb), _index(kb)
     renamed = sorted(k for k in aliases if k in old and k in new
-                     and str(old[k].get("name") or "").strip() != str(new[k].get("name") or "").strip())
+                     and _name(old[k]) != _name(new[k]))
     if renamed:
+        # kept aside under the name they were made for, and given back if the entry gets that name again
+        # (restore_renamed_aliases): 2026-12-13 a broken page renamed Henesys "Henesys: How to Get There" for a
+        # night, and "הנסיס" was gone for good once the town had its name back
+        kept = _read_json(kb / ALIASES_RENAMED) or {}
         for k in renamed:
-            del aliases[k]
+            kept[k] = {"name": _name(old[k]), "aliases": aliases.pop(k)}
         path.write_text(json.dumps(aliases, ensure_ascii=False, indent=1), encoding="utf-8")
+        (kb / ALIASES_RENAMED).write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
     return renamed
+
+
+# aliases.json's entries prune_renamed_aliases took off renamed entries: {key: {"name": old name, "aliases": [...]}}
+ALIASES_RENAMED = "aliases_renamed.json"
+
+
+def _name(entry: dict) -> str:
+    return str(entry.get("name") or "").strip()
+
+
+def _read_json(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
+
+
+def restore_renamed_aliases(kb: Path) -> list[str]:
+    """Give back the Hebrew aliases prune_renamed_aliases kept aside, to every entry that has the name they were made
+    for again (a rename undone, or a bad night's name fixed). Returns the keys whose aliases came back."""
+    kept, aliases = _read_json(kb / ALIASES_RENAMED), _read_json(kb / "aliases.json")
+    if not isinstance(kept, dict) or not kept or not isinstance(aliases, dict):
+        return []
+    index = _index(kb)
+    back = sorted(k for k, v in kept.items() if isinstance(v, dict) and k in index and k not in aliases
+                  and _name(index[k]) == str(v.get("name") or "").strip())
+    if back:
+        for k in back:
+            aliases[k] = kept.pop(k)["aliases"]
+        (kb / "aliases.json").write_text(json.dumps(aliases, ensure_ascii=False, indent=1), encoding="utf-8")
+        (kb / ALIASES_RENAMED).write_text(json.dumps(kept, ensure_ascii=False, indent=1), encoding="utf-8")
+    return back
 
 
 def record_changes(kb: Path, previous_kb: Path, version: str) -> dict | None:
@@ -593,6 +630,7 @@ def pack(kb: Path, out: Path, version: str | None = None, previous_kb: Path | No
     version = version or time.strftime("%Y.%m.%d.%H%M", time.gmtime())
     if previous_kb:
         prune_renamed_aliases(kb, previous_kb)
+        restore_renamed_aliases(kb)
         record_changes(kb, previous_kb, version)
     meta_path = kb / "meta.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
