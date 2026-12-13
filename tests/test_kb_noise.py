@@ -66,3 +66,36 @@ def test_guide_cards_are_stored_at_cover_width(tmp_path):
     assert Image.open(tmp_path / "g.png").size == (480, 252)
     assert scrape_meowdb.save_image(buf.getvalue(), tmp_path / "m.png")         # other pictures keep their size
     assert Image.open(tmp_path / "m.png").size == (1200, 630)
+
+
+# December 2026: Henesys's page lost its entity block and its title became "Henesys: How to Get There"; the KB took
+# the title for its name and only the title line for its text, and lost the town (NPCs, portals, taxi routes)
+TOWN = """<html><head><title>Henesys: How to Get There - MapleStory Classic | NiaMeowDB</title>
+<script type="application/ld+json">{"@type": "BreadcrumbList", "itemListElement": [
+{"@type": "ListItem", "position": 1, "name": "NiaMeowDB", "item": "https://meowdb.com/"},
+{"@type": "ListItem", "position": 2, "name": "Map Database", "item": "https://meowdb.com/msclassic/maps"},
+{"@type": "ListItem", "position": 3, "name": "Henesys", "item": "https://meowdb.com/msclassic/maps/010001000"}]}</script>
+</head><body><div>Explore the database</div><h1>Henesys</h1><div>Map type Town</div>
+<div>NPCs ( 12 )</div><div>Regular Cab</div></body></html>"""
+
+
+def _scrape(tmp_path, monkeypatch, page):
+    monkeypatch.setattr(scrape_meowdb, "KB", tmp_path)
+    (tmp_path / "pages" / "map").mkdir(parents=True)
+    (tmp_path / "img" / "map").mkdir(parents=True)
+    (tmp_path / "img" / "map" / "010001000.png").write_bytes(b"png")
+    monkeypatch.setattr(scrape_meowdb, "fetch", lambda url, binary=False, retries=3: None if binary else page)
+    return scrape_meowdb.scrape_one("map", "010001000", "https://meowdb.com/msclassic/maps/010001000", refresh=False)
+
+
+def test_a_page_without_an_entity_block_is_named_by_its_breadcrumb(tmp_path, monkeypatch):
+    row = _scrape(tmp_path, monkeypatch, TOWN)
+    assert row["name"] == "Henesys"
+    md = (tmp_path / "pages" / "map" / "010001000.md").read_text(encoding="utf-8")
+    assert "\n# Henesys\n" in md and "Regular Cab" in md
+
+
+def test_a_page_with_only_its_title_keeps_our_copy(tmp_path, monkeypatch):
+    bare = '<html><head><title>Henesys: How to Get There - MapleStory Classic | NiaMeowDB</title></head><body></body></html>'
+    assert _scrape(tmp_path, monkeypatch, bare) is None
+    assert not (tmp_path / "pages" / "map" / "010001000.md").exists()
