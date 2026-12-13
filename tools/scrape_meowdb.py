@@ -290,6 +290,18 @@ def image_url(entity: dict, category: str, slug: str) -> str | None:
     return None
 
 
+def crumb_name(lds: list[dict], url: str) -> str:
+    """The page's own name, last in its breadcrumb. A page with no entity block is named by it, not by its title:
+    December 2026 Henesys's title became "Henesys: How to Get There" (its breadcrumb and h1 still say "Henesys"), and
+    the KB lost the town by name, with its NPCs, portals and taxi routes."""
+    for d in lds:
+        if d.get("@type") == "BreadcrumbList":
+            items = [i for i in d.get("itemListElement") or [] if isinstance(i, dict)]
+            if items and str(items[-1].get("item", "")).rstrip("/") == url.rstrip("/"):
+                return str(items[-1].get("name") or "")
+    return ""
+
+
 def props_of(entity: dict) -> dict:
     props = {}
     for p in entity.get("additionalProperty", []) or []:
@@ -306,8 +318,11 @@ def scrape_one(category: str, slug: str, url: str, refresh: bool, prev_hash: str
     entity = next((d for d in lds if d.get("@type") not in ("BreadcrumbList", "WebSite", "Organization")), {})
     title = re.search(r"<title>(.*?)</title>", page, re.S)
     title_name = title.group(1).split(" | ")[0].split(" - MapleStory Classic")[0].strip() if title else ""
-    name = html.unescape(str(entity.get("name") or entity.get("headline") or title_name or slug)).strip()
+    name = html.unescape(str(entity.get("name") or entity.get("headline") or crumb_name(lds, url) or title_name
+                             or slug)).strip()
     text = main_text(page, name)
+    if not text or text == title_name or text.endswith("| NiaMeowDB"):
+        return None         # no page text, only its title: keep our copy (fetch_pages) and read it again next night
     props = props_of(entity)
     img_file = None
     img_path = KB / "img" / category / f"{slug}.png"
