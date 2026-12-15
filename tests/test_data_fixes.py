@@ -874,11 +874,14 @@ def test_an_area_the_guide_calls_closed_is_closed_with_its_streets(real):
 
 @needs_kb
 def test_real_level_digest_merges_twins_and_skips_mapless(real):
-    """audit AI-26: "Jr. Boogie 1" and "2" both listed, a map-less King Slime among the nearby monsters."""
+    """audit AI-26: "Jr. Boogie 1" and "2" both listed, a map-less King Slime among the nearby monsters. Twins are the
+    same stats on the same maps: once the site spawns them apart (Jr. Boogie 2 in Perilous Descent, 2026-12) they are
+    two monsters to a player and keep a row each, but never two identical rows."""
     for lv in (30, 33):
         rows = [r.split(" | ") for r in real.level_digest(lv).split("\n")[1:]]
         assert all(r[5].strip() for r in rows), lv
-        assert sum("Jr. Boogie" in r[0] for r in rows) <= 1, lv
+        same = [tuple(r[1:6]) for r in rows]
+        assert len(same) == len(set(same)), lv
 
 
 @needs_kb
