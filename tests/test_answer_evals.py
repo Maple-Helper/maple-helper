@@ -140,13 +140,20 @@ STAT_WORDS = {"HP": ("hp", "חיים"), "Level": ("level", "לבל"), "EXP": ("e
               "Accuracy": ("accuracy", "דיוק"), "Physical Defense": ("defense", "הגנה")}
 
 
+def top_maps(kb, key: str) -> list[str]:
+    """The names of a monster's three maps with the most spawns a player can reach tonight, as its page ranks them."""
+    from maplehelper import combat
+    return [kb.map_label(m).split(" · ")[0] for m in kb.all_maps(key) if combat.reachable_map(kb, m)][:3]
+
+
 def tonight(case: dict, kb) -> tuple[dict, list[str]]:
     """The case's checks as tonight's KB has the facts, and what in them a game change made stale.
 
     The case file is also the live-eval set, written with the values of its day (Mano 7420 HP). A balance patch
     or a moved spawn must not fail the nightly's KB (kb-update.yml publishes only on a green suite), while a wrong
     instant answer must: a number the subject's prop no longer has is replaced by the prop's value tonight; a drop,
-    map or dropper its own page no longer names is left out (and warned about)."""
+    map or dropper its own page no longer names is left out (and warned about), and so is a "where" case's map that
+    is no longer among the three a player can reach with the most spawns (Curse Eye's Sleepy Dungeon V, 2026-12)."""
     checks = dict(case["checks"])
     keys = checks.get("entities_include") or []
     subject = kb.get(keys[0]) if keys else None
@@ -157,6 +164,7 @@ def tonight(case: dict, kb) -> tuple[dict, list[str]]:
     q = case["question"].lower()
     asked = [n for n, words in STAT_WORDS.items() if any(w in q for w in words) and n in props]
     current = {str(props[n]) for n in asked}
+    top = top_maps(kb, keys[0]) if case.get("kind") == "where" else None
     stale, keep = [], []
     for lit in checks.get("must_mention", []):
         if lit.isdigit() and asked:
@@ -164,6 +172,9 @@ def tonight(case: dict, kb) -> tuple[dict, list[str]]:
                 stale.append(lit)
                 continue
         elif not lit.isdigit() and lit != subject["name"] and eval_answers._norm(lit) not in page:
+            stale.append(lit)
+            continue
+        elif top is not None and not lit.isdigit() and lit != subject["name"] and lit not in top:
             stale.append(lit)
             continue
         keep.append(lit)
@@ -217,6 +228,23 @@ def test_a_stale_case_is_checked_against_the_kb_not_dropped():
     case["checks"]["must_mention"] = ["Gold Burgernet Helm"]
     case["checks"]["entities_include"] = ["monster/1"]
     assert tonight(case, kb) == (case["checks"], [])
+
+
+def test_a_where_case_keeps_only_maps_still_among_the_top_three(monkeypatch):
+    """Curse Eye spread to 15 maps and Sleepy Dungeon V fell to 11th: the instant answer names the top three, so the
+    case no longer asks for it, but still for a map that is in the top three tonight."""
+    from maplehelper import combat
+    monkeypatch.setattr(combat, "reachable_map", lambda kb, m: "Closed" not in m)
+    cells = ["Closed Cave · Dungeon", "Tree Dungeon IX · Victoria Road", "Sleepy Dungeon IV · Dungeon",
+             "Hunting Ground II · Dungeon", "Sleepy Dungeon V · Dungeon"]
+    kb = SimpleNamespace(get=lambda k: {"name": "Curse Eye", "props": {"Level": 33}},
+                         page=lambda k: "Curse Eye\nMap Locations\n" + "\n".join(cells),
+                         all_maps=lambda k: cells, map_label=lambda m: m)
+    case = {"id": "w", "question": "where to find curse eye", "lang": "en", "kind": "where",
+            "checks": {"must_mention": ["Sleepy Dungeon V", "Sleepy Dungeon IV"], "entities_include": ["monster/31"],
+                       "instant": True}}
+    checks, stale = tonight(case, kb)
+    assert checks["must_mention"] == ["Sleepy Dungeon IV"] and stale == ["Sleepy Dungeon V"]
 
 
 def test_claude_runner_scores_and_cleans_up(kb, monkeypatch):
