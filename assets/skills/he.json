@@ -1134,9 +1134,13 @@
   ]
  },
  "skill/cleric__holy-arrow#1": {
-  "en": "MP -14; Basic Attack 100, Mastery level 1",
-  "he": "עולה 14 MP; Basic Attack 100, רמת Mastery: 1",
+  "en": "MP -14; Basic Attack 110, Mastery level 1",
+  "he": "עולה 14 MP; Basic Attack 110, רמת Mastery: 1",
   "alt": [
+   {
+    "en": "MP -14; Basic Attack 100, Mastery level 1",
+    "he": "עולה 14 MP; Basic Attack 100, רמת Mastery: 1"
+   },
    {
     "en": "MP -14; Basic Attack 30 on 3 enemies, Mastery level 1",
     "he": "עולה 14 MP; Basic Attack 30 על 3 אויבים, רמת Mastery: 1"
@@ -1144,9 +1148,13 @@
   ]
  },
  "skill/cleric__holy-arrow#max": {
-  "en": "MP -28; Basic Attack 160, Mastery level 10",
-  "he": "עולה 28 MP; Basic Attack 160, רמת Mastery: 10",
+  "en": "MP -28; Basic Attack 170, Mastery level 10",
+  "he": "עולה 28 MP; Basic Attack 170, רמת Mastery: 10",
   "alt": [
+   {
+    "en": "MP -28; Basic Attack 160, Mastery level 10",
+    "he": "עולה 28 MP; Basic Attack 160, רמת Mastery: 10"
+   },
    {
     "en": "MP -28; Basic Attack 60 on 3 enemies, Mastery level 10",
     "he": "עולה 28 MP; Basic Attack 60 על 3 אויבים, רמת Mastery: 10"
@@ -1242,9 +1250,13 @@
   "he": "מניפים את הקשת בתנועה רחבה והודפים כמה אויבים הרחק אחורה. ההתקפה תמיד קריטית, וככל שרמת הסקיל עולה, אפשר להדוף יותר מפלצות בהנפה אחת."
  },
  "skill/bowman__power-knockback#1": {
-  "en": "MP -12; Damage 105%, Knockbacks up to 2 enemies by 140; Range +30",
-  "he": "עולה 12 MP; נזק 105%, הדיפה של עד 2 אויבים למרחק 140; טווח +30",
+  "en": "MP -12; Damage 105%, Knockbacks up to 3 enemies by 160; Range 130",
+  "he": "עולה 12 MP; נזק 105%, הדיפה של עד 3 אויבים למרחק 160; טווח 130",
   "alt": [
+   {
+    "en": "MP -12; Damage 105%, Knockbacks up to 2 enemies by 140; Range +30",
+    "he": "עולה 12 MP; נזק 105%, הדיפה של עד 2 אויבים למרחק 140; טווח +30"
+   },
    {
     "en": "MP -12; Damage 105%, knockback 2 enemies by 130",
     "he": "עולה 12 MP; נזק 105%, הדיפה של 2 אויבים למרחק 130"
@@ -1252,9 +1264,13 @@
   ]
  },
  "skill/bowman__power-knockback#max": {
-  "en": "MP -8; Damage 180%, Knockbacks up to 4 enemies by 200; Range +90",
-  "he": "עולה 8 MP; נזק 180%, הדיפה של עד 4 אויבים למרחק 200; טווח +90",
+  "en": "MP -8; Damage 180%, Knockbacks up to 6 enemies by 200; Range 150",
+  "he": "עולה 8 MP; נזק 180%, הדיפה של עד 6 אויבים למרחק 200; טווח 150",
   "alt": [
+   {
+    "en": "MP -8; Damage 180%, Knockbacks up to 4 enemies by 200; Range +90",
+    "he": "עולה 8 MP; נזק 180%, הדיפה של עד 4 אויבים למרחק 200; טווח +90"
+   },
    {
     "en": "MP -8; Damage 180%, knockback 4 enemies by 150",
     "he": "עולה 8 MP; נזק 180%, הדיפה של 4 אויבים למרחק 150"
@@ -1398,8 +1414,14 @@
   "he": "מכות קריטיות חותכות לאויב את הגידים ומאטות אותו."
  },
  "skill/crossbowman__amazon-s-judgement#1": {
-  "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
-  "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+  "en": "Critical hits have a 80% chance to reduce Enemy Speed by 15 for 3 sec",
+  "he": "למכות קריטיות יש סיכוי של 80% להוריד את מהירות האויב ב-15 למשך 3 שניות",
+  "alt": [
+   {
+    "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
+    "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+   }
+  ]
  },
  "skill/crossbowman__amazon-s-judgement#max": {
   "en": "Critical hits have a 100% chance to reduce Enemy Speed by 35 for 5 sec",
@@ -1580,16 +1602,34 @@
   "he": "סיכוי לקריטי +15%, נזק קריטי +35%"
  },
  "skill/assassin__critical-recovery": {
-  "en": "Recovers additional HP and MP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
-  "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+  "en": "Recovers additional HP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
+  "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות.",
+  "alt": [
+   {
+    "en": "Recovers additional HP and MP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
+    "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+   }
+  ]
  },
  "skill/assassin__critical-recovery#1": {
-  "en": "Recover 1% HP and 1% MP with a 20% chance when landing a critical hit",
-  "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP ו-1% MP"
+  "en": "Recover 1% HP with a 20% chance when landing a critical hit",
+  "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP",
+  "alt": [
+   {
+    "en": "Recover 1% HP and 1% MP with a 20% chance when landing a critical hit",
+    "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP ו-1% MP"
+   }
+  ]
  },
  "skill/assassin__critical-recovery#max": {
-  "en": "Recover 10% HP and 10% MP with a 100% chance when landing a critical hit",
-  "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP ו-10% MP"
+  "en": "Recover 10% HP with a 100% chance when landing a critical hit",
+  "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP",
+  "alt": [
+   {
+    "en": "Recover 10% HP and 10% MP with a 100% chance when landing a critical hit",
+    "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP ו-10% MP"
+   }
+  ]
  },
  "skill/assassin__claw-booster": {
   "en": "Consumes HP and MP to temporarily increase the Attack Speed of the equipped claw. Only applies when equipped with a claw.",
@@ -1652,16 +1692,34 @@
   "he": "רמת Dagger Mastery: 10, סיכוי לקריטי +20%, סיכוי של 20% לא להיהדף"
  },
  "skill/bandit__nimble-recovery": {
-  "en": "Recover HP and MP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
-  "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+  "en": "Recover HP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
+  "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות.",
+  "alt": [
+   {
+    "en": "Recover HP and MP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
+    "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+   }
+  ]
  },
  "skill/bandit__nimble-recovery#1": {
-  "en": "Recover 1% HP and 1% MP with a 20% chance when evading",
-  "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP ו-1% MP"
+  "en": "Recover 1% HP with a 20% chance when evading",
+  "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP",
+  "alt": [
+   {
+    "en": "Recover 1% HP and 1% MP with a 20% chance when evading",
+    "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP ו-1% MP"
+   }
+  ]
  },
  "skill/bandit__nimble-recovery#max": {
-  "en": "Recover 10% HP and 10% MP with a 100% chance when evading",
-  "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP ו-10% MP"
+  "en": "Recover 10% HP with a 100% chance when evading",
+  "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP",
+  "alt": [
+   {
+    "en": "Recover 10% HP and 10% MP with a 100% chance when evading",
+    "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP ו-10% MP"
+   }
+  ]
  },
  "skill/bandit__dagger-booster": {
   "en": "Consumes HP and MP to temporarily increase the Attack Speed of the equipped dagger. Only applies when equipped with a dagger.",
@@ -1714,9 +1772,13 @@
   ]
  },
  "skill/bandit__steal#max": {
-  "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 60 sec",
-  "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 60 שניות",
+  "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +20 Attack Power for 60 sec",
+  "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +20 למשך 60 שניות",
   "alt": [
+   {
+    "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 60 sec",
+    "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 60 שניות"
+   },
    {
     "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 30 sec",
     "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 30 שניות"

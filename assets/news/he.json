@@ -442,6 +442,27 @@
   "commentary": "",
   "body_hash": "dc8393643682af77"
  },
+ "nexon-49468": {
+  "summary": "Holiday Mystery Fashion Crate!",
+  "source_hash": "8a6dd6eca15358b5",
+  "title": "עדכון ה-Cash Shop של Classic World: 16 בדצמבר",
+  "highlights": [
+   "Holiday Mystery Fashion Crate: לפי UTC: יום רביעי, 16 בדצמבר, 8:00 - יום רביעי, 30 בדצמבר, 7:59",
+   "מבצעים מתמשכים",
+   "עדכון Mystery Styles: לפי UTC: יום רביעי, 9 בדצמבר (סוף התחזוקה) - יום רביעי, 23 בדצמבר, 7:59",
+   "תסרוקות לגברים: Melon Hair",
+   "תסרוקות לנשים: Nymph Hair",
+   "פנים לגברים: Patissier Face",
+   "פנים לנשים: Patissiere Face",
+   "Holiday Store Permit: לפי UTC: יום רביעי, 9 בדצמבר (סוף התחזוקה) - יום רביעי, 30 בדצמבר, 7:59",
+   "Aurora Stamp Deals: לפי UTC: יום רביעי, 9 בדצמבר (סוף התחזוקה) - יום שלישי, 29 בדצמבר, 23:59",
+   "עדכון Mystery Fashion Crate: לפי UTC: יום רביעי, 2 בדצמבר, 8:00 - יום רביעי, 23 בדצמבר, 7:59",
+   "Aurora Stamp Shop Season 1: לפי UTC: יום שלישי, 6 באוקטובר 2026 (סוף התחזוקה) - יום רביעי, 13 בינואר 2027, 7:59",
+   "Aurora Mystery Fashion Crate: לפי UTC: יום שלישי, 6 באוקטובר 2026 (סוף התחזוקה) - יום רביעי, 13 בינואר 2027, 7:59"
+  ],
+  "commentary": "",
+  "body_hash": "f3a61d43ee1cd62c"
+ },
  "nexon-49578": {
   "summary": "לחצו כאן כדי לקרוא את ה-Patch Notes של עדכון דצמבר: Hearth and Hollow.",
   "source_hash": "98e3ec70eb03cbd5",
@@ -474,5 +495,20 @@
   ],
   "commentary": "",
   "body_hash": "08d882c06637f2ad"
+ },
+ "nexon-50498": {
+  "summary": "ב-MapleStory Classic World תתבצע תחזוקה מתוכננת לעדכון קטן, שתתחיל ביום חמישי, 17 בדצמבר 2026, ב-5:00 בבוקר PST.",
+  "source_hash": "9d9d02b84633d8f4",
+  "title": "תחזוקה מתוכננת לעדכון קטן - 17 בדצמבר 2026",
+  "highlights": [
+   "ב-MapleStory Classic World תתבצע תחזוקה מתוכננת לעדכון קטן, שתתחיל ביום חמישי, 17 בדצמבר 2026, ב-5:00 בבוקר PST (8:00 בבוקר EST / 14:00 CET / 12:00 בלילה AEDT ב-18 בדצמבר). התחזוקה צפויה להימשך כ-5 שעות ולהסתיים בסביבות 10:00 בבוקר PST (13:00 EST / 19:00 CET / 5:00 בבוקר AEDT ב-18 בדצמבר).",
+   "שעות: יום חמישי, 17 בדצמבר 2026; PST (UTC -8): 5:00 - 10:00; EST (UTC -5): 8:00 - 13:00; CET (UTC +1): 14:00 - 19:00; AEDT (UTC +11): 12:00 בלילה ב-18 בדצמבר - 5:00 ב-18 בדצמבר",
+   "מה לא יהיה זמין: כל שרתי המשחק של MapleStory Classic World.",
+   "שינויים ועדכונים: MapleStory Classic World יעודכן לגרסה v.3.1.0.",
+   "עדכון Windows חודשי.",
+   "השינויים והעדכונים יפורסמו כאן אחרי שהתחזוקה תסתיים."
+  ],
+  "commentary": "",
+  "body_hash": "1b6e56544d03991f"
  }
 }
