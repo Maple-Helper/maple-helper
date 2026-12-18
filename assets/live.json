@@ -14,7 +14,7 @@
   },
   "aliases/he.json": {
    "contract": 1,
-   "sha256": "e6cebe0b2855a07b53567e71617ef4292d522cc6b3e45d15c041dec39904c09a"
+   "sha256": "cd2640b18ece6d78525f3ae992ccd79b31e51f620cd5cf9f698214c05051b87b"
   },
   "cashshop/he.json": {
    "contract": 1,
@@ -570,7 +570,7 @@
   },
   "news/he.json": {
    "contract": 1,
-   "sha256": "1d6fe5274025d7bb42a2d7fdae46096708f22e86c04cece5ed30a469af9d9ab7"
+   "sha256": "b7d625176d79be9f4293fda3e9443c930ea079e39d4caeb5cda34e60551499e9"
   },
   "official/facts.json": {
    "contract": 1,
@@ -590,7 +590,7 @@
   },
   "skills/he.json": {
    "contract": 1,
-   "sha256": "501890f6a4f168189ec55405ba0e7eb588508cf874e594711c7f2d63f39fd9ae"
+   "sha256": "c11505436722bcead02b0f8b777e56bde08e5d5d81d98f10458090bf821cd186"
   }
  },
  "schema": 1
