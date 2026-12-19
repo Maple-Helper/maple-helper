@@ -189,7 +189,10 @@ def _tier_table(table: str) -> tuple[list, list]:
         tds = re.findall(r"<td\b[^>]*>(.*?)</td>", tr, re.S)
         if len(tds) != len(columns) + 1:
             continue
-        divs = re.findall(r"<div class=\"(?:font-medium|text-maple-faint)[^\"]*\">(.*?)</div>", tds[0], re.S)
+        # since 2026-12-18 a class's name links to its build (<a class="font-medium" href=...>); the shield rows
+        # under it stay <div>s, and reading only <div>s kept those 2 rows
+        divs = re.findall(r"<(div|a) class=\"(?:font-medium|text-maple-faint)[^\"]*\"[^>]*>(.*?)</\1>", tds[0], re.S)
+        divs = [inner for _, inner in divs]
         if len(divs) < 2:
             continue
         first, second = _text(divs[0]), _text(divs[1])

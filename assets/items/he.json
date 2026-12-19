@@ -2827,6 +2827,10 @@
 "en": "Mysterious water gathered from the deepest valleys of Ellinia. Use it to extend a living pet's active time, or bring it to Mar the fairy in Ellinia to restore a pet that has turned into a doll.",
 "he": "מים מסתוריים שנאספו מהעמקים העמוקים ביותר של Ellinia. השתמשו בהם כדי להאריך את זמן הפעילות של חיית מחמד חיה, או הביאו אותם ל-Mar the fairy ב-Ellinia כדי להחזיר לחיים חיית מחמד שהפכה לבובה."
 },
+"item/1529#about0": {
+"en": "Use it before your pet runs out. Double-click it in your Cash tab and pick your pet, and the 30 days go on top of what it has left: 7 days becomes 37. It can stack up to 12 months and lets you save time by skipping the Bartos quiz and the trip to Ellinia to revive your pet.",
+"he": "השתמשו בו לפני שהזמן של חיית המחמד שלכם נגמר. לחצו עליו לחיצה כפולה בלשונית ה-Cash ובחרו את חיית המחמד, ו-30 הימים יתווספו למה שנשאר לה: 7 ימים הופכים ל-37. אפשר לצבור עד 12 חודשים, והוא חוסך לכם זמן כי אין צורך בחידון של Bartos ובנסיעה ל-Ellinia כדי להחזיר את חיית המחמד לחיים."
+},
 "item/153": {
 "en": "Improves Jump on pet equip.",
 "he": "משפר את ה-JUMP בציוד לחיית מחמד."
