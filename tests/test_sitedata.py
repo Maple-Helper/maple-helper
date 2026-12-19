@@ -135,6 +135,16 @@ def test_tier_list_page_with_the_acc_table_first(parsed):
     assert ms.parse_tiers(page_[:at] + acc + page_[at:]) == parsed[ms.TIERS]
 
 
+def test_tier_list_page_whose_class_names_link_to_their_builds(parsed):
+    """Since 2026-12-18 each class's name links to its build (<a class="font-medium" href=...>) while the shield
+    rows under Fighter and Page keep their <div>: reading only <div>s read those 2 rows, and the nightly kept the
+    old tiers.json night after night."""
+    page_ = re.sub(r'<div class="(font-medium text-maple-text)">(.*?)</div>',
+                   r'<a class="\1 hover:underline" href="/msclassic/character-builder/x">\2</a>', page("tier-list"))
+    assert '<a class="font-medium' in page_ and '<div class="font-medium text-teal-200">' in page_
+    assert ms.parse_tiers(page_) == parsed[ms.TIERS]
+
+
 def test_safe_to_sell_list(parsed):
     d = parsed[ms.SAFE_TO_SELL]
     assert d["generated"] == "2026-10-10" and len(d["rows"]) == 60
