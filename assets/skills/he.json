@@ -136,9 +136,13 @@
   ]
  },
  "skill/warrior__slash-blast#1": {
-  "en": "HP -8; MP -6; Damage 70%; Range +130",
-  "he": "עולה 8 HP ו-6 MP; נזק 70%; טווח +130",
+  "en": "HP -8; MP -6; Damage 70%; Range 130 on hit",
+  "he": "עולה 8 HP ו-6 MP; נזק 70%; טווח 130 בפגיעה",
   "alt": [
+   {
+    "en": "HP -8; MP -6; Damage 70%; Range +130",
+    "he": "עולה 8 HP ו-6 MP; נזק 70%; טווח +130"
+   },
    {
     "en": "HP -3; MP -4; Damage 70%",
     "he": "עולה 3 HP ו-4 MP; נזק 70%"
@@ -146,9 +150,13 @@
   ]
  },
  "skill/warrior__slash-blast#max": {
-  "en": "HP -16; MP -14; Damage 130%; Range +150",
-  "he": "עולה 16 HP ו-14 MP; נזק 130%; טווח +150",
+  "en": "HP -16; MP -14; Damage 130%; Range 150 on hit",
+  "he": "עולה 16 HP ו-14 MP; נזק 130%; טווח 150 בפגיעה",
   "alt": [
+   {
+    "en": "HP -16; MP -14; Damage 130%; Range +150",
+    "he": "עולה 16 HP ו-14 MP; נזק 130%; טווח +150"
+   },
    {
     "en": "HP -8; MP -12; Damage 130%",
     "he": "עולה 8 HP ו-12 MP; נזק 130%"
@@ -160,12 +168,24 @@
   "he": "מעלה את ה-Axe Mastery, ולהתקפות יש סיכוי לגרום למטרה לדמם. עובד רק עם גרזן ביד אחת או בשתי ידיים."
  },
  "skill/fighter__axe-mastery#1": {
-  "en": "Axe Mastery level 1, 5% chance to inflict bleed, dealing 40% total damage over 3 sec",
-  "he": "רמת Axe Mastery: 1, סיכוי של 5% לדימום שגורם 40% נזק בסך הכול במשך 3 שניות"
+  "en": "Axe Mastery level 1, 20% chance to inflict bleed, dealing 40% total damage over 3 sec",
+  "he": "רמת Axe Mastery: 1, סיכוי של 20% לדימום שגורם 40% נזק בסך הכול במשך 3 שניות",
+  "alt": [
+   {
+    "en": "Axe Mastery level 1, 5% chance to inflict bleed, dealing 40% total damage over 3 sec",
+    "he": "רמת Axe Mastery: 1, סיכוי של 5% לדימום שגורם 40% נזק בסך הכול במשך 3 שניות"
+   }
+  ]
  },
  "skill/fighter__axe-mastery#max": {
-  "en": "Axe Mastery level 10, 25% chance to inflict bleed, dealing 100% total damage over 3 sec",
-  "he": "רמת Axe Mastery: 10, סיכוי של 25% לדימום שגורם 100% נזק בסך הכול במשך 3 שניות"
+  "en": "Axe Mastery level 10, 40% chance to inflict bleed, dealing 100% total damage over 3 sec",
+  "he": "רמת Axe Mastery: 10, סיכוי של 40% לדימום שגורם 100% נזק בסך הכול במשך 3 שניות",
+  "alt": [
+   {
+    "en": "Axe Mastery level 10, 25% chance to inflict bleed, dealing 100% total damage over 3 sec",
+    "he": "רמת Axe Mastery: 10, סיכוי של 25% לדימום שגורם 100% נזק בסך הכול במשך 3 שניות"
+   }
+  ]
  },
  "skill/fighter__sword-mastery": {
   "en": "Increases Sword Mastery and Accuracy. It only applies when a one-handed or two-handed sword is equipped.",
@@ -208,9 +228,13 @@
   ]
  },
  "skill/fighter__final-attack-sword#1": {
-  "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range +130",
-  "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח +130",
+  "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range 130 on hit",
+  "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח 130 בפגיעה",
   "alt": [
+   {
+    "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range +130",
+    "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח +130"
+   },
    {
     "en": "20% success rate, Final Attack with sword damage 110% to up to 3 enemies",
     "he": "סיכוי הצלחה 20%, Final Attack עם חרב בנזק 110% לעד 3 אויבים"
@@ -218,9 +242,13 @@
   ]
  },
  "skill/fighter__final-attack-sword#max": {
-  "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range +150",
-  "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח +150",
+  "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range 150 on hit",
+  "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח 150 בפגיעה",
   "alt": [
+   {
+    "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range +150",
+    "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח +150"
+   },
    {
     "en": "50% success rate, Final Attack with sword damage 140% to up to 3 enemies",
     "he": "סיכוי הצלחה 50%, Final Attack עם חרב בנזק 140% לעד 3 אויבים"
@@ -246,9 +274,13 @@
   "he": "עולה 10 HP ו-10 MP; מהירות ההתקפה עם חרב עולה ב-2 שלבים למשך 300 שניות"
  },
  "skill/fighter__final-attack-axe": {
-  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to up to 3 enemies in front. Only applies when equipped with a one-handed or two-handed axe.",
-  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לעד 3 אויבים מולכם. עובד רק עם גרזן ביד אחת או בשתי ידיים.",
+  "en": "Using attack skills has a chance to enable Final Attack for 60 sec. While enabled, the skill can be used to deal heavy slashing damage to up to 3 enemies in front. Only activates when equipped with a one-handed or two-handed axe.",
+  "he": "לסקילים של התקפה יש סיכוי להפעיל את Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בסקיל כדי לגרום נזק חיתוך כבד לעד 3 אויבים מולכם. עובד רק עם גרזן ביד אחת או בשתי ידיים.",
   "alt": [
+   {
+    "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to up to 3 enemies in front. Only applies when equipped with a one-handed or two-handed axe.",
+    "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לעד 3 אויבים מולכם. עובד רק עם גרזן ביד אחת או בשתי ידיים."
+   },
    {
     "en": "While the effect is active, using attack skills has a chance to activate Final Attack when there are targets within range, dealing heavy damage to up to three enemies. This skill only activates when a one-handed or two-handed axe is equipped. Using the skill activates the effect, and using it again deactivates it.",
     "he": "כל עוד האפקט פעיל, לסקילים של התקפה יש סיכוי להפעיל Final Attack כשיש מטרות בטווח, שגורם נזק כבד לעד שלושה אויבים. עובד רק עם גרזן ביד אחת או בשתי ידיים. שימוש בסקיל מפעיל את האפקט, ושימוש נוסף מכבה אותו."
@@ -256,9 +288,13 @@
   ]
  },
  "skill/fighter__final-attack-axe#1": {
-  "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range +130",
-  "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח +130",
+  "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range 130 on hit",
+  "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח 130 בפגיעה",
   "alt": [
+   {
+    "en": "25% trigger rate; HP -12; MP -10; Final Attack with damage 140% to up to 3 enemies; Range +130",
+    "he": "סיכוי הפעלה 25%; עולה 12 HP ו-10 MP; Final Attack בנזק 140% לעד 3 אויבים; טווח +130"
+   },
    {
     "en": "20% success rate, Final Attack with axe damage 110% to up to 3 enemies",
     "he": "סיכוי הצלחה 20%, Final Attack עם גרזן בנזק 110% לעד 3 אויבים"
@@ -266,9 +302,13 @@
   ]
  },
  "skill/fighter__final-attack-axe#max": {
-  "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range +150",
-  "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח +150",
+  "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range 150 on hit",
+  "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח 150 בפגיעה",
   "alt": [
+   {
+    "en": "25% trigger rate; HP -20; MP -18; Final Attack with damage 200% to up to 3 enemies; Range +150",
+    "he": "סיכוי הפעלה 25%; עולה 20 HP ו-18 MP; Final Attack בנזק 200% לעד 3 אויבים; טווח +150"
+   },
    {
     "en": "50% success rate, Final Attack with axe damage 140% to up to 3 enemies",
     "he": "סיכוי הצלחה 50%, Final Attack עם גרזן בנזק 140% לעד 3 אויבים"
@@ -316,9 +356,13 @@
   ]
  },
  "skill/fighter__rush#1": {
-  "en": "MP -35; Rush, with 130 in distance; Damage 60%",
-  "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%",
+  "en": "MP -35; Rush, with 140 in distance; Damage 60%",
+  "he": "עולה 35 MP; הסתערות למרחק 140; נזק 60%",
   "alt": [
+   {
+    "en": "MP -35; Rush, with 130 in distance; Damage 60%",
+    "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%"
+   },
    {
     "en": "MP -40; Rush, with 130 in distance; Damage 60%",
     "he": "עולה 40 MP; הסתערות למרחק 130; נזק 60%"
@@ -326,9 +370,13 @@
   ]
  },
  "skill/fighter__rush#max": {
-  "en": "MP -15; Rush, with 150 in distance; Damage 80%",
-  "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%",
+  "en": "MP -15; Rush, with 160 in distance; Damage 80%",
+  "he": "עולה 15 MP; הסתערות למרחק 160; נזק 80%",
   "alt": [
+   {
+    "en": "MP -15; Rush, with 150 in distance; Damage 80%",
+    "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%"
+   },
    {
     "en": "MP -20; Rush, with 150 in distance; Damage 80%",
     "he": "עולה 20 MP; הסתערות למרחק 150; נזק 80%"
@@ -406,9 +454,13 @@
   ]
  },
  "skill/page__final-attack-sword#1": {
-  "en": "25% trigger rate; MP -8; Final Attack with damage 270%",
-  "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 270%",
+  "en": "25% trigger rate; MP -8; Final Attack with damage 280%",
+  "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 280%",
   "alt": [
+   {
+    "en": "25% trigger rate; MP -8; Final Attack with damage 270%",
+    "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 270%"
+   },
    {
     "en": "20% success rate, Final Attack with sword damage 240%",
     "he": "סיכוי הצלחה 20%, Final Attack עם חרב בנזק 240%"
@@ -416,9 +468,13 @@
   ]
  },
  "skill/page__final-attack-sword#max": {
-  "en": "25% trigger rate; MP -16; Final Attack with damage 360%",
-  "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 360%",
+  "en": "25% trigger rate; MP -16; Final Attack with damage 370%",
+  "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 370%",
   "alt": [
+   {
+    "en": "25% trigger rate; MP -16; Final Attack with damage 360%",
+    "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 360%"
+   },
    {
     "en": "50% success rate, Final Attack with sword damage 270%",
     "he": "סיכוי הצלחה 50%, Final Attack עם חרב בנזק 270%"
@@ -426,9 +482,13 @@
   ]
  },
  "skill/page__final-attack-blunt-weapon": {
-  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy. Only applies when equipped with a one-handed or two-handed blunt weapon.",
-  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד. עובד רק עם נשק קהה ביד אחת או בשתי ידיים.",
+  "en": "Using attack skills has a chance to enable Final Attack for 60 sec. While enabled, the skill can be used to deal heavy slashing damage to a single enemy. Only activates when equipped with a one-handed or two-handed blunt weapon.",
+  "he": "לסקילים של התקפה יש סיכוי להפעיל את Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בסקיל כדי לגרום נזק חיתוך כבד לאויב אחד. עובד רק עם נשק קהה ביד אחת או בשתי ידיים.",
   "alt": [
+   {
+    "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy. Only applies when equipped with a one-handed or two-handed blunt weapon.",
+    "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד. עובד רק עם נשק קהה ביד אחת או בשתי ידיים."
+   },
    {
     "en": "While the effect is active, using attack skills has a chance to activate Final Attack when there are targets within range, dealing heavy damage to a single enemy. This skill only activates when a one-handed or two-handed blunt weapon is equipped. Using the skill activates the effect, and using it again deactivates it.",
     "he": "כל עוד האפקט פעיל, לסקילים של התקפה יש סיכוי להפעיל Final Attack כשיש מטרות בטווח, שגורם נזק כבד לאויב אחד. עובד רק עם נשק קהה ביד אחת או בשתי ידיים. שימוש בסקיל מפעיל את האפקט, ושימוש נוסף מכבה אותו."
@@ -436,9 +496,13 @@
   ]
  },
  "skill/page__final-attack-blunt-weapon#1": {
-  "en": "25% trigger rate; MP -8; Final Attack with damage 270%",
-  "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 270%",
+  "en": "25% trigger rate; MP -8; Final Attack with damage 280%",
+  "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 280%",
   "alt": [
+   {
+    "en": "25% trigger rate; MP -8; Final Attack with damage 270%",
+    "he": "סיכוי הפעלה 25%; עולה 8 MP; Final Attack בנזק 270%"
+   },
    {
     "en": "20% success rate, Final Attack with blunt weapon damage 240%",
     "he": "סיכוי הצלחה 20%, Final Attack עם נשק קהה בנזק 240%"
@@ -446,9 +510,13 @@
   ]
  },
  "skill/page__final-attack-blunt-weapon#max": {
-  "en": "25% trigger rate; MP -16; Final Attack with damage 360%",
-  "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 360%",
+  "en": "25% trigger rate; MP -16; Final Attack with damage 370%",
+  "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 370%",
   "alt": [
+   {
+    "en": "25% trigger rate; MP -16; Final Attack with damage 360%",
+    "he": "סיכוי הפעלה 25%; עולה 16 MP; Final Attack בנזק 360%"
+   },
    {
     "en": "50% success rate, Final Attack with blunt weapon damage 270%",
     "he": "סיכוי הצלחה 50%, Final Attack עם נשק קהה בנזק 270%"
@@ -492,8 +560,14 @@
   "he": "עולה 10 HP ו-10 MP; מהירות ההתקפה עם נשק קהה עולה ב-2 שלבים למשך 300 שניות"
  },
  "skill/page__threaten": {
-  "en": "Use MP to temporarily threaten monsters. Decreases the Movement Speed and Weapon Def. of up to 4 monsters around the area.",
-  "he": "מאיימים על מפלצות לזמן מוגבל, בתמורה ל-MP. מוריד את מהירות התנועה ואת ההגנה הפיזית של עד 4 מפלצות באזור."
+  "en": "Use MP to temporarily threaten monsters. Decreases the Movement Speed and Weapon Def. of up to 6 monsters around the area.",
+  "he": "מאיימים על מפלצות לזמן מוגבל, בתמורה ל-MP. מוריד את מהירות התנועה ואת ההגנה הפיזית של עד 6 מפלצות באזור.",
+  "alt": [
+   {
+    "en": "Use MP to temporarily threaten monsters. Decreases the Movement Speed and Weapon Def. of up to 4 monsters around the area.",
+    "he": "מאיימים על מפלצות לזמן מוגבל, בתמורה ל-MP. מוריד את מהירות התנועה ואת ההגנה הפיזית של עד 4 מפלצות באזור."
+   }
+  ]
  },
  "skill/page__threaten#1": {
   "en": "MP -10; Enemy Speed -5, Weapon Def. -2 for 15 sec",
@@ -514,9 +588,13 @@
   ]
  },
  "skill/page__rush#1": {
-  "en": "MP -35; Rush, with 130 in distance; Damage 60%",
-  "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%",
+  "en": "MP -35; Rush, with 140 in distance; Damage 60%",
+  "he": "עולה 35 MP; הסתערות למרחק 140; נזק 60%",
   "alt": [
+   {
+    "en": "MP -35; Rush, with 130 in distance; Damage 60%",
+    "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%"
+   },
    {
     "en": "MP -40; Rush, with 130 in distance; Damage 60%",
     "he": "עולה 40 MP; הסתערות למרחק 130; נזק 60%"
@@ -524,9 +602,13 @@
   ]
  },
  "skill/page__rush#max": {
-  "en": "MP -15; Rush, with 150 in distance; Damage 80%",
-  "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%",
+  "en": "MP -15; Rush, with 160 in distance; Damage 80%",
+  "he": "עולה 15 MP; הסתערות למרחק 160; נזק 80%",
   "alt": [
+   {
+    "en": "MP -15; Rush, with 150 in distance; Damage 80%",
+    "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%"
+   },
    {
     "en": "MP -20; Rush, with 150 in distance; Damage 80%",
     "he": "עולה 20 MP; הסתערות למרחק 150; נזק 80%"
@@ -576,9 +658,13 @@
   "he": "רמת Polearm Mastery: 10, מהירות +20"
  },
  "skill/spearman__final-attack-spear": {
-  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 15% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a spear.",
-  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 15% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם חנית.",
+  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy piercing damage to a single enemy. The attack absorbs a portion of the damage dealt as HP, but only once every 30 seconds. The most one can absorb at once is 10% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a spear.",
+  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק דקירה כבד לאויב אחד. ההתקפה מחזירה לכם חלק מהנזק כ-HP, אבל רק פעם ב-30 שניות. בכל פעם אפשר לספוג עד 10% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם חנית.",
   "alt": [
+   {
+    "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 15% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a spear.",
+    "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 15% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם חנית."
+   },
    {
     "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 25% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a spear.",
     "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 25% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם חנית."
@@ -610,9 +696,13 @@
   ]
  },
  "skill/spearman__final-attack-polearm": {
-  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 15% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a polearm.",
-  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 15% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם Polearm.",
+  "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy slashing damage to a single enemy. The attack absorbs a portion of the damage dealt as HP, but only once every 30 seconds. The most one can absorb at once is 10% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a polearm.",
+  "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק חיתוך כבד לאויב אחד. ההתקפה מחזירה לכם חלק מהנזק כ-HP, אבל רק פעם ב-30 שניות. בכל פעם אפשר לספוג עד 10% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם Polearm.",
   "alt": [
+   {
+    "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 15% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a polearm.",
+    "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 15% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם Polearm."
+   },
    {
     "en": "Using attack skills has a chance to enable the Final Attack skill for 60 sec. While enabled, the skill can be used, dealing heavy damage to a single enemy and absorbing some of the damage dealt as HP. The most one can absorb at once is 25% of the character's Max HP, and can't absorb more than the Max HP of the enemy. Only applies when equipped with a polearm.",
     "he": "לסקילים של התקפה יש סיכוי להפעיל את הסקיל Final Attack ל-60 שניות. בזמן הזה אפשר להשתמש בו, והוא גורם נזק כבד לאויב אחד ומחזיר לכם חלק מהנזק כ-HP. בכל פעם אפשר לספוג עד 25% מה-Max HP של הדמות, ולא יותר מה-Max HP של האויב. עובד רק עם Polearm."
@@ -702,9 +792,13 @@
   ]
  },
  "skill/spearman__rush#1": {
-  "en": "MP -35; Rush, with 130 in distance; Damage 60%",
-  "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%",
+  "en": "MP -35; Rush, with 140 in distance; Damage 60%",
+  "he": "עולה 35 MP; הסתערות למרחק 140; נזק 60%",
   "alt": [
+   {
+    "en": "MP -35; Rush, with 130 in distance; Damage 60%",
+    "he": "עולה 35 MP; הסתערות למרחק 130; נזק 60%"
+   },
    {
     "en": "MP -40; Rush, with 130 in distance; Damage 60%",
     "he": "עולה 40 MP; הסתערות למרחק 130; נזק 60%"
@@ -712,9 +806,13 @@
   ]
  },
  "skill/spearman__rush#max": {
-  "en": "MP -15; Rush, with 150 in distance; Damage 80%",
-  "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%",
+  "en": "MP -15; Rush, with 160 in distance; Damage 80%",
+  "he": "עולה 15 MP; הסתערות למרחק 160; נזק 80%",
   "alt": [
+   {
+    "en": "MP -15; Rush, with 150 in distance; Damage 80%",
+    "he": "עולה 15 MP; הסתערות למרחק 150; נזק 80%"
+   },
    {
     "en": "MP -20; Rush, with 150 in distance; Damage 80%",
     "he": "עולה 20 MP; הסתערות למרחק 150; נזק 80%"
@@ -984,9 +1082,13 @@
   "he": "תוקף אויב אחד ברסיס קרח חד: נזק של אלמנט קרח. אויבים שנפגעים קופאים לרגע ופועלים לאט יותר. לאויבים שחלשים לקרח הוא עושה יותר נזק, ולאויבים עמידים לקרח פחות נזק, והם גם לא מואטים."
  },
  "skill/i-l-wizard__cold-beam#1": {
-  "en": "MP -11; Basic Attack 110, Mastery level 1; Slowed for 3 sec",
-  "he": "עולה 11 MP; Basic Attack 110, רמת Mastery: 1; האטה למשך 3 שניות",
+  "en": "MP -11; Basic Attack 120, Mastery level 1; Slowed for 3 sec",
+  "he": "עולה 11 MP; Basic Attack 120, רמת Mastery: 1; האטה למשך 3 שניות",
   "alt": [
+   {
+    "en": "MP -11; Basic Attack 110, Mastery level 1; Slowed for 3 sec",
+    "he": "עולה 11 MP; Basic Attack 110, רמת Mastery: 1; האטה למשך 3 שניות"
+   },
    {
     "en": "MP -11; Basic Attack 110, Mastery level 1; Slowed for 2 sec",
     "he": "עולה 11 MP; Basic Attack 110, רמת Mastery: 1; האטה למשך 2 שניות"
@@ -994,8 +1096,14 @@
   ]
  },
  "skill/i-l-wizard__cold-beam#max": {
-  "en": "MP -22; Basic Attack 170, Mastery level 10; Slowed for 3 sec",
-  "he": "עולה 22 MP; Basic Attack 170, רמת Mastery: 10; האטה למשך 3 שניות"
+  "en": "MP -22; Basic Attack 180, Mastery level 10; Slowed for 3 sec",
+  "he": "עולה 22 MP; Basic Attack 180, רמת Mastery: 10; האטה למשך 3 שניות",
+  "alt": [
+   {
+    "en": "MP -22; Basic Attack 170, Mastery level 10; Slowed for 3 sec",
+    "he": "עולה 22 MP; Basic Attack 170, רמת Mastery: 10; האטה למשך 3 שניות"
+   }
+  ]
  },
  "skill/i-l-wizard__thunder-bolt": {
   "en": "Attacks surrounding monsters with a thunderbolt, dealing lightning-elemental damage. All monsters, except those resistant to lightning, have a chance to be stunned by electrocution.",
@@ -1134,9 +1242,13 @@
   ]
  },
  "skill/cleric__holy-arrow#1": {
-  "en": "MP -14; Basic Attack 100, Mastery level 1",
-  "he": "עולה 14 MP; Basic Attack 100, רמת Mastery: 1",
+  "en": "MP -14; Basic Attack 110, Mastery level 1",
+  "he": "עולה 14 MP; Basic Attack 110, רמת Mastery: 1",
   "alt": [
+   {
+    "en": "MP -14; Basic Attack 100, Mastery level 1",
+    "he": "עולה 14 MP; Basic Attack 100, רמת Mastery: 1"
+   },
    {
     "en": "MP -14; Basic Attack 30 on 3 enemies, Mastery level 1",
     "he": "עולה 14 MP; Basic Attack 30 על 3 אויבים, רמת Mastery: 1"
@@ -1144,9 +1256,13 @@
   ]
  },
  "skill/cleric__holy-arrow#max": {
-  "en": "MP -28; Basic Attack 160, Mastery level 10",
-  "he": "עולה 28 MP; Basic Attack 160, רמת Mastery: 10",
+  "en": "MP -28; Basic Attack 170, Mastery level 10",
+  "he": "עולה 28 MP; Basic Attack 170, רמת Mastery: 10",
   "alt": [
+   {
+    "en": "MP -28; Basic Attack 160, Mastery level 10",
+    "he": "עולה 28 MP; Basic Attack 160, רמת Mastery: 10"
+   },
    {
     "en": "MP -28; Basic Attack 60 on 3 enemies, Mastery level 10",
     "he": "עולה 28 MP; Basic Attack 60 על 3 אויבים, רמת Mastery: 10"
@@ -1242,9 +1358,13 @@
   "he": "מניפים את הקשת בתנועה רחבה והודפים כמה אויבים הרחק אחורה. ההתקפה תמיד קריטית, וככל שרמת הסקיל עולה, אפשר להדוף יותר מפלצות בהנפה אחת."
  },
  "skill/bowman__power-knockback#1": {
-  "en": "MP -12; Damage 105%, Knockbacks up to 2 enemies by 140; Range +30",
-  "he": "עולה 12 MP; נזק 105%, הדיפה של עד 2 אויבים למרחק 140; טווח +30",
+  "en": "MP -12; Damage 105%, Knockbacks up to 3 enemies by 160; Range 130",
+  "he": "עולה 12 MP; נזק 105%, הדיפה של עד 3 אויבים למרחק 160; טווח 130",
   "alt": [
+   {
+    "en": "MP -12; Damage 105%, Knockbacks up to 2 enemies by 140; Range +30",
+    "he": "עולה 12 MP; נזק 105%, הדיפה של עד 2 אויבים למרחק 140; טווח +30"
+   },
    {
     "en": "MP -12; Damage 105%, knockback 2 enemies by 130",
     "he": "עולה 12 MP; נזק 105%, הדיפה של 2 אויבים למרחק 130"
@@ -1252,9 +1372,13 @@
   ]
  },
  "skill/bowman__power-knockback#max": {
-  "en": "MP -8; Damage 180%, Knockbacks up to 4 enemies by 200; Range +90",
-  "he": "עולה 8 MP; נזק 180%, הדיפה של עד 4 אויבים למרחק 200; טווח +90",
+  "en": "MP -8; Damage 180%, Knockbacks up to 6 enemies by 200; Range 150",
+  "he": "עולה 8 MP; נזק 180%, הדיפה של עד 6 אויבים למרחק 200; טווח 150",
   "alt": [
+   {
+    "en": "MP -8; Damage 180%, Knockbacks up to 4 enemies by 200; Range +90",
+    "he": "עולה 8 MP; נזק 180%, הדיפה של עד 4 אויבים למרחק 200; טווח +90"
+   },
    {
     "en": "MP -8; Damage 180%, knockback 4 enemies by 150",
     "he": "עולה 8 MP; נזק 180%, הדיפה של 4 אויבים למרחק 150"
@@ -1296,8 +1420,14 @@
   "he": "מכות קריטיות חותכות לאויב את הגידים ומאטות אותו."
  },
  "skill/hunter__amazon-s-judgement#1": {
-  "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
-  "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+  "en": "Critical hits have a 80% chance to reduce Enemy Speed by 15 for 3 sec",
+  "he": "למכות קריטיות יש סיכוי של 80% להוריד את מהירות האויב ב-15 למשך 3 שניות",
+  "alt": [
+   {
+    "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
+    "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+   }
+  ]
  },
  "skill/hunter__amazon-s-judgement#max": {
   "en": "Critical hits have a 100% chance to reduce Enemy Speed by 35 for 5 sec",
@@ -1398,8 +1528,14 @@
   "he": "מכות קריטיות חותכות לאויב את הגידים ומאטות אותו."
  },
  "skill/crossbowman__amazon-s-judgement#1": {
-  "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
-  "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+  "en": "Critical hits have a 80% chance to reduce Enemy Speed by 15 for 3 sec",
+  "he": "למכות קריטיות יש סיכוי של 80% להוריד את מהירות האויב ב-15 למשך 3 שניות",
+  "alt": [
+   {
+    "en": "Critical hits have a 60% chance to reduce Enemy Speed by 15 for 3 sec",
+    "he": "למכות קריטיות יש סיכוי של 60% להוריד את מהירות האויב ב-15 למשך 3 שניות"
+   }
+  ]
  },
  "skill/crossbowman__amazon-s-judgement#max": {
   "en": "Critical hits have a 100% chance to reduce Enemy Speed by 35 for 5 sec",
@@ -1548,12 +1684,24 @@
   ]
  },
  "skill/thief__lucky-seven#1": {
-  "en": "MP -8; Damage 60%",
-  "he": "עולה 8 MP; נזק 60%"
+  "en": "MP -8; Damage 50%",
+  "he": "עולה 8 MP; נזק 50%",
+  "alt": [
+   {
+    "en": "MP -8; Damage 60%",
+    "he": "עולה 8 MP; נזק 60%"
+   }
+  ]
  },
  "skill/thief__lucky-seven#max": {
-  "en": "MP -16; Damage 140%",
-  "he": "עולה 16 MP; נזק 140%"
+  "en": "MP -16; Damage 130%",
+  "he": "עולה 16 MP; נזק 130%",
+  "alt": [
+   {
+    "en": "MP -16; Damage 140%",
+    "he": "עולה 16 MP; נזק 140%"
+   }
+  ]
  },
  "skill/assassin__claw-mastery": {
   "en": "Increases Claw Mastery and Attack Power, and gives a chance to recover used throwing stars when using throwing star attacks. Only applies when a claw is equipped.",
@@ -1580,16 +1728,34 @@
   "he": "סיכוי לקריטי +15%, נזק קריטי +35%"
  },
  "skill/assassin__critical-recovery": {
-  "en": "Recovers additional HP and MP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
-  "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+  "en": "Recovers additional HP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
+  "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות.",
+  "alt": [
+   {
+    "en": "Recovers additional HP and MP with a certain chance when landing a critical hit. Cannot recover again within 30 seconds after a recovery.",
+    "he": "כשנוחתת מכה קריטית, יש סיכוי לקבל עוד HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+   }
+  ]
  },
  "skill/assassin__critical-recovery#1": {
-  "en": "Recover 1% HP and 1% MP with a 20% chance when landing a critical hit",
-  "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP ו-1% MP"
+  "en": "Recover 1% HP with a 20% chance when landing a critical hit",
+  "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP",
+  "alt": [
+   {
+    "en": "Recover 1% HP and 1% MP with a 20% chance when landing a critical hit",
+    "he": "בסיכוי של 20%, מכה קריטית מחזירה 1% HP ו-1% MP"
+   }
+  ]
  },
  "skill/assassin__critical-recovery#max": {
-  "en": "Recover 10% HP and 10% MP with a 100% chance when landing a critical hit",
-  "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP ו-10% MP"
+  "en": "Recover 10% HP with a 100% chance when landing a critical hit",
+  "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP",
+  "alt": [
+   {
+    "en": "Recover 10% HP and 10% MP with a 100% chance when landing a critical hit",
+    "he": "בסיכוי של 100%, מכה קריטית מחזירה 10% HP ו-10% MP"
+   }
+  ]
  },
  "skill/assassin__claw-booster": {
   "en": "Consumes HP and MP to temporarily increase the Attack Speed of the equipped claw. Only applies when equipped with a claw.",
@@ -1652,16 +1818,34 @@
   "he": "רמת Dagger Mastery: 10, סיכוי לקריטי +20%, סיכוי של 20% לא להיהדף"
  },
  "skill/bandit__nimble-recovery": {
-  "en": "Recover HP and MP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
-  "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+  "en": "Recover HP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
+  "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות.",
+  "alt": [
+   {
+    "en": "Recover HP and MP with a certain chance when evading. Cannot recover again within 30 seconds after a recovery.",
+    "he": "כשמתחמקים ממכה, יש סיכוי לקבל HP ו-MP. אחרי שזה קורה, זה לא יכול לקרות שוב במשך 30 שניות."
+   }
+  ]
  },
  "skill/bandit__nimble-recovery#1": {
-  "en": "Recover 1% HP and 1% MP with a 20% chance when evading",
-  "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP ו-1% MP"
+  "en": "Recover 1% HP with a 20% chance when evading",
+  "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP",
+  "alt": [
+   {
+    "en": "Recover 1% HP and 1% MP with a 20% chance when evading",
+    "he": "בסיכוי של 20%, התחמקות מחזירה 1% HP ו-1% MP"
+   }
+  ]
  },
  "skill/bandit__nimble-recovery#max": {
-  "en": "Recover 10% HP and 10% MP with a 100% chance when evading",
-  "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP ו-10% MP"
+  "en": "Recover 10% HP with a 100% chance when evading",
+  "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP",
+  "alt": [
+   {
+    "en": "Recover 10% HP and 10% MP with a 100% chance when evading",
+    "he": "בסיכוי של 100%, התחמקות מחזירה 10% HP ו-10% MP"
+   }
+  ]
  },
  "skill/bandit__dagger-booster": {
   "en": "Consumes HP and MP to temporarily increase the Attack Speed of the equipped dagger. Only applies when equipped with a dagger.",
@@ -1714,9 +1898,13 @@
   ]
  },
  "skill/bandit__steal#max": {
-  "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 60 sec",
-  "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 60 שניות",
+  "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +20 Attack Power for 60 sec",
+  "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +20 למשך 60 שניות",
   "alt": [
+   {
+    "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 60 sec",
+    "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 60 שניות"
+   },
    {
     "en": "MP -24, 90% chance to steal, apply 180% in damage, on success +35 Attack Power for 30 sec",
     "he": "עולה 24 MP; סיכוי של 90% לגנוב, נזק 180%, ובהצלחה כוח התקפה +35 למשך 30 שניות"
