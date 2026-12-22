@@ -15296,8 +15296,14 @@
 "he": "נקנה ב-10,000 mesos מה-NPC Oak ב-Henesys Town Hall. דורש דרגת אזרחות Visitor ומעלה. (COT2)."
 },
 "item/268#about0": {
+"en": "Lie Detector checks popped up while hunting in the second Closed Online Test, in two forms. One is a mini-game: after a 4-3-2-1 countdown, keep your cursor on a moving shape as it fades out. The other is a bubble that asks for 5 clicks before its countdown ends, followed by a box where you type the text from an image and press Enter. Both countdowns run under a minute. Monsters can still hit you during the check. Our beginner's guide covers the current Lie Detector rules, including the Truth Booth and what one failed test means for your account.",
+"he": "בדיקות Lie Detector קפצו בזמן ציד ב-Closed Online Test השני, בשתי צורות. אחת היא מיני-משחק: אחרי ספירה לאחור של 4-3-2-1, צריך להשאיר את הסמן על צורה שזזה בזמן שהיא נעלמת בהדרגה. השנייה היא בועה שמבקשת 5 קליקים לפני שהספירה לאחור שלה נגמרת, ואחריה תיבה שבה מקלידים את הטקסט מתמונה ולוחצים Enter. שתי הספירות לאחור נמשכות פחות מדקה. מפלצות עדיין יכולות לפגוע בכם במהלך הבדיקה. המדריך למתחילים שלנו מסביר את הכללים הנוכחיים של ה-Lie Detector, כולל ה-Truth Booth ומה המשמעות של בדיקה אחת שנכשלה עבור החשבון שלכם.",
+"alt": [
+{
 "en": "Lie Detector checks popped up while hunting in the second Closed Online Test, in two forms. One is a mini-game: after a 4-3-2-1 countdown, keep your cursor on a moving shape as it fades out. The other is a bubble that asks for 5 clicks before its countdown ends, followed by a box where you type the text from an image and press Enter. Both countdowns run under a minute. Monsters can still hit you during the check.",
 "he": "בדיקות Lie Detector קפצו בזמן ציד ב-Closed Online Test השני, בשתי צורות. אחת היא מיני-משחק: אחרי ספירה לאחור של 4-3-2-1, צריך להשאיר את הסמן על צורה שזזה בזמן שהיא נעלמת בהדרגה. השנייה היא בועה שמבקשת 5 קליקים לפני שהספירה לאחור שלה נגמרת, ואחריה תיבה שבה מקלידים את הטקסט מתמונה ולוחצים Enter. שתי הספירות לאחור נמשכות פחות מדקה. מפלצות עדיין יכולות לפגוע בכם במהלך הבדיקה."
+}
+]
 },
 "item/298#post0": {
 "en": "The go-to and somewhat accessible throwing stars for most players up to Lv 70+",
