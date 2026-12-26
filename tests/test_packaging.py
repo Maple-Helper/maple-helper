@@ -151,7 +151,7 @@ def test_nightly_kb_manifest_says_when_it_was_checked(tmp_path, monkeypatch):
 
     import release
     kb = tmp_path / "kb"
-    shutil.copytree(Path(__file__).parent / "fixtures" / "kb", kb)
+    shutil.copytree(Path(__file__).parent / "fixtures" / "kb", kb, ignore=shutil.ignore_patterns("*.tmp"))
     monkeypatch.setattr(release, "KB", kb)
     monkeypatch.setattr(release, "DIST", tmp_path / "dist")
     _, manifest = release.build_kb()
