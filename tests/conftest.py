@@ -137,9 +137,12 @@ def hebrew_system(monkeypatch):
 
 @pytest.fixture
 def kb_copy(tmp_path) -> Path:
-    """A writable copy of the fixture knowledge base."""
+    """A writable copy of the fixture knowledge base.
+
+    Without the half-written tables (tables._stage's "*.tmp") that another worker's `kb` fixture may be building
+    in the shared folder right now: one renamed away mid-copy failed copytree on CI."""
     dst = tmp_path / "kb"
-    shutil.copytree(FIXTURE_KB, dst)
+    shutil.copytree(FIXTURE_KB, dst, ignore=shutil.ignore_patterns("*.tmp"))
     return dst
 
 
