@@ -14,7 +14,7 @@
   },
   "aliases/he.json": {
    "contract": 1,
-   "sha256": "44e430255970e4ecc3d0828a0386e0344e2340a67c072a1d76570220158289d5"
+   "sha256": "2c30d074d15342f0a0df7e96deefd8e58721dd50a39b949806da71408ce5b747"
   },
   "cashshop/he.json": {
    "contract": 1,
@@ -562,7 +562,7 @@
   },
   "items/he.json": {
    "contract": 1,
-   "sha256": "8c5e863fb6aca870eff80fd7148e39197c37aeb072126032c41058e0a7d3537c"
+   "sha256": "781e0aa041eb5d4c909277b92df735cf0eecbe65bed8c2c0e347c6e73abab91d"
   },
   "live/config.json": {
    "contract": 1,
