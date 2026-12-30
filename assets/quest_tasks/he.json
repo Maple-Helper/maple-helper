@@ -474,8 +474,14 @@
   "he": "מישהו גונב את סקרולי ההגנה של Myen. אדם בשם Alston קונה סחורה שהפיות מכינות. הוא מסתובב על גג נסתר מעל האינטרנט קפה ב-Kerning City."
  },
  "quest/10629": {
-  "en": "Alston's best supplier is a young thief named Whitney. She hides on a hidden rooftop above the Hair Salon in Kerning City.",
-  "he": "הספקית הכי טובה של Alston היא גנבת צעירה בשם Whitney. היא מתחבאת על גג נסתר מעל ה-Hair Salon ב-Kerning City."
+  "en": "Alston's best supplier is a young thief named Whitney. She hangs around outside the Hair Salon in Kerning City.",
+  "he": "הספקית הכי טובה של Alston היא גנבת צעירה בשם Whitney. היא מסתובבת מחוץ ל-Hair Salon ב-Kerning City.",
+  "alt": [
+   {
+    "en": "Alston's best supplier is a young thief named Whitney. She hides on a hidden rooftop above the Hair Salon in Kerning City.",
+    "he": "הספקית הכי טובה של Alston היא גנבת צעירה בשם Whitney. היא מתחבאת על גג נסתר מעל ה-Hair Salon ב-Kerning City."
+   }
+  ]
  },
  "quest/10630": {
   "en": "Whitney's partner Perry is sick. His skin is turning purple, and there's no one to treat him. It looks like the rot from the Hollow. I should ask Daniel the Scholar in Precipice of Darkness.",
