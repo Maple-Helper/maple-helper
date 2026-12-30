@@ -15296,8 +15296,14 @@
 "he": "נקנה ב-10,000 mesos מה-NPC Oak ב-Henesys Town Hall. דורש דרגת אזרחות Visitor ומעלה. (COT2)."
 },
 "item/268#about0": {
+"en": "Lie Detector checks popped up while hunting in the second Closed Online Test, in two forms. One is a mini-game: after a 4-3-2-1 countdown, keep your cursor on a moving shape as it fades out. The other is a bubble that asks for 5 clicks before its countdown ends, followed by a box where you type the text from an image and press Enter. Both countdowns run under a minute. Monsters can still hit you during the check. Our beginner's guide covers the current Lie Detector rules, including the Truth Booth and what one failed test means for your account.",
+"he": "בדיקות Lie Detector קפצו בזמן ציד ב-Closed Online Test השני, בשתי צורות. אחת היא מיני-משחק: אחרי ספירה לאחור של 4-3-2-1, צריך להשאיר את הסמן על צורה שזזה בזמן שהיא נעלמת בהדרגה. השנייה היא בועה שמבקשת 5 קליקים לפני שהספירה לאחור שלה נגמרת, ואחריה תיבה שבה מקלידים את הטקסט מתמונה ולוחצים Enter. שתי הספירות לאחור נמשכות פחות מדקה. מפלצות עדיין יכולות לפגוע בכם במהלך הבדיקה. המדריך למתחילים שלנו מסביר את הכללים הנוכחיים של ה-Lie Detector, כולל ה-Truth Booth ומה המשמעות של בדיקה אחת שנכשלה עבור החשבון שלכם.",
+"alt": [
+{
 "en": "Lie Detector checks popped up while hunting in the second Closed Online Test, in two forms. One is a mini-game: after a 4-3-2-1 countdown, keep your cursor on a moving shape as it fades out. The other is a bubble that asks for 5 clicks before its countdown ends, followed by a box where you type the text from an image and press Enter. Both countdowns run under a minute. Monsters can still hit you during the check.",
 "he": "בדיקות Lie Detector קפצו בזמן ציד ב-Closed Online Test השני, בשתי צורות. אחת היא מיני-משחק: אחרי ספירה לאחור של 4-3-2-1, צריך להשאיר את הסמן על צורה שזזה בזמן שהיא נעלמת בהדרגה. השנייה היא בועה שמבקשת 5 קליקים לפני שהספירה לאחור שלה נגמרת, ואחריה תיבה שבה מקלידים את הטקסט מתמונה ולוחצים Enter. שתי הספירות לאחור נמשכות פחות מדקה. מפלצות עדיין יכולות לפגוע בכם במהלך הבדיקה."
+}
+]
 },
 "item/298#post0": {
 "en": "The go-to and somewhat accessible throwing stars for most players up to Lv 70+",
@@ -16266,149 +16272,357 @@
 "he": "Football Cleats (Away) הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/4740": {
+"en": "Gray Kitty Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Gray Kitty Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Gray Kitty Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Gray Kitty Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4739": {
+"en": "Puppy Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Puppy Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Puppy Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Puppy Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4741": {
+"en": "Chick Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Chick Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Chick Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Chick Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4742": {
+"en": "Penguin Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Penguin Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Penguin Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Penguin Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4743": {
+"en": "Blue Soccer Cleats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Blue Soccer Cleats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Blue Soccer Cleats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Blue Soccer Cleats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4744": {
+"en": "Black Soccer Cleats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Black Soccer Cleats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Black Soccer Cleats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Black Soccer Cleats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4745": {
+"en": "Red Soccer Cleats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Soccer Cleats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Soccer Cleats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Soccer Cleats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4747": {
+"en": "Booster Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Booster Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Booster Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Booster Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4746": {
+"en": "Moon Bunny Paws is a Cash Shop cosmetic for the shoes slot.",
+"he": "Moon Bunny Paws הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Moon Bunny Paws is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Moon Bunny Paws הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4748": {
+"en": "Red Elf shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Elf shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Elf shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Elf shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4749": {
+"en": "Rudolph Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Rudolph Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Rudolph Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Rudolph Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4750": {
+"en": "Super Booster Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Super Booster Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Super Booster Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Super Booster Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4751": {
+"en": "Golden Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Golden Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Golden Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Golden Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4753": {
+"en": "Veamoth Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Veamoth Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Veamoth Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Veamoth Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4754": {
+"en": "Janus Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Janus Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Janus Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Janus Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4752": {
+"en": "Sachiel Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Sachiel Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Sachiel Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Sachiel Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4755": {
+"en": "Zhu's Pig Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Zhu's Pig Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Zhu's Pig Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Zhu's Pig Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4756": {
+"en": "Rollerskates is a Cash Shop cosmetic for the shoes slot.",
+"he": "Rollerskates הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Rollerskates is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Rollerskates הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4757": {
+"en": "Starry Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Starry Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Starry Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Starry Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4759": {
+"en": "Red Slime Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Slime Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Slime Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Slime Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4758": {
+"en": "Piggy Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Piggy Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Piggy Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Piggy Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4760": {
+"en": "Yellow Slime Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Yellow Slime Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Yellow Slime Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Yellow Slime Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4761": {
+"en": "Tania En Fuego is a Cash Shop cosmetic for the shoes slot.",
+"he": "Tania En Fuego הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Tania En Fuego is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Tania En Fuego הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4762": {
+"en": "Mercury Lightning is a Cash Shop cosmetic for the shoes slot.",
+"he": "Mercury Lightning הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Mercury Lightning is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Mercury Lightning הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4763": {
+"en": "Flipped Blue High Top is a Cash Shop cosmetic for the shoes slot.",
+"he": "Flipped Blue High Top הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Flipped Blue High Top is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Flipped Blue High Top הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4764": {
+"en": "Green Classic Sneakers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Green Classic Sneakers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Green Classic Sneakers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Green Classic Sneakers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4765": {
+"en": "Red Checkered Sneakers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Checkered Sneakers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Checkered Sneakers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Checkered Sneakers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4766": {
+"en": "Natural Galoshes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Natural Galoshes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Natural Galoshes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Natural Galoshes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4767": {
+"en": "Soccer Cleats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Soccer Cleats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Soccer Cleats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Soccer Cleats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4768": {
 "en": "Put this on, and you won't be slipping around regardless of snow or ice.",
 "he": "תנעלו אותן, ולא תחליקו יותר, לא משנה אם יש שלג או קרח."
 },
 "item/4769": {
+"en": "Orange Sneakz is a Cash Shop cosmetic for the shoes slot.",
+"he": "Orange Sneakz הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Orange Sneakz is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Orange Sneakz הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4770": {
+"en": "Olive Green Kicks is a Cash Shop cosmetic for the shoes slot.",
+"he": "Olive Green Kicks הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Olive Green Kicks is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Olive Green Kicks הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4771": {
+"en": "Elephant Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Elephant Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Elephant Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Elephant Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4772": {
+"en": "Green Sneakz is a Cash Shop cosmetic for the shoes slot.",
+"he": "Green Sneakz הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Green Sneakz is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Green Sneakz הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4773": {
+"en": "Black High Tops is a Cash Shop cosmetic for the shoes slot.",
+"he": "Black High Tops הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Black High Tops is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Black High Tops הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4774": {
-"en": "Dark Musician Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
-"he": "Dark Musician Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"en": "Dark Musician Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Dark Musician Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
 "alt": [
+{
+"en": "Dark Musician Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
+"he": "Dark Musician Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
 {
 "en": "Green Ankle Boots for Transformation is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Green Ankle Boots for Transformation הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -16416,9 +16630,13 @@
 ]
 },
 "item/4775": {
-"en": "Chained Princess Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
-"he": "Chained Princess Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"en": "Chained Princess Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Chained Princess Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
 "alt": [
+{
+"en": "Chained Princess Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
+"he": "Chained Princess Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
 {
 "en": "Red Silky Boots for Transformation is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Silky Boots for Transformation הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -16426,500 +16644,1220 @@
 ]
 },
 "item/4777": {
+"en": "Black Voyson Shoes for Transformation is a Cash Shop cosmetic for the shoes slot.",
+"he": "Black Voyson Shoes for Transformation הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Black Voyson Shoes for Transformation is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Black Voyson Shoes for Transformation הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4776": {
+"en": "White Ninja Sandals for Transformation is a Cash Shop cosmetic for the shoes slot.",
+"he": "White Ninja Sandals for Transformation הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "White Ninja Sandals for Transformation is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "White Ninja Sandals for Transformation הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4778": {
+"en": "Cutie Birk Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Cutie Birk Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Cutie Birk Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Cutie Birk Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4779": {
+"en": "Gaga Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Gaga Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Gaga Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Gaga Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4780": {
+"en": "Custom Blue High Tops is a Cash Shop cosmetic for the shoes slot.",
+"he": "Custom Blue High Tops הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Custom Blue High Tops is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Custom Blue High Tops הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4781": {
+"en": "Purple Rainbow Sneaks is a Cash Shop cosmetic for the shoes slot.",
+"he": "Purple Rainbow Sneaks הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Purple Rainbow Sneaks is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Purple Rainbow Sneaks הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4782": {
+"en": "Lace Long Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Lace Long Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Lace Long Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Lace Long Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4783": {
+"en": "White & Blue Sandals is a Cash Shop cosmetic for the shoes slot.",
+"he": "White & Blue Sandals הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "White & Blue Sandals is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "White & Blue Sandals הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4784": {
+"en": "Aran Combat Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Aran Combat Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Aran Combat Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Aran Combat Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4785": {
+"en": "Brave Soldier Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Brave Soldier Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Brave Soldier Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Brave Soldier Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4786": {
+"en": "Bling Bling Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Bling Bling Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Bling Bling Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Bling Bling Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4787": {
+"en": "Stripe Knee Socks is a Cash Shop cosmetic for the shoes slot.",
+"he": "Stripe Knee Socks הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Stripe Knee Socks is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Stripe Knee Socks הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4788": {
+"en": "Red Ankle-Strap Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Ankle-Strap Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Ankle-Strap Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Ankle-Strap Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4789": {
+"en": "Pink Polka-Dotted Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Pink Polka-Dotted Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Pink Polka-Dotted Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Pink Polka-Dotted Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4790": {
+"en": "Alchemist Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Alchemist Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Alchemist Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Alchemist Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4791": {
+"en": "Ninja Shoes (Alt) is a Cash Shop cosmetic for the shoes slot.",
+"he": "Ninja Shoes (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Ninja Shoes (Alt) is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Ninja Shoes (Alt) הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4793": {
+"en": "Kawaii Kitty Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Kawaii Kitty Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Kawaii Kitty Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Kawaii Kitty Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4792": {
+"en": "Chaos Metallic Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Chaos Metallic Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Chaos Metallic Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Chaos Metallic Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4794": {
+"en": "Maple Racing Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Maple Racing Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Maple Racing Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Maple Racing Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4796": {
+"en": "Freud's Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Freud's Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Freud's Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Freud's Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4795": {
+"en": "Clown Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Clown Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Clown Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Clown Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4797": {
+"en": "Shiny Anklet is a Cash Shop cosmetic for the shoes slot.",
+"he": "Shiny Anklet הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Shiny Anklet is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Shiny Anklet הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4799": {
+"en": "Pink Bean Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Pink Bean Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Pink Bean Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Pink Bean Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4798": {
+"en": "Passionate Flats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Passionate Flats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Passionate Flats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Passionate Flats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4802": {
+"en": "Cat Set Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Cat Set Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Cat Set Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Cat Set Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4803": {
+"en": "Dual Blade Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Dual Blade Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Dual Blade Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Dual Blade Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4805": {
+"en": "Hawkeye Ocean Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Hawkeye Ocean Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Hawkeye Ocean Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Hawkeye Ocean Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4806": {
+"en": "Rainbow Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Rainbow Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Rainbow Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Rainbow Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4807": {
+"en": "Oz Magic Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Oz Magic Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Oz Magic Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Oz Magic Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4809": {
+"en": "Battle Mage Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Battle Mage Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Battle Mage Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Battle Mage Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4810": {
+"en": "Wild Hunter Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Wild Hunter Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Wild Hunter Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Wild Hunter Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4808": {
+"en": "Blue Slip-Ons is a Cash Shop cosmetic for the shoes slot.",
+"he": "Blue Slip-Ons הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Blue Slip-Ons is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Blue Slip-Ons הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4811": {
+"en": "Combat Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Combat Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Combat Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Combat Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4812": {
+"en": "King Crow Kimono Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "King Crow Kimono Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "King Crow Kimono Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "King Crow Kimono Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4813": {
+"en": "Henesys Academy Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Henesys Academy Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Henesys Academy Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Henesys Academy Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4815": {
+"en": "Striped Leggings (Pink) is a Cash Shop cosmetic for the shoes slot.",
+"he": "Striped Leggings (Pink) הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Striped Leggings (Pink) is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Striped Leggings (Pink) הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4816": {
+"en": "Striped Leggings (Blue) is a Cash Shop cosmetic for the shoes slot.",
+"he": "Striped Leggings (Blue) הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Striped Leggings (Blue) is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Striped Leggings (Blue) הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4817": {
+"en": "Brown Ankle Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Brown Ankle Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Brown Ankle Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Brown Ankle Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4818": {
+"en": "Panda Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Panda Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Panda Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Panda Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4819": {
+"en": "White Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "White Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "White Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "White Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4820": {
+"en": "Black Kitty Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Black Kitty Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Black Kitty Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Black Kitty Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4821": {
+"en": "Pearl Anklet is a Cash Shop cosmetic for the shoes slot.",
+"he": "Pearl Anklet הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Pearl Anklet is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Pearl Anklet הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4822": {
+"en": "Red's Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red's Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red's Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red's Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4824": {
+"en": "Furry Lion Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Furry Lion Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Furry Lion Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Furry Lion Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4823": {
+"en": "Pink Winged Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Pink Winged Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Pink Winged Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Pink Winged Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4825": {
 "en": "They'll make you go really fast! Well, they might not, but they do look really fancy.",
 "he": "הן יגרמו לכם לרוץ ממש מהר! טוב, אולי לא, אבל הן נראות ממש מפוארות."
 },
 "item/4826": {
+"en": "Starling Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Starling Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Starling Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Starling Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4827": {
+"en": "Crow Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Crow Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Crow Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Crow Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4828": {
+"en": "Ribboned Justice Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Ribboned Justice Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Ribboned Justice Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Ribboned Justice Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4829": {
+"en": "Western Cowboy Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Western Cowboy Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Western Cowboy Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Western Cowboy Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4830": {
+"en": "Orchid's Black Wing Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Orchid's Black Wing Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Orchid's Black Wing Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Orchid's Black Wing Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4831": {
 "en": "You can assume a special pose by entering /dark force command while wearing this with Dark Force Horns, Dark Force Mail, and Dark Force Gloves.",
 "he": "אפשר לעשות פוזה מיוחדת עם הפקודה /dark force כשלובשים את זה יחד עם Dark Force Horns, Dark Force Mail ו-Dark Force Gloves."
 },
 "item/4833": {
+"en": "Urban Pirate Shoes is a Cash Shop cosmetic for the shoes slot. Equippable at level 10 or higher. It grants +10 Speed.",
+"he": "Urban Pirate Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים. אפשר ללבוש אותו מרמה 10 ומעלה. הוא מעניק +10 Speed.",
+"alt": [
+{
 "en": "Urban Pirate Shoes is an early-game cash shoes, equippable at level 10 or higher in MapleStory Classic. It grants +10 Speed.",
 "he": "Urban Pirate Shoes הוא פריט cash מסוג נעליים לתחילת המשחק, שאפשר לצייד מרמה 10 ומעלה ב-MapleStory Classic. הוא מעניק +10 Speed."
+}
+]
 },
 "item/4834": {
+"en": "Ebony Pimpernel Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Ebony Pimpernel Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Ebony Pimpernel Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Ebony Pimpernel Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4835": {
+"en": "Hades Shoes is a Cash Shop cosmetic for the shoes slot. Equippable at level 10 or higher.",
+"he": "Hades Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים. אפשר ללבוש אותו מרמה 10 ומעלה.",
+"alt": [
+{
 "en": "Hades Shoes is an early-game cash shoes, equippable at level 10 or higher in MapleStory Classic.",
 "he": "Hades Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש מרמה 10 ומעלה ב-MapleStory Classic."
+}
+]
 },
 "item/4836": {
+"en": "Kerning Engineering School Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Kerning Engineering School Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Kerning Engineering School Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Kerning Engineering School Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4837": {
+"en": "Ellinia Magic School Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Ellinia Magic School Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Ellinia Magic School Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Ellinia Magic School Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4838": {
+"en": "Mu Lung Dojo Training Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Mu Lung Dojo Training Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Mu Lung Dojo Training Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Mu Lung Dojo Training Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4841": {
 "en": "Even aliens don't like stepping on rocks! Equip the entire Intergalactic set for a special effect.",
 "he": "אפילו חייזרים לא אוהבים לדרוך על אבנים! ציידו את כל סט Intergalactic בשביל אפקט מיוחד."
 },
 "item/4843": {
+"en": "Jett's Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Jett's Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Jett's Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Jett's Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4842": {
+"en": "The Onmyouji's Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "The Onmyouji's Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "The Onmyouji's Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "The Onmyouji's Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4845": {
+"en": "Exotic Festival Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Exotic Festival Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Exotic Festival Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Exotic Festival Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4844": {
+"en": "Cat Lolita Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Cat Lolita Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Cat Lolita Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Cat Lolita Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4846": {
+"en": "Bubble Bubble Chocolate Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Bubble Bubble Chocolate Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Bubble Bubble Chocolate Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Bubble Bubble Chocolate Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4847": {
+"en": "The Bladed Falcon's Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "The Bladed Falcon's Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "The Bladed Falcon's Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "The Bladed Falcon's Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4848": {
+"en": "Halloween Leopard Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Halloween Leopard Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Halloween Leopard Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Halloween Leopard Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4849": {
+"en": "Dark Devil Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Dark Devil Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Dark Devil Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Dark Devil Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4850": {
+"en": "Slither Style High-Tops is a Cash Shop cosmetic for the shoes slot.",
+"he": "Slither Style High-Tops הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Slither Style High-Tops is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Slither Style High-Tops הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4851": {
+"en": "Pious Shaman Stockings is a Cash Shop cosmetic for the shoes slot.",
+"he": "Pious Shaman Stockings הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Pious Shaman Stockings is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Pious Shaman Stockings הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4852": {
+"en": "Red Strap Clogs is a Cash Shop cosmetic for the shoes slot.",
+"he": "Red Strap Clogs הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Red Strap Clogs is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Red Strap Clogs הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4853": {
+"en": "Xenon Neo-Tech Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Xenon Neo-Tech Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Xenon Neo-Tech Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Xenon Neo-Tech Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4855": {
+"en": "Ramling Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Ramling Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Ramling Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Ramling Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4854": {
+"en": "Mid High Golf Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Mid High Golf Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Mid High Golf Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Mid High Golf Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4856": {
+"en": "Succubus Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Succubus Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Succubus Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Succubus Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4858": {
+"en": "Golden Bell Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Golden Bell Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Golden Bell Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Golden Bell Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4859": {
+"en": "Flame Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Flame Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Flame Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Flame Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4860": {
+"en": "Baseball Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Baseball Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Baseball Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Baseball Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4861": {
+"en": "Bubble Flip Flops is a Cash Shop cosmetic for the shoes slot.",
+"he": "Bubble Flip Flops הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Bubble Flip Flops is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Bubble Flip Flops הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4863": {
+"en": "Odette Ballet Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Odette Ballet Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Odette Ballet Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Odette Ballet Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4864": {
+"en": "Odile Ballet Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Odile Ballet Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Odile Ballet Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Odile Ballet Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4865": {
+"en": "Cobalt Zero Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Cobalt Zero Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Cobalt Zero Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Cobalt Zero Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4862": {
+"en": "Futuroid Foot Guards is a Cash Shop cosmetic for the shoes slot.",
+"he": "Futuroid Foot Guards הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Futuroid Foot Guards is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Futuroid Foot Guards הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4866": {
+"en": "Star Winkle is a Cash Shop cosmetic for the shoes slot.",
+"he": "Star Winkle הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Star Winkle is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Star Winkle הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4868": {
+"en": "Puffram Shoes is a Cash Shop cosmetic for the shoes slot.",
+"he": "Puffram Shoes הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Puffram Shoes is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Puffram Shoes הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4867": {
+"en": "Heart Pudding Slippers is a Cash Shop cosmetic for the shoes slot.",
+"he": "Heart Pudding Slippers הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Heart Pudding Slippers is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Heart Pudding Slippers הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4869": {
+"en": "Powder Flats is a Cash Shop cosmetic for the shoes slot.",
+"he": "Powder Flats הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Powder Flats is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Powder Flats הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4871": {
 "en": "Solid soles and firm fabric protect your footies from the forest floor.",
 "he": "סוליות מוצקות ובד עמיד מגינים על הרגליים הקטנות שלכם מקרקע היער."
 },
 "item/4870": {
+"en": "Halloweenroid Boots is a Cash Shop cosmetic for the shoes slot.",
+"he": "Halloweenroid Boots הוא פריט קוסמטי מה-Cash Shop למשבצת הנעליים.",
+"alt": [
+{
 "en": "Halloweenroid Boots is an early-game cash shoes, equippable in MapleStory Classic.",
 "he": "Halloweenroid Boots הוא פריט Cash מסוג נעליים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4872": {
+"en": "White Bandage (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "White Bandage (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "White Bandage (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "White Bandage (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4873": {
+"en": "Teddy Bear Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Teddy Bear Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Teddy Bear Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Teddy Bear Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4874": {
+"en": "Chocolate Ribbon is a Cash Shop cosmetic for the gloves slot.",
+"he": "Chocolate Ribbon הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Chocolate Ribbon is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Chocolate Ribbon הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4875": {
+"en": "White Ninja Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "White Ninja Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "White Ninja Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "White Ninja Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4876": {
+"en": "Red Ninja Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Red Ninja Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Red Ninja Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Red Ninja Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4877": {
+"en": "Blue Ninja Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Blue Ninja Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Blue Ninja Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Blue Ninja Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4878": {
+"en": "White Cat Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "White Cat Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "White Cat Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "White Cat Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4879": {
+"en": "Black Cat Gloves (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Black Cat Gloves (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Black Cat Gloves (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Black Cat Gloves (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4880": {
+"en": "Elizabeth Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Elizabeth Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Elizabeth Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Elizabeth Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4881": {
+"en": "Elizabeth Gloves (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Elizabeth Gloves (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Elizabeth Gloves (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Elizabeth Gloves (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4882": {
+"en": "Snowman Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Snowman Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Snowman Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Snowman Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4883": {
+"en": "Skull Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Skull Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Skull Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Skull Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4884": {
+"en": "Star Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Star Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Star Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Star Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4885": {
+"en": "Love Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Love Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Love Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Love Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4886": {
+"en": "Nero Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Nero Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Nero Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Nero Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4887": {
+"en": "Moon Bunny Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Moon Bunny Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Moon Bunny Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Moon Bunny Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4888": {
+"en": "Rose Crystal Watch is a Cash Shop cosmetic for the gloves slot.",
+"he": "Rose Crystal Watch הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Rose Crystal Watch is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Rose Crystal Watch הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4889": {
+"en": "Snowflake Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Snowflake Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Snowflake Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Snowflake Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4890": {
+"en": "Lightning Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Lightning Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Lightning Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Lightning Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4891": {
+"en": "Tania Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Tania Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Tania Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Tania Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4892": {
+"en": "Mercury Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Mercury Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Mercury Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Mercury Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4893": {
+"en": "Skull Tattoo is a Cash Shop cosmetic for the gloves slot.",
+"he": "Skull Tattoo הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Skull Tattoo is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Skull Tattoo הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4894": {
+"en": "Luxury Wristwatch is a Cash Shop cosmetic for the gloves slot.",
+"he": "Luxury Wristwatch הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Luxury Wristwatch is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Luxury Wristwatch הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4895": {
+"en": "Moomoo Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Moomoo Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Moomoo Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Moomoo Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4896": {
+"en": "Cutie Birk Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Cutie Birk Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Cutie Birk Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Cutie Birk Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4897": {
+"en": "Neon Amulet is a Cash Shop cosmetic for the gloves slot.",
+"he": "Neon Amulet הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Neon Amulet is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Neon Amulet הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4898": {
+"en": "Rock Chain Armlet is a Cash Shop cosmetic for the gloves slot.",
+"he": "Rock Chain Armlet הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Rock Chain Armlet is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Rock Chain Armlet הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4899": {
+"en": "Maple Racing Glove is a Cash Shop cosmetic for the gloves slot.",
+"he": "Maple Racing Glove הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Maple Racing Glove is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Maple Racing Glove הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4900": {
+"en": "Freud's Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Freud's Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Freud's Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Freud's Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4901": {
+"en": "Bunny Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Bunny Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Bunny Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Bunny Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4902": {
+"en": "Cat Set Mittens is a Cash Shop cosmetic for the gloves slot.",
+"he": "Cat Set Mittens הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Cat Set Mittens is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Cat Set Mittens הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4903": {
+"en": "Dual Blade Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Dual Blade Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Dual Blade Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Dual Blade Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4905": {
+"en": "Hawkeye Ocean Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Hawkeye Ocean Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Hawkeye Ocean Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Hawkeye Ocean Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4906": {
+"en": "Battle Mage Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Battle Mage Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Battle Mage Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Battle Mage Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4907": {
+"en": "Winter 2011 Moon Bunny Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Winter 2011 Moon Bunny Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Winter 2011 Moon Bunny Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Winter 2011 Moon Bunny Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4908": {
+"en": "Rainbow Bracelet is a Cash Shop cosmetic for the gloves slot.",
+"he": "Rainbow Bracelet הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Rainbow Bracelet is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Rainbow Bracelet הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4909": {
 "en": "You can assume a special pose by entering /dark force command while wearing this with Dark Force Horns, Dark Force Mail, and Dark Force Boots.",
@@ -16934,60 +17872,132 @@
 "he": "זהירות! אם תציידו את הפריט הזה עם פריטים אחרים שאינם חלק מסט הכפפות, ייתכן שהמשחק לא יציג את הדמות כמו שצריך."
 },
 "item/4915": {
+"en": "Cat Lolita Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Cat Lolita Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Cat Lolita Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Cat Lolita Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4916": {
+"en": "Dark Devil Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Dark Devil Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Dark Devil Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Dark Devil Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4917": {
 "en": "Equip with Dark Force Horns, Dark Force Suit, Dark Force Cape, and Dark Force Boots to gain amazing Dark Force powers.",
 "he": "ציידו יחד עם Dark Force Horns, Dark Force Suit, Dark Force Cape ו-Dark Force Boots כדי לקבל כוחות Dark Force מדהימים."
 },
 "item/4919": {
+"en": "Xenon Neo-Tech Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Xenon Neo-Tech Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Xenon Neo-Tech Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Xenon Neo-Tech Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4920": {
+"en": "Golf Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Golf Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Golf Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Golf Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4921": {
+"en": "Ramling Fur Glove is a Cash Shop cosmetic for the gloves slot.",
+"he": "Ramling Fur Glove הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Ramling Fur Glove is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Ramling Fur Glove הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4922": {
+"en": "Succubus Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Succubus Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Succubus Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Succubus Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4924": {
+"en": "Golf Gloves (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Golf Gloves (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Golf Gloves (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Golf Gloves (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4925": {
+"en": "Futuroid Gloves (F) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Futuroid Gloves (F) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Futuroid Gloves (F) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Futuroid Gloves (F) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4926": {
 "en": "Caution! If you equip this item with other items that are not part of the gloves' set, the game may not display the character's image as intended.",
 "he": "זהירות! אם תציידו את הפריט הזה עם פריטים אחרים שאינם חלק מסט הכפפות, ייתכן שהמשחק לא יציג את הדמות כמו שצריך."
 },
 "item/4927": {
+"en": "Puffram Gloves is a Cash Shop cosmetic for the gloves slot.",
+"he": "Puffram Gloves הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Puffram Gloves is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Puffram Gloves הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4928": {
+"en": "Fairy Spark is a Cash Shop cosmetic for the gloves slot.",
+"he": "Fairy Spark הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Fairy Spark is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Fairy Spark הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4929": {
+"en": "Dark Devil Gloves (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Dark Devil Gloves (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Dark Devil Gloves (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Dark Devil Gloves (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4930": {
+"en": "Freud's Gloves (Alt) is a Cash Shop cosmetic for the gloves slot.",
+"he": "Freud's Gloves (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת הכפפות.",
+"alt": [
+{
 "en": "Freud's Gloves (Alt) is an early-game cash gloves, equippable in MapleStory Classic.",
 "he": "Freud's Gloves (Alt) הוא פריט Cash מסוג כפפות לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4931": {
 "en": "Mr. K loved cats so much, he became a cat himself.",
@@ -16998,212 +18008,524 @@
 "he": "כפפות בלי אצבעות מגינות על הידיים שלכם ושומרות אתכם קרובים לטבע."
 },
 "item/4933": {
+"en": "Devil Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Devil Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Devil Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Devil Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4934": {
+"en": "Cuddle Bear is a Cash Shop cosmetic for the cape slot.",
+"he": "Cuddle Bear הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Cuddle Bear is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Cuddle Bear הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4935": {
+"en": "Heart Balloon is a Cash Shop cosmetic for the cape slot.",
+"he": "Heart Balloon הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Heart Balloon is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Heart Balloon הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4936": {
+"en": "My Buddy Rex is a Cash Shop cosmetic for the cape slot.",
+"he": "My Buddy Rex הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "My Buddy Rex is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "My Buddy Rex הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4937": {
+"en": "Red Hood Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Red Hood Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Red Hood Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Red Hood Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4938": {
+"en": "Red Landcell Pack is a Cash Shop cosmetic for the cape slot.",
+"he": "Red Landcell Pack הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Red Landcell Pack is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Red Landcell Pack הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4940": {
+"en": "Blue Landcell Pack is a Cash Shop cosmetic for the cape slot.",
+"he": "Blue Landcell Pack הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Blue Landcell Pack is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Blue Landcell Pack הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4939": {
+"en": "Black Landcell Pack is a Cash Shop cosmetic for the cape slot.",
+"he": "Black Landcell Pack הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Black Landcell Pack is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Black Landcell Pack הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4941": {
+"en": "Pink Ribbon is a Cash Shop cosmetic for the cape slot.",
+"he": "Pink Ribbon הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Pink Ribbon is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Pink Ribbon הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4943": {
+"en": "Fallen Angel Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Fallen Angel Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Fallen Angel Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Fallen Angel Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4944": {
+"en": "Christmas Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Christmas Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Christmas Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Christmas Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4942": {
+"en": "Martial Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Martial Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Martial Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Martial Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4946": {
+"en": "Tiger Tail is a Cash Shop cosmetic for the cape slot.",
+"he": "Tiger Tail הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Tiger Tail is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Tiger Tail הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4945": {
+"en": "Dracula Cloak is a Cash Shop cosmetic for the cape slot.",
+"he": "Dracula Cloak הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Dracula Cloak is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Dracula Cloak הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4947": {
+"en": "Harpie Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Harpie Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Harpie Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Harpie Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4948": {
+"en": "Pink Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Pink Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Pink Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Pink Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4949": {
+"en": "Blue Book Bag is a Cash Shop cosmetic for the cape slot.",
+"he": "Blue Book Bag הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Blue Book Bag is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Blue Book Bag הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4950": {
+"en": "Yellow-Green Backpack is a Cash Shop cosmetic for the cape slot.",
+"he": "Yellow-Green Backpack הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Yellow-Green Backpack is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Yellow-Green Backpack הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4951": {
+"en": "Hot Pink Backpack is a Cash Shop cosmetic for the cape slot.",
+"he": "Hot Pink Backpack הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Hot Pink Backpack is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Hot Pink Backpack הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4952": {
+"en": "Dragonfly Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Dragonfly Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Dragonfly Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Dragonfly Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4953": {
+"en": "Bat's Bane is a Cash Shop cosmetic for the cape slot.",
+"he": "Bat's Bane הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Bat's Bane is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Bat's Bane הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4954": {
+"en": "Newspaper Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Newspaper Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Newspaper Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Newspaper Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4955": {
+"en": "Cotton Blanket is a Cash Shop cosmetic for the cape slot.",
+"he": "Cotton Blanket הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Cotton Blanket is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Cotton Blanket הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4956": {
+"en": "Summer Kite is a Cash Shop cosmetic for the cape slot.",
+"he": "Summer Kite הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Summer Kite is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Summer Kite הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4957": {
+"en": "Sun Wu Kong Tail is a Cash Shop cosmetic for the cape slot.",
+"he": "Sun Wu Kong Tail הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Sun Wu Kong Tail is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Sun Wu Kong Tail הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4958": {
+"en": "Veamoth Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Veamoth Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Veamoth Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Veamoth Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4959": {
+"en": "Sachiel Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Sachiel Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Sachiel Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Sachiel Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4960": {
+"en": "Janus Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Janus Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Janus Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Janus Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4961": {
+"en": "Coffin of Gloom is a Cash Shop cosmetic for the cape slot.",
+"he": "Coffin of Gloom הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Coffin of Gloom is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Coffin of Gloom הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4962": {
+"en": "Rocket Booster is a Cash Shop cosmetic for the cape slot.",
+"he": "Rocket Booster הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Rocket Booster is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Rocket Booster הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4963": {
+"en": "Fallen Angel Tail is a Cash Shop cosmetic for the cape slot.",
+"he": "Fallen Angel Tail הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Fallen Angel Tail is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Fallen Angel Tail הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4964": {
+"en": "Chipmunk Tail is a Cash Shop cosmetic for the cape slot.",
+"he": "Chipmunk Tail הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Chipmunk Tail is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Chipmunk Tail הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4965": {
+"en": "Elephant Balloon is a Cash Shop cosmetic for the cape slot.",
+"he": "Elephant Balloon הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Elephant Balloon is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Elephant Balloon הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4966": {
+"en": "Bunny Doll is a Cash Shop cosmetic for the cape slot.",
+"he": "Bunny Doll הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Bunny Doll is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Bunny Doll הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4967": {
+"en": "Pink Wing Bag is a Cash Shop cosmetic for the cape slot.",
+"he": "Pink Wing Bag הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Pink Wing Bag is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Pink Wing Bag הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4968": {
+"en": "Pepe Balloon is a Cash Shop cosmetic for the cape slot.",
+"he": "Pepe Balloon הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Pepe Balloon is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Pepe Balloon הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4969": {
+"en": "The Flaming Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "The Flaming Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "The Flaming Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "The Flaming Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4970": {
+"en": "Sage Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Sage Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Sage Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Sage Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4972": {
+"en": "Mercury Cloak is a Cash Shop cosmetic for the cape slot.",
+"he": "Mercury Cloak הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Mercury Cloak is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Mercury Cloak הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4971": {
+"en": "Tania Cloak is a Cash Shop cosmetic for the cape slot.",
+"he": "Tania Cloak הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Tania Cloak is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Tania Cloak הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4973": {
+"en": "Count Dracula Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Count Dracula Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Count Dracula Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Count Dracula Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4975": {
+"en": "Pirate Emblem Flag is a Cash Shop cosmetic for the cape slot.",
+"he": "Pirate Emblem Flag הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Pirate Emblem Flag is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Pirate Emblem Flag הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4974": {
+"en": "Lost Kitty is a Cash Shop cosmetic for the cape slot.",
+"he": "Lost Kitty הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Lost Kitty is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Lost Kitty הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4976": {
+"en": "Sunfire Wings is a Cash Shop cosmetic for the cape slot.",
+"he": "Sunfire Wings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Sunfire Wings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Sunfire Wings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4978": {
+"en": "Aerial Wave Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Aerial Wave Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Aerial Wave Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Aerial Wave Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4977": {
+"en": "Zakum Arms is a Cash Shop cosmetic for the cape slot.",
+"he": "Zakum Arms הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Zakum Arms is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Zakum Arms הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4979": {
+"en": "Puppet Strings is a Cash Shop cosmetic for the cape slot.",
+"he": "Puppet Strings הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Puppet Strings is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Puppet Strings הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4980": {
+"en": "Peacock Feather Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Peacock Feather Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Peacock Feather Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Peacock Feather Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4981": {
+"en": "White Monkey Balloon is a Cash Shop cosmetic for the cape slot.",
+"he": "White Monkey Balloon הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "White Monkey Balloon is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "White Monkey Balloon הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4982": {
+"en": "Baby Lupin Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Baby Lupin Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Baby Lupin Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Baby Lupin Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4983": {
+"en": "Maple MSX Guitar is a Cash Shop cosmetic for the cape slot.",
+"he": "Maple MSX Guitar הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Maple MSX Guitar is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Maple MSX Guitar הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4984": {
+"en": "Blue Wing Bag is a Cash Shop cosmetic for the cape slot.",
+"he": "Blue Wing Bag הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Blue Wing Bag is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Blue Wing Bag הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4985": {
 "en": "A ring that shows the character's name in white font with a special background.",
@@ -17302,8 +18624,14 @@
 "he": "מתחת לדמות, שם הדמות יוצג בעיצוב של דגל לאומי"
 },
 "item/5005": {
+"en": "Mountain Dew Label Ring is a Cash Shop cosmetic for the ring slot.",
+"he": "Mountain Dew Label Ring הוא פריט קוסמטי מה-Cash Shop למשבצת הטבעת.",
+"alt": [
+{
 "en": "Mountain Dew Label Ring is an early-game cash ring, equippable in MapleStory Classic.",
 "he": "Mountain Dew Label Ring הוא פריט Cash מסוג טבעת לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5007": {
 "en": "Under the character avatar, the name of the character will be featured in a mummy-style background.",
@@ -17494,8 +18822,14 @@
 "he": "מתנה למי שמסיימים את Heroes of Maple Act 1."
 },
 "item/5054": {
+"en": "Christmas Label Ring is a Cash Shop cosmetic for the ring slot.",
+"he": "Christmas Label Ring הוא פריט קוסמטי מה-Cash Shop למשבצת הטבעת.",
+"alt": [
+{
 "en": "Christmas Label Ring is an early-game cash ring, equippable in MapleStory Classic.",
 "he": "Christmas Label Ring הוא פריט Cash מסוג טבעת לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5055": {
 "en": "Puts your name inside a mighty banana, king of the plantains!",
@@ -17620,8 +18954,14 @@
 "he": "כשהדמות מדברת בצ'אט, בועת הצ'אט מופיעה מעוטרת במסגרת של דובונים חמודים."
 },
 "item/5087": {
+"en": "Mountain Dew Quote Ring is a Cash Shop cosmetic for the ring slot.",
+"he": "Mountain Dew Quote Ring הוא פריט קוסמטי מה-Cash Shop למשבצת הטבעת.",
+"alt": [
+{
 "en": "Mountain Dew Quote Ring is an early-game cash ring, equippable in MapleStory Classic.",
 "he": "Mountain Dew Quote Ring הוא פריט Cash מסוג טבעת לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5088": {
 "en": "Makes your text bubbles show up with red roses.",
@@ -17836,8 +19176,14 @@
 "he": "מחליפה את בועות הצ'אט שלכם בבננה אדירה, הראשונה מבין הפירות!"
 },
 "item/5139": {
+"en": "Christmas Chat Ring is a Cash Shop cosmetic for the ring slot.",
+"he": "Christmas Chat Ring הוא פריט קוסמטי מה-Cash Shop למשבצת הטבעת.",
+"alt": [
+{
 "en": "Christmas Chat Ring is an early-game cash ring, equippable in MapleStory Classic.",
 "he": "Christmas Chat Ring הוא פריט Cash מסוג טבעת לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5142": {
 "en": "Can be equipped over a spear or polearm.",
@@ -17860,12 +19206,24 @@
 "he": "סקין נשק שניתן להלביש מעל כל נשק."
 },
 "item/5147": {
+"en": "Viking Sword for Transformation is a Cash Shop cosmetic for the weapon slot.",
+"he": "Viking Sword for Transformation הוא פריט קוסמטי מה-Cash Shop למשבצת הנשק.",
+"alt": [
+{
 "en": "Viking Sword for Transformation is an early-game cash weapon, equippable in MapleStory Classic.",
 "he": "Viking Sword for Transformation הוא פריט Cash מסוג נשק לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5148": {
+"en": "Black Bean One-Handed Blunt Weapon is a Cash Shop cosmetic for the weapon slot.",
+"he": "Black Bean One-Handed Blunt Weapon הוא פריט קוסמטי מה-Cash Shop למשבצת הנשק.",
+"alt": [
+{
 "en": "Black Bean One-Handed Blunt Weapon is an early-game cash weapon, equippable in MapleStory Classic.",
 "he": "Black Bean One-Handed Blunt Weapon הוא פריט Cash מסוג נשק לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5150": {
 "en": "A weapon skin that can be equipped over any weapon.",
@@ -17878,8 +19236,14 @@
 ]
 },
 "item/5149": {
+"en": "Aran Polearm Maha is a Cash Shop cosmetic for the weapon slot.",
+"he": "Aran Polearm Maha הוא פריט קוסמטי מה-Cash Shop למשבצת הנשק.",
+"alt": [
+{
 "en": "Aran Polearm Maha is an early-game cash weapon, equippable in MapleStory Classic.",
 "he": "Aran Polearm Maha הוא פריט Cash מסוג נשק לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5151": {
 "en": "A miniature snowman accessory that goes over an equipped claw.",
@@ -20706,9 +22070,13 @@
 "he": "Shiny Gold Pants הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/4595": {
-"en": "Two-Tone White Jeans is an early-game cash bottom, equippable in MapleStory Classic.",
-"he": "Two-Tone White Jeans הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"en": "Two-Tone White Jeans is a Cash Shop cosmetic for the bottom slot.",
+"he": "Two-Tone White Jeans הוא פריט קוסמטי מה-Cash Shop למשבצת החלק התחתון.",
 "alt": [
+{
+"en": "Two-Tone White Jeans is an early-game cash bottom, equippable in MapleStory Classic.",
+"he": "Two-Tone White Jeans הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
 {
 "en": "White Jeans (Alt 2) is an early-game cash bottom, equippable in MapleStory Classic.",
 "he": "White Jeans (Alt 2) הוא פריט Cash מסוג מכנסיים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -21864,24 +23232,54 @@
 "he": "קמע הגנה זוהר ש-Myen הכין לדלת של Glimmer. הוא שומר על הריקבון בחוץ."
 },
 "item/5672": {
+"en": "Lucia Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Lucia Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Lucia Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Lucia Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5673": {
+"en": "Cat Lolita Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Cat Lolita Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Cat Lolita Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Cat Lolita Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5674": {
+"en": "Dark Musician Scarf is a Cash Shop cosmetic for the cape slot.",
+"he": "Dark Musician Scarf הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Dark Musician Scarf is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Dark Musician Scarf הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5675": {
+"en": "Chained Princess Chain is a Cash Shop cosmetic for the cape slot.",
+"he": "Chained Princess Chain הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Chained Princess Chain is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Chained Princess Chain הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5676": {
+"en": "Moon and Sun Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Moon and Sun Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Moon and Sun Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Moon and Sun Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5677": {
 "en": "A small carriage built especially for well-behaved baby turkeys.  Can only be equipped by Turkey.",
@@ -22016,20 +23414,44 @@
 "he": "Chained Princess Coat הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
 },
 "item/5624#about0": {
+"en": "The Escaped Thanksgiving Turkey event ended on December 8. From the November 24 update until then, Turkeys appeared in towns every hour. That update also ended Turkey Egg drops from monsters. A Turkey summoned from an egg disappeared after 3 minutes.",
+"he": "האירוע Escaped Thanksgiving Turkey הסתיים ב-8 בדצמבר. מהעדכון של 24 בנובמבר ועד אז, Turkeys הופיעו בערים כל שעה. אותו עדכון גם הפסיק את הנפילה של Turkey Eggs ממפלצות. Turkey שזומן מביצה נעלם אחרי 3 דקות.",
+"alt": [
+{
 "en": "Since the November 24 update, Turkeys appear in towns every hour and monsters no longer drop Turkey Eggs. An egg you already have still works, and its Turkey disappears after 3 minutes.",
 "he": "מאז העדכון של 24 בנובמבר, Turkeys מופיעים בערים כל שעה, ומפלצות כבר לא מפילות Turkey Eggs. ביצה שכבר יש לכם עדיין עובדת, וה-Turkey שלה נעלם אחרי 3 דקות."
+}
+]
 },
 "item/4219": {
+"en": "School Hoodie Uniform is a Cash Shop cosmetic for the overall slot.",
+"he": "School Hoodie Uniform הוא פריט קוסמטי מה-Cash Shop למשבצת האוברול.",
+"alt": [
+{
 "en": "School Hoodie Uniform is an early-game cash overall, equippable in MapleStory Classic.",
 "he": "School Hoodie Uniform הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4300": {
+"en": "School Hoodie Uniform Skirt is a Cash Shop cosmetic for the overall slot.",
+"he": "School Hoodie Uniform Skirt הוא פריט קוסמטי מה-Cash Shop למשבצת האוברול.",
+"alt": [
+{
 "en": "School Hoodie Uniform Skirt is an early-game cash overall, equippable in MapleStory Classic.",
 "he": "School Hoodie Uniform Skirt הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/4315": {
+"en": "Seraphim Dress is a Cash Shop cosmetic for the overall slot.",
+"he": "Seraphim Dress הוא פריט קוסמטי מה-Cash Shop למשבצת האוברול.",
+"alt": [
+{
 "en": "Seraphim Dress is an early-game cash overall, equippable in MapleStory Classic.",
 "he": "Seraphim Dress הוא פריט Cash מסוג אוברול לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5578#about0": {
 "en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
@@ -22518,5 +23940,53 @@
 "item/3920": {
 "en": "Frozen Eye (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
 "he": "Frozen Eye (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
+"item/219#about0": {
+"en": "The Road Home party quest gives this box when you walk into Zelya's house after the clear. The party quest is part of the December 9 update.",
+"he": "הקווסט הקבוצתי The Road Home נותן את הקופסה הזו כשנכנסים לבית של Zelya אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/1529#about0": {
+"en": "Use it before your pet runs out. Double-click it in your Cash tab and pick your pet, and the 30 days go on top of what it has left: 7 days becomes 37. It can stack up to 12 months and lets you save time by skipping the Bartos quiz and the trip to Ellinia to revive your pet.",
+"he": "השתמשו בו לפני שהזמן של חיית המחמד שלכם נגמר. לחצו עליו פעמיים בלשונית Cash ובחרו את חיית המחמד, ו-30 הימים מתווספים למה שנשאר לה: 7 ימים הופכים ל-37. אפשר לצבור עד 12 חודשים, וזה חוסך לכם זמן כי מדלגים על החידון של Bartos ועל הנסיעה ל-Ellinia כדי להחיות את חיית המחמד."
+},
+"item/4768#about0": {
+"en": "These slippers have no stats, and in MapleStory Classic World they walk without a trail. In older MapleStory they left little white puffs behind you.",
+"he": "לנעלי הבית האלה אין סטטים, וב-MapleStory Classic World הן לא משאירות שובל כשהולכים. ב-MapleStory הישן הן השאירו מאחוריכם ענני עשן לבנים קטנים."
+},
+"item/5583#about0": {
+"en": "Darkwood in The Road Home party quest can give these. The party quest is part of the December 9 update.",
+"he": "Darkwood בקווסט הקבוצתי The Road Home יכול לתת את אלה. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5634#about0": {
+"en": "Comes from the boxes you break in Zelya's house after clearing The Road Home party quest . The party quest is part of the December 9 update.",
+"he": "יוצא מהקופסאות שאתם שוברים בבית של Zelya אחרי שמסיימים את הקווסט הקבוצתי The Road Home. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5635#about0": {
+"en": "Comes from the boxes you break in Zelya's house after clearing The Road Home party quest . The party quest is part of the December 9 update.",
+"he": "יוצא מהקופסאות שאתם שוברים בבית של Zelya אחרי שמסיימים את הקווסט הקבוצתי The Road Home. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5636#about0": {
+"en": "Comes from the boxes you break in Zelya's house after clearing The Road Home party quest . The party quest is part of the December 9 update.",
+"he": "יוצא מהקופסאות שאתם שוברים בבית של Zelya אחרי שמסיימים את הקווסט הקבוצתי The Road Home. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5637#about0": {
+"en": "Comes from the boxes you break in Zelya's house after clearing The Road Home party quest . The party quest is part of the December 9 update.",
+"he": "יוצא מהקופסאות שאתם שוברים בבית של Zelya אחרי שמסיימים את הקווסט הקבוצתי The Road Home. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5638#about0": {
+"en": "Comes from the boxes you break in Zelya's house after clearing The Road Home party quest . The party quest is part of the December 9 update.",
+"he": "יוצא מהקופסאות שאתם שוברים בבית של Zelya אחרי שמסיימים את הקווסט הקבוצתי The Road Home. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5639#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5640#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5641#about0": {
+"en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
+"he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
 }
 }
