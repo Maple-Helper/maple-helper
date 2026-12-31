@@ -21750,9 +21750,13 @@
 "he": "פריט ציוד. עוצב על ידי Shirley, שחקנית China MapleStory."
 },
 "item/3945": {
-"en": "Blazing Eyes is an early-game cash eye accessory, equippable in MapleStory Classic.",
-"he": "Blazing Eyes הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"en": "Blazing Eyes is a Cash Shop cosmetic for the eye accessory slot.",
+"he": "Blazing Eyes הוא פריט קוסמטי מה-Cash Shop למשבצת אביזר העיניים.",
 "alt": [
+{
+"en": "Blazing Eyes is an early-game cash eye accessory, equippable in MapleStory Classic.",
+"he": "Blazing Eyes הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
 {
 "en": "Black Shades (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
 "he": "Black Shades (Alt) הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -21760,9 +21764,13 @@
 ]
 },
 "item/3946": {
-"en": "Frozen Eye is an early-game cash eye accessory, equippable in MapleStory Classic.",
-"he": "Frozen Eye הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic.",
+"en": "Frozen Eye is a Cash Shop cosmetic for the eye accessory slot.",
+"he": "Frozen Eye הוא פריט קוסמטי מה-Cash Shop למשבצת אביזר העיניים.",
 "alt": [
+{
+"en": "Frozen Eye is an early-game cash eye accessory, equippable in MapleStory Classic.",
+"he": "Frozen Eye הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+},
 {
 "en": "Redbeard's Pirate Eye Patch (Alt) is an early-game cash eye accessory, equippable in MapleStory Classic.",
 "he": "Redbeard's Pirate Eye Patch (Alt) הוא פריט Cash מסוג אביזר עיניים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
@@ -23694,32 +23702,74 @@
 "he": "לחצו לחיצה כפולה כדי לקבל Snowman x1."
 },
 "item/5752": {
+"en": "Rudolph's Red Nose (Alt) is a Cash Shop cosmetic for the face accessory slot.",
+"he": "Rudolph's Red Nose (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת אביזר הפנים.",
+"alt": [
+{
 "en": "Rudolph's Red Nose (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
 "he": "Rudolph's Red Nose (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5753": {
+"en": "Snowflake Shield is a Cash Shop cosmetic for the shield slot.",
+"he": "Snowflake Shield הוא פריט קוסמטי מה-Cash Shop למשבצת המגן.",
+"alt": [
+{
 "en": "Snowflake Shield is an early-game cash shield, equippable in MapleStory Classic.",
 "he": "Snowflake Shield הוא פריט Cash מסוג מגן לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5754": {
+"en": "Penguin Sled is a Cash Shop cosmetic for the cape slot.",
+"he": "Penguin Sled הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Penguin Sled is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Penguin Sled הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5755": {
+"en": "Icy Sweet Penguin is a Cash Shop cosmetic for the cape slot.",
+"he": "Icy Sweet Penguin הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Icy Sweet Penguin is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Icy Sweet Penguin הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5756": {
+"en": "Seraphim Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Seraphim Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Seraphim Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Seraphim Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5757": {
+"en": "Mini-Mini Slime is a Cash Shop cosmetic for the cape slot.",
+"he": "Mini-Mini Slime הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Mini-Mini Slime is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Mini-Mini Slime הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5758": {
+"en": "Snowman Cape is a Cash Shop cosmetic for the cape slot.",
+"he": "Snowman Cape הוא פריט קוסמטי מה-Cash Shop למשבצת הגלימה.",
+"alt": [
+{
 "en": "Snowman Cape is an early-game cash cape, equippable in MapleStory Classic.",
 "he": "Snowman Cape הוא פריט Cash מסוג גלימה לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/5759": {
 "en": "A weapon skin that can be equipped over any weapon.",
@@ -23934,12 +23984,24 @@
 "he": "הקופסה הזו נותנת פריט Equip אקראי אחד. הקופסה מכילה רק פריטים קבועים ואפשר לסחור בה עם שחקנים אחרים."
 },
 "item/3919": {
+"en": "Blazing Eyes (Alt) is a Cash Shop cosmetic for the face accessory slot.",
+"he": "Blazing Eyes (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת אביזר הפנים.",
+"alt": [
+{
 "en": "Blazing Eyes (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
 "he": "Blazing Eyes (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/3920": {
+"en": "Frozen Eye (Alt) is a Cash Shop cosmetic for the face accessory slot.",
+"he": "Frozen Eye (Alt) הוא פריט קוסמטי מה-Cash Shop למשבצת אביזר הפנים.",
+"alt": [
+{
 "en": "Frozen Eye (Alt) is an early-game cash face accessory, equippable in MapleStory Classic.",
 "he": "Frozen Eye (Alt) הוא פריט Cash מסוג אביזר פנים לשלב המוקדם של המשחק, שאפשר ללבוש ב-MapleStory Classic."
+}
+]
 },
 "item/219#about0": {
 "en": "The Road Home party quest gives this box when you walk into Zelya's house after the clear. The party quest is part of the December 9 update.",
@@ -23988,5 +24050,9 @@
 "item/5641#about0": {
 "en": "Comes out of Zelya's Magic Box , which The Road Home party quest gives after the clear. The party quest is part of the December 9 update.",
 "he": "יוצא מ-Zelya's Magic Box, שהקווסט הקבוצתי The Road Home נותן אחרי שמסיימים אותו. הקווסט הקבוצתי הוא חלק מהעדכון של 9 בדצמבר."
+},
+"item/5627#about1": {
+"en": "Found in: Zelya's Magic Box player reported",
+"he": "נמצא בתוך: Zelya's Magic Box לפי דיווח של שחקנים"
 }
 }
