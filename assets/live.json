@@ -562,7 +562,7 @@
   },
   "items/he.json": {
    "contract": 1,
-   "sha256": "f0abeb06cda4051e0551e0081f98d371914f67c81416e2ae33cda2305c9538ea"
+   "sha256": "f220ea4338b468f1575b8bccd0e4ced3ad09ed24c432062bb232a74a07785c6b"
   },
   "live/config.json": {
    "contract": 1,
@@ -570,7 +570,7 @@
   },
   "news/he.json": {
    "contract": 1,
-   "sha256": "ca355e65a656e87f44a76f9834a2c75acef29a2fb57ff1566230b3f4771f96af"
+   "sha256": "6401b9948f7da49b93d9d0709bc9d2504d6cf0f25a74454063ca5a5995752a98"
   },
   "official/facts.json": {
    "contract": 1,
